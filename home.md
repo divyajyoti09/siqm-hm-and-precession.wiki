@@ -4,3 +4,4 @@ This project is created to investigate the effect of Higher modes on the estimat
 
 # Injection studies
  * [Test injections (old)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-(old))
+ * [Test injections with XPHM](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM)
