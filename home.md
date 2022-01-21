@@ -3,5 +3,6 @@
 This project is created to investigate the effect of Higher modes on the estimation of the Spin Induced Quadrupole Moment parameter (kappa_s)
 
 # Injection studies
- * [Test injections (old)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-(old))
+ * [Production runs - set 1](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Production-runs---set-1)
  * [Test injections with XPHM](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM)
+ * [Test injections (old)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-(old))
