@@ -15,7 +15,7 @@ This is a dedicated page to perform various analyses to see the measurability of
 | q=5 | | | | | | 
 | q=10 | | | | | |
 
-* Edge on binary, total mass = 100, q=1,3,5,10 (PhenomXPHM waveform model for both injections and recovery) 
+* Edge on binary, total mass = 30, Fixed SNR=40, q=1,3,5,10 (PhenomXPHM waveform model for both injections and recovery) 
 
 | Configuration | Run location | LDG cluster location | Results | More investigation needed or not | Any other comments | 
 |---------------|--------------|----------------------|---------|----------------------------------|--------------------| 
