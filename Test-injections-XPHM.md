@@ -19,6 +19,7 @@
 * Comparison pages between different waveforms:
   * run04: 
     * [BBH run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_bbh_pv2_xp_xphm/home.html)
+    * [ks run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_ks_pv2_xp_xphm/home.html)
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
