@@ -1,17 +1,18 @@
-[[_TOC_]]
-
-# Test runs for bug fix in XPHM (m1=30, m2=20)
-
+* Contact: divyajyoti.nln
 * env used: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
   * this env is a clone of the git branches:
   * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
   * <https://git.ligo.org/nv.krishnendu/bilby/-/commits/kappa_bilby_03May2021> for bilby
 * Sampler: dynesty
-* IFOs: H1, L1, V1
-* Contact: divyajyoti.nln
-* Recovery prior on kappa: \[-500,500\]
-* All injections are zero-noise, test runs have nlive=500, nact=5
 * These are sanity checks for the new bug fix in XPHM waveform 
+
+[[_TOC_]]
+
+# m1=30, m2=20
+
+* IFOs: H1, L1, V1
+* Recovery prior on kappa: \[-500,500\]
+* All injections are zero-noise, `nlive=500`, `nact=5`
 * Comparison pages between different waveforms:
   * run04: 
     * [BBH run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_bbh_pv2_xp_xphm/home.html)
