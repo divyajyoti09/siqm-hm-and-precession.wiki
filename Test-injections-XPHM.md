@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-## Table 1: m1=30, m2=20 (test runs for bug fix in XPHM)
+# Test runs for bug fix in XPHM (m1=30, m2=20)
 
 * env used: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
   * this env is a clone of the git branches:
@@ -12,14 +12,51 @@
 * Recovery prior on kappa: \[-500,500\]
 * All injections are zero-noise, test runs have nlive=500, nact=5
 * These are sanity checks for the new bug fix in XPHM waveform 
-* Spin parameter sets used:
-  * set 1: `spin1x=0.1`, `spin1y=0.1`, `spin1z=1/6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.25`.
-  * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
-  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
 * Comparison pages between different waveforms:
   * run04: 
     * [BBH run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_bbh_pv2_xp_xphm/home.html)
     * [ks run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_ks_pv2_xp_xphm/home.html)
+
+## Table 4: HM aligned spin injection, HM aligned spin recovery
+
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run04 - bbh | PhenomHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | PhenomHM | HM aligned spin injection, HM aligned spin recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_hm/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_hm/` | Network SNR~54                                                                                        |
+| 2. | run04 - ks  | PhenomHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | PhenomHM | HM aligned spin injection, HM aligned spin recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_hm/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_hm/` | Network SNR~54                                                                                        |
+| 3. | run04 - bbh | XHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XHM | HM aligned spin injection, HM aligned spin recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xhm/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xhm/` | Network SNR~54                                                                                        |
+| 4. | run04 - ks  | XHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XHM | HM aligned spin injection, HM aligned spin recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xhm/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xhm/` | Network SNR~54                                                                                        |
+
+
+## Table 3: Aligned spin injection, precessing recovery
+
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run04 - bbh | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_pv2/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_pv2/` | Network SNR~53                                                                                        |
+| 2. | run04 - ks  | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_pv2/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_pv2_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_pv2/` | Network SNR~53                                                                                        |
+| 3. | run04 - bbh | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xp/` | Network SNR~53                                                                                        |
+| 4. | run04 - ks  | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xp/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_xp_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xp/` | Network SNR~53                                                                                        |
+
+## Table 2: HM aligned spin injection, HM precessing recovery
+
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run04 - bbh<br/>:heavy_check_mark: | XPHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XPHM | HM - aligned spin injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xphm/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xphm/` | Network SNR~54, posteriors well converged.                                                                                        |
+| 2. | run04 - ks  | XPHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XPHM | HM - aligned spin injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xphm/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_xphm_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xphm/` | Network SNR~54, mass and spin posteriors are shifted, kappa posterior is very tightly constrained.    |
+
+## Table 1: HM precessing injection, HM precessing recovery
+
+* Spin parameter sets used:
+  * set 1: `spin1x=0.1`, `spin1y=0.1`, `spin1z=1/6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.25`.
+  * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
@@ -29,9 +66,3 @@
 | 4. | run_02 - ks<br/>:heavy_check_mark: | XPHM | `iota=0`, `chi_p=0.3`, `chi_eff=0.2` (spins set 1) | XPHM | HM - precessing injection, HM - precessing recovery | COMPLETE. | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run02/ks_xphm/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run02/comparison_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run01_02/test_ks_xphm/run02` | Network SNR~34, m_chirp, chi_eff, chi_p, dL, kappa_s posteriors converged. Other posteriors jittery.                                                                                      |
 | 5. | run03 - bbh<br/>:heavy_check_mark: | XPHM | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XPHM | HM - precessing injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run03/bh_xphm/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run03/bh_xphm/` | Network SNR~55, Posteriors well converged.                                                            |
 | 6. | run03 - ks  | XPHM | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XPHM | HM - precessing injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run03/ks_xphm/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run03/comparison_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run03/ks_xphm/` | Network SNR~55, mass and spin posteriors are shifted, kappa posterior is very tightly constrained.    |
-| 7. | run04 - bbh<br/>:heavy_check_mark: | XPHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XPHM | HM - aligned spin injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xphm/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xphm/` | Network SNR~54, posteriors well converged.                                                                                        |
-| 8. | run04 - ks  | XPHM | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XPHM | HM - aligned spin injection, HM - precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xphm/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_xphm_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xphm/` | Network SNR~54, mass and spin posteriors are shifted, kappa posterior is very tightly constrained.    |
-| 9. | run04 - bbh | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_pv2/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_pv2/` | Network SNR~53                                                                                        |
-| 10. | run04 - ks  | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_pv2/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_pv2_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_pv2/` | Network SNR~53                                                                                        |
-| 11. | run04 - bbh | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/bh_xp/` | Network SNR~53                                                                                        |
-| 12. | run04 - ks  | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xp/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_xp_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/ks_xp/` | Network SNR~53                                                                                        |
