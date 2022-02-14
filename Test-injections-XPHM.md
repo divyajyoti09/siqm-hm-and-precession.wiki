@@ -17,6 +17,8 @@
   * run04: 
     * [BBH run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_bbh_pv2_xp_xphm/home.html)
     * [ks run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_ks_pv2_xp_xphm/home.html)
+    * [ks run comparison PhenomHM, XHM, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_ks_hm_xhm_xphm/home.html)
+    * [ks run comparison XP, XHM, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_ks_xp_xhm_xphm/home.html)
 
 ## Table 4: HM aligned spin injection, HM aligned spin recovery
 
