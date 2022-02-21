@@ -8,11 +8,11 @@
 
 [[_TOC_]]
 
-# m1=30, m2=20
+# m1=30, m2=20 (`nlive=500`, `nact=5`)
 
 * IFOs: H1, L1, V1
 * Recovery prior on kappa: \[-500,500\]
-* All injections are zero-noise, `nlive=500`, `nact=5`
+* All injections are zero-noise
 * Comparison pages between different waveforms:
   * run04: 
     * [BBH run comparison Pv2, XP, XPHM](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run04/comparison_bbh_pv2_xp_xphm/home.html)
