@@ -8,6 +8,33 @@
 
 [[_TOC_]]
 
+# m1=30, m2=20 (`nlive=2000`, `nact=10`)
+
+* IFOs: H1, L1, V1
+* Recovery prior on kappa: \[-500,500\]
+* All injections are zero-noise
+
+## Table 2: Aligned spin injection, aligned spin recovery
+
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run07 - bbh_aligned_spin | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/bh_pv2_aligned_spin/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/bh_pv2_aligned_spin/` | Network SNR~53. Bimodal mass parameters (except `mchirp`), `chi_eff` recovered.                                                                                     |
+| 2. | run07 - ks_aligned_spin<br/>:heavy_check_mark: | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/ks_pv2_aligned_spin/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/ks_pv2_aligned_spin/` | Network SNR~53, `spins not recovered. `ks` recovered.  `chi_eff` borderline recovery. Masses recovered. `ks` recovered.                                                                                       |
+
+## Table 1: Aligned spin injection, precessing recovery
+
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run07 - bbh<br/>:heavy_check_mark: | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/bh_pv2/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/bh_pv2/` | Network SNR~53. Parameters except `chi_p` recovered.                                                                                     |
+| 2. | run07 - ks  | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, precessing recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/ks_pv2/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run07/ks_pv2/` | Network SNR~53, spins not recovered. `ks` recovered.                                                                                         |
+
+
 # m1=30, m2=20 (`nlive=500`, `nact=5`)
 
 * IFOs: H1, L1, V1
