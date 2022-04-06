@@ -8,11 +8,12 @@
 
 [[_TOC_]]
 
-# m1=30, m2=20 (`nlive=2000`, `nact=10`)
+# m1=30, m2=20 (updated sampler settings)
 
 * IFOs: H1, L1, V1
 * Recovery prior on kappa: \[-500,500\]
 * All injections are zero-noise
+* Sampler settings: `nlive=2000`, `nact=10` unless stated otherwise.
 
 ## Table 3: Precessing spin injection, precessing spin recovery
 
@@ -25,6 +26,8 @@
 | 2. | run08 - ks | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_pv2_bbh_ks/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2/` | Network SNR~54, `mchirp`, `chi_eff`, `chi_p`, `ks` recovered. Some other parameters not recovered.                                                                                        |
 | 3. | run08 - bbh<br/>:heavy_check_mark: | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp/home.html)<br/>[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_bbh_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp/` | Network SNR~54                                                                                        |
 | 4. | run08 - ks<br/>:interrobang: | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp/home.html)<br/>[Comparison with bbh](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_xp_bbh_ks/home.html)<br/>[Comparison with Pv2 run](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp/` | Network SNR~54, `mchirp`, `chi_eff` and kappa not recovered.                                                                                        |
+| 5. | run08 - ks_nact_30 | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30/` | Network SNR~54, `nact=30`                                                                     |
+| 6. | run08 - ks_nact_50 | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_50/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_50/` | Network SNR~54, `nact=50`                                                                           |
 
 ## Table 2: Aligned spin injection, aligned spin recovery
 
