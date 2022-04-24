@@ -8,6 +8,26 @@
 
 [[_TOC_]]
 
+# m1=10, m2=5
+
+* IFOs: H1, L1, V1
+* Recovery prior on kappa: \[-200, 200\] unless stated otherwise
+* All injections are zero-noise
+* Sampler settings: (unless stated otherwise)
+   * `nlive=2000`, `nact=10` for Pv2 runs
+   * `nlive=2000`, `nact=30` for XP runs
+
+## Table 4: Precessing spin injection, precessing spin recovery
+
+* Spin parameter sets used:
+  * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run09 - ks_fmax_290<br/>:x: | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run09/ks_pv2_fmax_290/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run09/ks_pv2_fmax_290/` | Network SNR~19, parameters not recovered.                                                                      |
+| 2. | run10 - ks_fmax_290 | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run10/ks_pv2_fmax_290/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run10/ks_pv2_fmax_290/` | Network SNR~30                                                                                  |
+| 3. | run10 - ks_fmax_290 | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run10/ks_xp_fmax_290/overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run10/ks_xp_fmax_290/` | Network SNR~30                                                                                  |
+
 # m1=30, m2=20
 
 * IFOs: H1, L1, V1
