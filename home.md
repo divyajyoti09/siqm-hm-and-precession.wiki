@@ -6,3 +6,4 @@ This project is created to investigate the effect of Higher modes on the estimat
  * [Production runs - set 1](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Production-runs---set-1)
  * [Test injections with XPHM](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM)
  * [Test injections (old)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-(old))
+ * [Test injections XPHM (low settings)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM-(low-settings))
