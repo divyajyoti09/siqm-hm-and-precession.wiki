@@ -8,5 +8,5 @@ This project is created to investigate the effect of Higher modes on the estimat
  * [Test injections (old)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-(old))
  * [Test injections XPHM (low settings)](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM-(low-settings))
 
-##Waveform plots
+## Waveform plots
 [Link to the plot directory](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)
