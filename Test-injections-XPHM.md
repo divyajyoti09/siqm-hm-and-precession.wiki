@@ -2,7 +2,7 @@
 * env used: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
   * this env is a clone of the git branches:
   * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
-  * <https://git.ligo.org/nv.krishnendu/bilby/-/commits/kappa_bilby_03May2021> for bilby
+  * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 
