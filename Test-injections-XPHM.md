@@ -17,7 +17,7 @@
    * `nlive=2000`, `nact=10` for Pv2 runs
    * `nlive=2000`, `nact=30` for XP runs
 
-## Table 1: Precessing spin injection, precessing spin recovery
+## Table 5: Precessing spin injection, precessing spin recovery
 
 * Spin parameter sets used:
   * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
