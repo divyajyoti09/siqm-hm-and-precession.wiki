@@ -10,16 +10,16 @@
 
 [[_TOC_]]
 
-# waveform sanity checks so far
+# waveform sanity (XP/XPHM with Pv2) checks so far
 
 | Sl. No | Type | details | link to the results page| Final remarks |
 | ------ | ------|------ |------ |------ |
-| 1|Waveform plots: aligned and precessing || | |
-| 2|PE  |Non-spinning; masses: (); chi_eff, chi_p = ()| | XP matching with Pv2 for |
-| | || | |
-| | || | |
-| | || | |
-
+| 1|Waveform plots: aligned and precessing || [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)| results look fine|
+| 2 |Aligned-spin inj and rec | Masses (30+20); | | XP needs to be done|
+| 3 |Precessing-spin inj and rec | Masses (30+20); | | Mismatches between Pv2 and XP <br> BBH matches well <br> tried different sampler settings(? we start investigating)|
+| 4 |Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | | ||
+| 5|Aligned-spin inj and rec; f_isco |Masses (10+5)| | |
+| 6|Precessing-spin inj and rec; f_isco |Masses (10+5)| | |
 
 # m1=10, m2=5
 
