@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 * Contact: divyajyoti.nln
 * env used: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
   * this env is a clone of the git branches:
@@ -6,7 +8,6 @@
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 
-[[_TOC_]]
 
 # m1=10, m2=5
 
