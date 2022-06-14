@@ -10,6 +10,17 @@
 
 [[_TOC_]]
 
+# waveform sanity checks so far
+
+| Sl. No | Type | details | link to the results page| Final remarks |
+| ------ | ------|------ |------ |------ |
+| 1|Waveform plots: aligned and precessing || | |
+| 2|PE  |Non-spinning; masses: (); chi_eff, chi_p = ()| | XP matching with Pv2 for |
+| | || | |
+| | || | |
+| | || | |
+
+
 # m1=10, m2=5
 
 * IFOs: H1, L1, V1
