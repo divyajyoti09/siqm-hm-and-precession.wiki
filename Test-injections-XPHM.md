@@ -12,14 +12,14 @@
 
 # waveform sanity (XP/XPHM with Pv2) checks so far
 
-| Sl. No | Type | details | link to the results page| Final remarks |
-| ------ | ------|------ |------ |------ |
-| 1|Waveform plots: aligned and precessing || [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)| results look fine|
-| 2 |Aligned-spin inj and rec | Masses (30+20); | | XP needs to be done|
-| 3 |Precessing-spin inj and rec | Masses (30+20); | | Mismatches between Pv2 and XP <br> BBH matches well <br> tried different sampler settings(? we start investigating)|
-| 4 |Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | | ||
-| 5|Aligned-spin inj and rec; f_isco |Masses (10+5)| | |
-| 6|Precessing-spin inj and rec; f_isco |Masses (10+5)| | |
+| S. No. | Type | details | link to the results page| Final remarks |
+|--------|------|---------|-------------------------|---------------|
+| 1      | Waveform plots: aligned and precessing | | [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)| results look fine |
+| 2      | Aligned-spin inj and rec | Masses (30+20); | | XP needs to be done|
+| 3      | Precessing-spin inj and rec | Masses (30+20); | | Mismatches between Pv2 and XP <br> BBH matches well <br> tried different sampler settings(? we start investigating)|
+| 4      | Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | Largely consistent, `ks` posterior for XP is tighter than Pv2 posterior. |
+| 5      | Aligned-spin inj and rec; f_isco | Masses (10+5)| | |
+| 6      | Precessing-spin inj and rec; f_isco |Masses (10+5)| | |
 
 # m1=10, m2=5
 
@@ -57,7 +57,7 @@
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
 | 1. | run08 - ks_positive_prior | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                          |
-| 2. | run08 - ks_positive_prior | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                   |
+| 2. | run08 - ks_positive_prior | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/home.html)<br/>[Comparison with XP run](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                   |
 
 ## Table 3: Precessing spin injection, precessing spin recovery
 
