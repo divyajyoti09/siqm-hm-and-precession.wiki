@@ -14,10 +14,10 @@
 
 | S. No. | Type | details | link to the results page| Final remarks |
 |--------|------|---------|-------------------------|---------------|
-| 1      | Waveform plots: aligned and precessing | | [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)| results look fine |
-| 2      | Aligned-spin inj and rec | Masses (30+20); | | XP needs to be done|
-| 3      | Precessing-spin inj and rec | Masses (30+20); | | Mismatches between Pv2 and XP <br> BBH matches well <br> tried different sampler settings(? we start investigating)|
-| 4      | Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | Largely consistent, `ks` posterior for XP is tighter than Pv2 posterior. |
+| 1      | Waveform plots: aligned and precessing | | [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/waveform_plots/)| results look fine                                                                         |
+| 2      | Aligned-spin inj and rec | Masses (30+20); | | XP needs to be done                 |
+| 3      | Precessing-spin inj and rec | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_pv2_xp_nact_50/home.html) | Mismatches between Pv2 and XP, spin and `ks` posteriors are shifted for XP. <br> BBH matches well <br> tried different sampler settings(? we start investigating)                                                                                |
+| 4      | Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | Largely consistent, `ks` posterior for XP is tighter than Pv2 posterior.                                                                           |
 | 5      | Aligned-spin inj and rec; f_isco | Masses (10+5)| | |
 | 6      | Precessing-spin inj and rec; f_isco |Masses (10+5)| | |
 
