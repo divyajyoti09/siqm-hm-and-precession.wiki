@@ -1,10 +1,17 @@
 
 
 * Contact: divyajyoti.nln
-* env used: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
-  * this env is a clone of the git branches:
-  * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
-  * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
+* envs used: 
+  * /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
+    * nickname used in tables: `env:kappa_bilby_4Jan2022`
+    * this env is a clone of the git branches:
+    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
+    * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
+  * /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_13Jun2022
+    * nickname used in tables: `env:kappa_bilby_13Jan2022`
+    * this env is a clone of the git branches:
+    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
+    * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 
@@ -32,6 +39,7 @@
 
 ## Table 1: Precessing spin injection, precessing spin recovery
 
+* `env:kappa_bilby_4Jan2022`
 * Spin parameter sets used:
   * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
 
@@ -56,11 +64,12 @@
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
-| 1. | run08 - ks_positive_prior | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                          |
-| 2. | run08 - ks_positive_prior | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/home.html)<br/>[Comparison with XP run](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                   |
+| 1. | run08 - ks_positive_prior<br/>`env:kappa_bilby_4Jan2022` | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                          |
+| 2. | run08 - ks_positive_prior<br/>`env:kappa_bilby_4Jan2022` | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/home.html)<br/>[Comparison with XP run](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/` | Network SNR~54, `nact=50`, `kappa=0` excluded on the border.                                                   |
 
 ## Table 3: Precessing spin injection, precessing spin recovery
 
+* `env:kappa_bilby_4Jan2022`
 * Spin parameter sets used:
   * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`.
 
@@ -77,6 +86,7 @@
 
 ## Table 2: Aligned spin injection, aligned spin recovery
 
+* `env:kappa_bilby_4Jan2022`
 * Spin parameter sets used:
   * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
 
@@ -87,6 +97,7 @@
 
 ## Table 1: Aligned spin injection, precessing recovery
 
+* `env:kappa_bilby_4Jan2022`
 * Spin parameter sets used:
   * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
 
