@@ -2,16 +2,21 @@
 
 * Contact: divyajyoti.nln
 * envs used: 
-  * /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
+  * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022
     * nickname used in tables: `env:kappa_bilby_4Jan2022`
     * this env is a clone of the git branches:
     * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal
     * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
-  * /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4July2022
+  * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4July2022
     * nickname used in tables: `env:kappa_bilby_4July2022`
     * this env is a clone of the git branches:
     * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July)
     * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
+  * LHO: /home/divyajyoti.nln/.conda/envs/kappa_bilby_20July22
+    * nickname used in tables: `env:kappa_bilby_20July22`
+    * this env is a clone of the git branches:
+    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July)
+    * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 
@@ -68,6 +73,8 @@
 | 2. | run08 - ks_positive_prior<br/>`env:kappa_bilby_4Jan2022` | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/home.html)<br/>[Comparison with XP run](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/comparison_ks_positive_prior_pv2_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2_positive_prior/` | Network SNR~54, `nact=30`, `kappa=0` excluded on the border.                                                   |
 | 3. | run11 - ks_positive_prior<br/>`env:kappa_bilby_4July2022`<br/>Component in mass prior with sampling in `Mc`, `q` | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run11/ks_pv2_positive_prior//overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run11/ks_pv2_positive_prior/` | Network SNR~54                                                                                |
 | 4. | run11 - ks_positive_prior<br/>`env:kappa_bilby_4July2022`<br/>Component in mass prior with sampling in `Mc`, `q` | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run11/ks_xp_positive_prior//overview.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run11/ks_xp_positive_prior/` | Network SNR~54                                                                                |
+| 5. | run12 - ks_positive_prior<br/>`env:kappa_bilby_20July22`<br/>Component in mass prior with sampling in `Mc`, `q` | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run11/ks_pv2_positive_prior//overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/ks_pv2_positive_prior/` | Network SNR~54                                                                                |
+| 6. | run12 - ks_positive_prior<br/>`env:kappa_bilby_20July22`<br/>Component in mass prior with sampling in `Mc`, `q` | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_xp_positive_prior//overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/ks_xp_positive_prior/` | Network SNR~54                                                                                |
 
 ## Table 3: Precessing spin injection, precessing spin recovery
 
