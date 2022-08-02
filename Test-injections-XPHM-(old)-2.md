@@ -12,11 +12,6 @@
     * this env is a clone of the git branches:
     * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July)
     * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021> for bilby
-  * LHO: /home/divyajyoti.nln/.conda/envs/kappa_bilby_20July22
-    * nickname used in tables: `env:kappa_bilby_20July22`
-    * this env is a clone of the git branches:
-    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July)
-    * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 
