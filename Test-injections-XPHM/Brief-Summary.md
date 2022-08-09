@@ -30,13 +30,10 @@ Here we discuss a brief summary of the findings from the PhenomXP/PhenomXPHM com
    - All the comparison pages are accessible from this [link](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/)
    
 #### ks_positivePrior_PhenomPv2
-![mc_pv2_ksP](uploads/59a91742e0102abfa1304942fa77400f/mc_pv2_ksP.png)
-
-![q_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/q_pv2_ksP.png)
-
-![chieff_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/chieff_pv2_ksP.png)
-
-![chip_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/chip_pv2_ksP.png)
+- ![mc_pv2_ksP](uploads/59a91742e0102abfa1304942fa77400f/mc_pv2_ksP.png)
+- ![q_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/q_pv2_ksP.png)
+- ![chieff_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/chieff_pv2_ksP.png)
+- ![chip_pv2_ksP](uploads/e26170ad057e73079b4dfb23da42ed3e/chip_pv2_ksP.png)
 #### ks_symmetricPrior_PhenomPv2
 ![mc_pv2_ksS](uploads/59a91742e0102abfa1304942fa77400f/mc_pv2_ksS.png)
 ![q_pv2_ksS](uploads/e26170ad057e73079b4dfb23da42ed3e/q_pv2_ksS.png)
