@@ -53,9 +53,13 @@ Here we discuss a brief summary of the findings from the PhenomXP/PhenomXPHM com
 - ![chieff_xp_ksS](uploads/e5a087330dcbfef509d70fe7c4424edc/chieff_xp_ksS.png)
 - ![chip_xp_ksS](uploads/b6b2f31c02e29ffafe418baec8f6a891/chip_xp_ksS.png)
 - ![ks_xp_ksS](uploads/dffd91f04c19c7c8c81bfd8831e97f02/ks_xp_ksS.png)
+
 #### Summary
+
      - The last bug-fix doesn't affect PhenomXP results
      - We may still investigate the differences: 
+     
 #### To-Do
+
      - Why phenompv2 results have changed from the previous installation to this one
      - Lunch more cases for PhenomXP 
