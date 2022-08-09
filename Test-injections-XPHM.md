@@ -1,6 +1,7 @@
 
 
 * Contact: divyajyoti.nln
+* Brief summary of the last investigation is [here](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM/Brief-Summary#summary)
 * envs used: 
   * LHO: /home/divyajyoti.nln/.conda/envs/kappa_bilby_20July22
     * nickname used in tables: `env:kappa_bilby_20July22`
