@@ -24,6 +24,23 @@
 | 5      | Aligned-spin inj and rec; f_isco | Masses (10+5)| | |
 | 6      | Precessing-spin inj and rec; f_isco | Masses (10+5)|  |  |
 
+# Comparisons between old installation in CIT and new installation in LHO:
+* old installation in CIT: 
+  * location: `/home/divyajyoti.nln/anaconda3/envs/kappa_bilby_4Jan2022`
+  * bilby installed from: https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021
+  * lal installed from: https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp (commit a900445f20c231895173c86e80aa0bfd50ad29b2)
+* new installation in LHO:
+  * location: `/home/divyajyoti.nln/.conda/envs/kappa_bilby_20July22`
+  * bilby installed from: https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase
+  * lal installed from: https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp (latest commit)
+
+| S. No. | Run type | Old run<br/>(CIT) | CIT run dir | New run<br/>(LHO) | LHO run dir | Comparison page | Remarks |
+|--------|----------|-------------------|-------------|-------------------|-------------|-----------------|--------------|
+| 1.     | bh_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_pv2` |  |  |
+| 2.     | ks_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_pv2` | [home.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2/home.html) |  |
+| 3.     | bh_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_xp` |  |  |
+| 4.     | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_xp` |  |  |
+
 # m1=30, m2=20
 
 * IFOs: H1, L1, V1
