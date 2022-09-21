@@ -1,5 +1,3 @@
-
-
 * Contact: divyajyoti.nln
 * Brief summary of the last investigation is [here](https://git.ligo.org/divyajyoti.nln/siqm-hm-and-precession/-/wikis/Test-injections-XPHM/Brief-Summary#summary)
 * envs used: 
@@ -34,12 +32,23 @@
   * bilby installed from: https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase
   * lal installed from: https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp (latest commit)
 
+## Table 2: Exactly same runs
+
 | S. No. | Run type | Old run<br/>(CIT) | CIT run dir | New run<br/>(LHO) | LHO run dir | Comparison page | Remarks |
 |--------|----------|-------------------|-------------|-------------------|-------------|-----------------|--------------|
 | 1.     | bh_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_pv2` |  |  |
 | 2.     | ks_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_pv2` | [home.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2/home.html) |  |
 | 3.     | bh_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_xp` |  |  |
 | 4.     | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_xp` |  |  |
+
+## Table 1: Same runs but different mass priors
+
+| S. No. | Run type | Old run<br/>(CIT) | CIT run dir | New run<br/>(LHO) | LHO run dir | Comparison page | Remarks |
+|--------|----------|-------------------|-------------|-------------------|-------------|-----------------|--------------|
+| 1.     | bh_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_pv2` | run12 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/bh_pv2` |  |  |
+| 2.     | ks_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2` | run12 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_pv2` | [home.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2/home.html) |  |
+| 3.     | bh_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp` | run12 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/bh_xp` |  |  |
+| 4.     | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run12 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_xp` |  |  |
 
 # m1=30, m2=20
 
@@ -69,7 +78,9 @@
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
-| 1. | run12 - ks | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_pv2/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/ks_pv2/` | Network SNR~54                                                                                        |
+| 1. | run12 - bbh | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/bh_pv2/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/bh_pv2/` |                                    |
+| 2. | run12 - ks | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_pv2/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/ks_pv2/` | Network SNR~54                                                                                        |
+| 3. | run12 - bbh | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/bh_xp/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/bh_xp/` |                                     |
 | 2. | run12 - ks | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | XP | Precessing spin injection and recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/ks_xp/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run12/ks_xp/` | : Network SNR~54                                                                                        |
 | 3. | run13 - ks | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | Precessing spin injection and recovery, Uniform in `chirp_mass` and `q` | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_pv2/home.html)<br/>[Comparison with run12](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/compare_run_12_13/ks_pv2/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run13/ks_pv2/` | Network SNR~54                                                                                        |
 | 4. | run13 - ks_lal | Pv2 | `iota=30 deg`, `chi_p=0.3`, `chi_eff=0.5` (spins set 2) | Pv2 | LALInference run, Precessing spin injection and recovery, Uniform in `chirp_mass` and `q` | RUNNING |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4July2022/run13/ks_pv2_lal/` |                                |
