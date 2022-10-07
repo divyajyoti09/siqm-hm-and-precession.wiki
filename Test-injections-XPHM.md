@@ -37,7 +37,7 @@
 | S. No. | Run type | Old run<br/>(CIT) | CIT run dir | New run<br/>(LHO) | LHO run dir | Comparison page | Remarks |
 |--------|----------|-------------------|-------------|-------------------|-------------|-----------------|--------------|
 | 1.     | bh_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_pv2` |  |  |
-| 2.     | ks_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_pv2` | [home.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2/home.html) |  |
+| 2.     | ks_pv2 | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_pv2` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_pv2` | [Comparison-page](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2/home.html) |  |
 | 3.     | bh_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_xp` |  |  |
 | 4.     | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_xp` |  |  |
 
