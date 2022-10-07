@@ -41,6 +41,9 @@
 | 3.     | bh_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/bh_xp` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/bh_xp` | [Comparison-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/bh_xp/home.html) |  |
 | 4.     | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_xp` | [Comparison-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_xp/home.html) |  |
 
+* [Comparison of ks_pv2_run08 CIT bilby run with ks_pv2_lal_run13 LHO run](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2_run08_bilby_run13_lal/home.html)
+* [Comparison of ks_pv2_run13 LHO with the corresponding lal run on LHO](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/comparison_ks_pv2_bilby_lal/home.html)
+
 ## Table 1: Same runs but different mass priors
 
 | S. No. | Run type | Old run<br/>(CIT) | CIT run dir | New run<br/>(LHO) | LHO run dir | Comparison page | Remarks |
