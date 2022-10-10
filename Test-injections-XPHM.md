@@ -47,6 +47,10 @@
 | 4.<br/>:interrobang: | ks_xp | run08 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_4Jan2022_env/run08/ks_xp_nact_30` | run13 | `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/ks_xp` | [Comparison-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_xp/home.html) | Mass, spins, and kappa posteriors are consistent but kappa=0 is borderline recovery. |
 
 * [Comparison of ks_pv2_run08 CIT bilby run with ks_pv2_lal_run13 LHO run](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/compare_envs_kappa_bilby_4Jan2022_20July22/run08_run13/ks_pv2_run08_bilby_run13_lal/home.html)
+   * Remarks: LAL posteriors are jittery because only 3 chains completed successfully but are centered around the injection values. 
+   * `chirp_mass` for both runs matches but the other mass posteriors are shifted considerably for Bilby run.
+   * Spin posteriors are largely consistent, especially `chi_eff` and `chi_p`
+   * kappa posteriors are consistent with 0 within 90%
 * [Comparison of ks_pv2_run13 LHO with the corresponding lal run on LHO](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run13/comparison_ks_pv2_bilby_lal/home.html)
 
 ## Table 1: Same runs but different mass priors
