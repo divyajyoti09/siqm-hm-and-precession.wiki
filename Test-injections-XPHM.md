@@ -86,8 +86,8 @@
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
-| 1. | run17 - ks | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XP | Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/` |                                        |
-| 2. | run17 - ks | XPHM | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XPHM | HM Precessing spin injection and recovery | RUNNING | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/` |                                        |
+| 1. | run17 - ks | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XP | Precessing spin injection and recovery | COMPLETE with 2 chains | [Results](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/` |                                        |
+| 2. | run17 - ks | XPHM | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XPHM | HM Precessing spin injection and recovery | Ran out of memory | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/` |                                        |
 
 ## Table 5: Precessing spin injection, precessing spin recovery (env: kappa_bilby_9Nov22)
 
