@@ -77,6 +77,19 @@
 * All injections are zero-noise
 * Sampler settings: `nlive=2000`, `nact=10` unless stated otherwise.
 
+## Table 7: Aligned spin injection, aligned spin recovery
+
+* `env:kappa_bilby_20July22`
+* Spin parameter sets used:
+  * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
+
+| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
+|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
+| 1. | run18 - bbh_aligned_spin | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/` | Network SNR~53.                                                                                                  |
+| 2. | run18 - ks_aligned_spin | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | TERMINATED, need to investigate |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_pv2_aligned_spin/` |                                                                                                   |
+| 3. | run18 - bbh_aligned_spin | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | TERMINATED, need to investigate | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/` |                                                                                                   |
+| 4. | run18 - ks_aligned_spin | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | TERMINATED, need to investigate |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_aligned_spin/` |                                                                                                   |
+
 ## Table 6: Negative precessing spin injection (env: kappa_bilby_20July22)
 
 * `env:kappa_bilby_20July22`
