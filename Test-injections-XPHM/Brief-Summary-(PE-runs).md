@@ -10,8 +10,11 @@ Here we discuss a brief summary of the findings from the PhenomXP/PhenomXPHM com
    - All the comparison pages are accessible from this link
    
 ## Precessing spin injection and recovery: ks symmetric prior. Pv2 vs XP
+### BBH run
 - ![combined_bh_pv2_xp_1d_posterior_chi_eff](uploads/a0c29cec0d72bcac6d5447c2bb04ab6e/combined_bh_pv2_xp_1d_posterior_chi_eff.png)
 - ![combined_bh_pv2_xp_1d_posterior_chirp_mass](uploads/bacaac78515b73af2d9584b5487e2e5c/combined_bh_pv2_xp_1d_posterior_chirp_mass.png)
+
+### SIQM run
 
 
 ## Summary
