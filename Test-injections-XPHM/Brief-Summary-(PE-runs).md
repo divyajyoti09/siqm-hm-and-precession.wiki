@@ -27,6 +27,15 @@ chi_eff | m_chirp |
 ![combined_ks_pv2_xp_1d_posterior_dQuadMonS](uploads/e88063705a0ed7adfe8ba0b70b459138/combined_ks_pv2_xp_1d_posterior_dQuadMonS.png)
 
 ## Precessing spin injection and recovery: ks positive prior. Pv2 vs XP
+### SIQM run
+
+chi_eff | m_chirp |
+:------:|:-------:|
+![combined_ks_pv2_xp_1d_posterior_chi_eff](uploads/b69d8c10a0d55b1394a30f0a7aa195f6/combined_ks_pv2_xp_1d_posterior_chi_eff.png) | ![combined_ks_pv2_xp_1d_posterior_chirp_mass](uploads/16c6877f65ef0d985aa6082722e7d4c3/combined_ks_pv2_xp_1d_posterior_chirp_mass.png)
+
+#### ks
+
+![combined_ks_pv2_xp_1d_posterior_dQuadMonS](uploads/431c5da1da340b2313ba9bde6f3178ff/combined_ks_pv2_xp_1d_posterior_dQuadMonS.png)
 
 ## Summary
 
