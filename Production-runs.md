@@ -4,7 +4,7 @@
 
 This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
 
-## Models assuming Higher modes and precession (self recovery)
+## XPHM injection and recovery
 
 * Face on binary, total mass = 30, Fixed SNR=40, q=1,3,5,10 (PhenomXPHM waveform model for both injections and recovery)
 
