@@ -1,9 +1,8 @@
 [[_TOC_]]
 
-# Production Runs
-
 This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
 
+# Set 1: Inclination$`=30^o`$, $`\chi_{eff}=0.5`$, $`chi_p=0.3`$
 ## XPHM injection and recovery
 
 * Face on binary, total mass = 30, Fixed SNR=40, q=1,3,5,10 (PhenomXPHM waveform model for both injections and recovery)
