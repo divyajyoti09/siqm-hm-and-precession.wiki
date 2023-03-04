@@ -29,7 +29,7 @@ This is a dedicated page to perform various analyses to see the measurability of
 | q=5 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp` |  |                                                                                        |
 | q=5 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp` |  |                                                                                        |
 
-### Table 1: XP injection, XP recovery
+### Table 1: XP injection and recovery
 
 | Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments | 
 |---------------|--------------|----------------------|---------|----------------------------------|--------------------| 
