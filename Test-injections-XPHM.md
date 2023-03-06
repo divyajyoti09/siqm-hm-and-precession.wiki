@@ -4,13 +4,18 @@
   * LHO: /home/divyajyoti.nln/.conda/envs/kappa_bilby_20July22
     * nickname used in tables: `env:kappa_bilby_20July22`
     * this env is a clone of the git branches:
-    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July)
+    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July 2022)
     * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
   * LHO: /home/divyajyoti.nln/.conda/envs/kappa_bilby_9Nov22
     * nickname used in tables: `env:kappa_bilby_9Nov22`
     * this env is a clone of the git branches:
     * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
     * LAL is installed by default when installing `gw_requirements.txt` by bilby.
+  * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_2Mar23_xp
+    * nickname used in tables: `env:kappa_bilby_2Mar23_xp`
+    * this env is a clone of the git branches:
+    * <https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp> for lal (this was updated in July 2022)
+    * <https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase> for bilby
 * Sampler: dynesty
 * These are sanity checks for the new bug fix in XPHM waveform 
 * Symbols and their meanings:
@@ -79,16 +84,21 @@
 
 ## Table 7: Aligned spin injection, aligned spin recovery
 
-* `env:kappa_bilby_20July22`
+* envs:
+  * `kappa_bilby_20July22`
+  * `kappa_bilby_2Mar23_xp`
 * Spin parameter sets used:
   * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
 
 | S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
 |--------|-----|--------------------|--------------------|-------------------|--------|--------|---------------|--------|----------|
-| 1. | run18 - bbh_aligned_spin | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/` | Network SNR~53.                                                                                                  |
-| 2.<br/>:hourglass_flowing_sand: | run18 - ks_aligned_spin | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | RELAUNCHED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_pv2_aligned_spin/` |                                                                                                   |
-| 3.<br>:hourglass_flowing_sand: | run18 - bbh_aligned_spin | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RELAUNCHED | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/` |                                                                                                   |
-| 4.<br>:hourglass_flowing_sand: | run18 - ks_aligned_spin | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RELAUNCHED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_aligned_spin/` |                                                                                                   |
+| 1.<br/>:white_check_mark: | run18 - bbh_aligned_spin<br/>`kappa_bilby_20July22` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/` | Network SNR~53.                                                                                                  |
+| 2.<br/>:x: | run18 - ks_aligned_spin<br/>`kappa_bilby_20July22` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_pv2_aligned_spin/` | `EOF error: Ran out of input`                                                                                                  |
+| 3.<br>:x: | run18 - bbh_aligned_spin<br/>`kappa_bilby_20July22` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/` | `EOF error: Ran out of input`                                                                                                  |
+| 4.<br>:x: | run18 - ks_aligned_spin<br/>`kappa_bilby_20July22` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_aligned_spin/` | `EOF error: Ran out of input`                                                                                                  |
+| 5.<br/>:hourglass_flowing_sand: | run19 - ks_aligned_spin<br/>`kappa_bilby_2Mar23_xp` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | RUNNING |  | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/` |                                                                                                   |
+| 6.<br/>:hourglass_flowing_sand: | run19 - bh_aligned_spin<br/>`kappa_bilby_2Mar23_xp` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RUNNING |  | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_aligned_spin/` | |
+| 7.<br/>:hourglass_flowing_sand: | run19 - ks_aligned_spin<br/>`kappa_bilby_2Mar23_xp` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RUNNING |  | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_aligned_spin/` | |
 
 ## Table 6: Negative precessing spin injection (env: kappa_bilby_20July22)
 
