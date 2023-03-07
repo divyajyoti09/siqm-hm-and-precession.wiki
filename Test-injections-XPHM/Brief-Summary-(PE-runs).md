@@ -5,12 +5,22 @@ Here we discuss a brief summary of the findings from the PhenomXP/PhenomXPHM com
 # Comprehensive Summary of all runs
 
 
-# PhenomXP comparisons
+# PhenomXP-XPHM comparisons
 
    - We use the latest siqm_xp branch with the previous: latest commit [here](https://git.ligo.org/nv.krishnendu/lalsuite/-/commit/d132237fa9015408ebac8437be94bfdfac6652ea)
    - The bilby implementation of spin-induced quadrupole moments is used for PE
    - The `old` case is from this [version of kappa_bilby](https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_03May2021) and the `new` case is from this version of [kappa_lambda](https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase)
    
+## HM precessing spin injection and recovery: ks symmetric prior. XPHM vs XP vs Pv2
+### SIQM run
+chi_eff | m_chirp
+:------:|:------:
+![combined_1d_posterior_chi_eff](uploads/fd8cbfac083b577ab5615b33cc6c10c6/combined_1d_posterior_chi_eff.png) | ![combined_1d_posterior_chirp_mass](uploads/c8ce39c21a9936d82090fcf10b04e05e/combined_1d_posterior_chirp_mass.png)
+
+#### ks
+
+![combined_1d_posterior_dQuadMonS](uploads/19bd474d32a3c17dcac4efbc4c29c73c/combined_1d_posterior_dQuadMonS.png)
+
 ## Precessing spin injection and recovery: ks symmetric prior. Pv2 vs XP
 ### BBH run
 chi_eff | m_chirp
