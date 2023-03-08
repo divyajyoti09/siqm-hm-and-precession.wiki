@@ -1,14 +1,16 @@
+_\[\[TOC\]\]_
+
 ## Common condor commands
 
 1. See the job status: \`condor_q\`
 2. Job names/details not fitting on screen: \`condor_q -wide\`
 3. Specific job IDs: \`condor_q -nobatch\`
 4. Release all the held jobs at once: \`condor_release albert.einstein\`. This applies to other condor commands as well.
-5. Remove condor job: \`condor_rm <job-id>\`
+5. Remove condor job: \`condor_rm \`
 
 ### Comands related to bilby
 
-1. Resume a failed run: 
+1. Resume a failed run:
 
    ```plaintext
    cd path/to/parent/directory/in/which/bilby_pipe/command/was/launched
@@ -17,7 +19,7 @@
 
 ## Condor hold solutions
 
-1. Hold reason: 
+1. Hold reason:
 
    ```plaintext
    The job attribute OnExitRemove expression 'NumJobCompletions > JobMaxRetries || ExitCode == 0' evaluated to UNDEFINED 
@@ -54,6 +56,6 @@
    condor_release <job-id>
    ```
 
-   Additional info on this: 
+   Additional info on this:
    * Most likely the memory reason is related to post-processing. In that case, the chain which has the same job ID as hold job will be in the post-processing stage. It would've completed sampling but there would be no result file (\`.json\` or \`.hdf5\`) created in the results folder. In this case, requesting memory is fine.
    * In case the above is not true and the chain is still sampling, this can be a memory leak. This would need further investigation.
