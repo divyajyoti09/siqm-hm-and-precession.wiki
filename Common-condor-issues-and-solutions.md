@@ -1,12 +1,12 @@
-\[\[\_TOC\_\]\]
+[[_TOC_]]
 
 ## Common condor commands
 
-1. See the job status: \`condor_q\`
-2. Job names/details not fitting on screen: \`condor_q -wide\`
-3. Specific job IDs: \`condor_q -nobatch\`
-4. Release all the held jobs at once: \`condor_release albert.einstein\`. This applies to other condor commands as well.
-5. Remove condor job: \`condor_rm \`
+1. See the job status: `condor_q`
+2. Job names/details not fitting on screen: `condor_q -wide`
+3. Specific job IDs: `condor_q -nobatch`
+4. Release all the held jobs at once: `condor_release albert.einstein`. This applies to other condor commands as well.
+5. Remove condor job: `condor_rm <job-id>`
 
 ### Comands related to bilby
 
