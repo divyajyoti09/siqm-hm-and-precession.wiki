@@ -1,4 +1,4 @@
-_\[\[TOC\]\]_
+\[\[\_TOC\_\]\]
 
 ## Common condor commands
 
