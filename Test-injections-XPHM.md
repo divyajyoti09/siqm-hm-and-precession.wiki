@@ -91,15 +91,225 @@
 * Spin parameter sets used:
   * set 3: `spin1x=0`, `spin1y=0`, `spin1z=0.6`, `spin2x=0`, `spin2y=0`, `spin2z=0.35`.
 
-| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
-|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------|--------|----------|
-| 1.<br>:white_check_mark: | run18 - bbh_aligned_spin<br>`kappa_bilby_20July22` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/` | Network SNR<span dir="">\~</span>53. |
-| 2.<br>:x: | run18 - ks_aligned_spin<br>`kappa_bilby_20July22` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_pv2_aligned_spin/` | `EOF error: Ran out of input` |
-| 3.<br>:x: | run18 - bbh_aligned_spin<br>`kappa_bilby_20July22` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/` | `EOF error: Ran out of input` |
-| 4.<br>:x: | run18 - ks_aligned_spin<br>`kappa_bilby_20July22` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | FAILED |  | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_aligned_spin/` | `EOF error: Ran out of input` |
-| 5. | run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp` | Pv2 | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | Pv2 | Aligned spin injection, aligned spin recovery | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/` |  |
-| 6.<br>:hourglass_flowing_sand: | run19 - bh_aligned_spin<br>`kappa_bilby_2Mar23_xp` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RUNNING |  | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_aligned_spin/` |  |
-| 7.<br>:hourglass_flowing_sand: | run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp` | XP | `iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3) | XP | Aligned spin injection, aligned spin recovery | RUNNING |  | CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_aligned_spin/` |  |
+<table>
+<tr>
+<th>S. No.</th>
+<th>Run</th>
+<th>injection waveform</th>
+<th>injection settings</th>
+<th>recovery waveform</th>
+<th>config</th>
+<th>Status</th>
+<th>results</th>
+<th>rundir</th>
+<th>Comments</th>
+</tr>
+<tr>
+<td>
+
+1\.<br>:white_check_mark:
+</td>
+<td>
+
+run18 - bbh_aligned_spin<br>`kappa_bilby_20July22`
+</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>Pv2</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/home.html)
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_pv2_aligned_spin/`
+</td>
+<td>
+
+Network SNR<span dir="">\~</span>53.
+</td>
+</tr>
+<tr>
+<td>
+
+2\.<br>:x:
+</td>
+<td>
+
+run18 - ks_aligned_spin<br>`kappa_bilby_20July22`
+</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>Pv2</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>FAILED</td>
+<td>
+
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_pv2_aligned_spin/`
+</td>
+<td>
+
+`EOF error: Ran out of input`
+</td>
+</tr>
+<tr>
+<td>
+
+3\.<br>:x:
+</td>
+<td>
+
+run18 - bbh_aligned_spin<br>`kappa_bilby_20July22`
+</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>XP</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>FAILED</td>
+<td>
+
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/bh_xp_aligned_spin/`
+</td>
+<td>
+
+`EOF error: Ran out of input`
+</td>
+</tr>
+<tr>
+<td>
+
+4\.<br>:x:
+</td>
+<td>
+
+run18 - ks_aligned_spin<br>`kappa_bilby_20July22`
+</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>XP</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>FAILED</td>
+<td>
+
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_aligned_spin/`
+</td>
+<td>
+
+`EOF error: Ran out of input`
+</td>
+</tr>
+<tr>
+<td>5.</td>
+<td>
+
+run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
+</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>Pv2</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/comparison_pv2_bbh_ks/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+6\.
+</td>
+<td>
+
+run19 - bh_aligned_spin<br>`kappa_bilby_2Mar23_xp`
+</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>XP</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_aligned_spin/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_aligned_spin/`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+7\.
+</td>
+<td>
+
+run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
+</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.0`, `chi_eff=0.5` (spins set 3)
+</td>
+<td>XP</td>
+<td>Aligned spin injection, aligned spin recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_aligned_spin/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/comparison_xp_bbh_ks/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_aligned_spin/`
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ## Table 6: Negative precessing spin injection (env: kappa_bilby_20July22)
 
