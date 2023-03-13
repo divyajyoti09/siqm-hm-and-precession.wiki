@@ -7,5 +7,17 @@ Derived from [here](https://git.ligo.org/walter-delpozzo/cbc-review-wiki/-/wikis
 # Description of pipeline
 # Purpose of pipeline
 # Review
+## Reviewee
+   - @divyajyoti.nln 
+## Reviewers
+   - @anuradha.gupta
+   - @ish.gupta
+   - @aditya.vijaykumar
+
+## Details of the LALSiumation review
+- Review branch: https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp/
+## Other details
+- No separate Bilby review required
 # Link to review telecons minutes
+
 # Final review statement
