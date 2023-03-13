@@ -20,7 +20,6 @@ Derived from [here](https://git.ligo.org/walter-delpozzo/cbc-review-wiki/-/wikis
 
 
 |File name| Lines modified|Reason for this modification| Reviewer| |Final comments | status|
-| | | | | | | |
 
 ## Analysis review:
  - Parameter estimation [details]
