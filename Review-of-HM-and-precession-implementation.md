@@ -18,7 +18,10 @@ Derived from [here](https://git.ligo.org/walter-delpozzo/cbc-review-wiki/-/wikis
 - Review branch: https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp/
 ## Code change details
 
-|File name| Lines modified|Reason for this modification| Reviewer|Final comments | status|
+|File name| Lines modified|Reason for this modification| Reviewer|Comments | Final status|
+|---|--- |---| ---|--- |---|
+
+
 
 ## Analysis review:
  - Parameter estimation [details]
