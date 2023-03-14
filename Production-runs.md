@@ -55,7 +55,7 @@ q=1
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
 </td>
-<td>Yes, injection lines for $\`\\chi\_{eff}\`$ and $\`\\chi_p\`$ are not correct.</td>
+<td>Yes, injection lines for $\`chi\_{eff}\`$ are not correct.</td>
 <td>Total mass has prior railing.</td>
 </tr>
 <tr>
