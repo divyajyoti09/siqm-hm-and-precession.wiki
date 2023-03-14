@@ -4,11 +4,11 @@ This is a dedicated page to perform various analyses to see the measurability of
 
 Symbols used:
 
-:100:: Run complete 
+:100: : Run complete
 
-:white_check_mark:  : Posteriors are acceptable
+:white_check_mark: : Posteriors are acceptable
 
-:interrobang: : Needs  investigation
+:interrobang: : Needs investigation
 
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
@@ -44,7 +44,7 @@ Symbols used:
 
 q=1
 
-:100: :interrobang: 
+:100: :interrobang:
 </td>
 <td>BBH</td>
 <td>
@@ -55,13 +55,8 @@ q=1
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
 </td>
-<td>
-
-Yes, injection lines for `$\\chi\_{eff}$` and \`$\\chi_p$\` are not correct.
-</td>
-<td>
-
-</td>
+<td>Yes, injection lines for $\`\\chi\_{eff}\`$ and $\`\\chi_p\`$ are not correct.</td>
+<td>Total mass has prior railing.</td>
 </tr>
 <tr>
 <td>q=1</td>
