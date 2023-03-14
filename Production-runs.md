@@ -2,6 +2,14 @@
 
 This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
 
+Symbols used:
+
+:100:: Run complete 
+
+:white_check_mark:  : Posteriors are acceptable
+
+:interrobang: : Needs  investigation
+
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
 * Spin parameter set used:
@@ -22,14 +30,139 @@ This is a dedicated page to perform various analyses to see the measurability of
 
 ### Table 2: XPHM injection, XP recovery
 
-| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-| q=1 | BBH | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html) | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp` |  |  |
-| q=1 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp` |  |  |
-| q=3 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp` |  |  |
-| q=3 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp` |  |  |
-| q=5 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp` |  |  |
-| q=5 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp` |  |  |
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1
+
+:100: :interrobang: 
+</td>
+<td>BBH</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
+</td>
+<td>
+
+Yes, injection lines for `$\\chi\_{eff}$` and \`$\\chi_p$\` are not correct.
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=1</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=3</td>
+<td>BBH</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=3</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=5</td>
+<td>BBH</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev6
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=5</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev6
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ### Table 1: XP injection and recovery
 
