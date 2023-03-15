@@ -10,6 +10,8 @@ Symbols used:
 
 :interrobang: : Needs investigation
 
+:railway_car:: Prior railing 
+
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
 * Spin parameter set used:
@@ -178,7 +180,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: 
+:100: :railway_car: 
 </td>
 <td>BBH</td>
 <td>
@@ -192,9 +194,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>
 
 </td>
-<td>
-
-</td>
+<td>Prior railing for total Mass.</td>
 </tr>
 <tr>
 <td>q=1</td>
