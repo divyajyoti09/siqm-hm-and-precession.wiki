@@ -8,6 +8,8 @@ Spinning compact objects get deformed due to their own spins leading to quadrupo
 
 # Purpose of pipeline
 
+To perform injections and real event runs with XP/XPHM waveforms and constrain the SIQM parameter.
+
 # Review
 
 ## Reviewee
