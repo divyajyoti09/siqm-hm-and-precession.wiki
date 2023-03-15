@@ -22,7 +22,7 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 - @ish.gupta
 - @aditya.vijaykumar
 
-## Details of the LALSiumation review
+## Details of the LALSimulation review
 
 - Review branch: https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review
   * This branch was forked from lalsuite/master at tag of [lalsuite-v7.13](https://git.ligo.org/lscsoft/lalsuite/-/tree/lalsuite-v7.13)
@@ -43,21 +43,21 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 <td>lalsimulation/lib/LALSimIMRPhenomX_internals.c</td>
 <td>
 
-[152](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_152_152)
+[152](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_152_152 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[960](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_959_960)
+[960](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_959_960 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[1618](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1615_1618)-[1619](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1615_1619)
+[1618](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1615_1618 "edited LALSimIMRPhenomX files to include SIQM terms")-[1619](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1615_1619 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[1664](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1658_1664)
+[1664](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1658_1664 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[1680](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/de36ee4b6dc56919e6c56d2d7d262f107c5155b5#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1681_1680)-[1691](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/ba133ceefc11f8a636427665ce460be15fff047f#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1692_1691)
+[1680](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/de36ee4b6dc56919e6c56d2d7d262f107c5155b5#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1681_1680 "type fix from decimals to fractions in LALSimIMRPhenomX_internals.c")-[1691](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/ba133ceefc11f8a636427665ce460be15fff047f#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_1692_1691 "rearranging terms in LALSimIMRPhenomX_internals.c")
 
-[2424](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2416_2424)
+[2424](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2416_2424 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[2428](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2420_2428)
+[2428](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2420_2428 "edited LALSimIMRPhenomX files to include SIQM terms")
 
-[2430](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2422_2430)
+[2430](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#67ab7c7b025cff9f92e2754e247afa3ee2f6d587_2422_2430 "edited LALSimIMRPhenomX files to include SIQM terms")
 </td>
 <td>Including SIQM terms in the PhenomX waveform code.</td>
 <td>
@@ -74,7 +74,7 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 <td>lalsimulation/lib/LALSimIMRPhenomX_internals.h</td>
 <td>
 
-[169](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#7f6fffd7b2b1b13bdea5c59c50f8fa62f9beab01_169_169)
+[169](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#7f6fffd7b2b1b13bdea5c59c50f8fa62f9beab01_169_169 "edited LALSimIMRPhenomX files to include SIQM terms")
 </td>
 <td>Including SIQM terms in the PhenomX waveform code.</td>
 <td>
@@ -91,7 +91,7 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 <td>lalsimulation/lib/LALSimIMRPhenomX_precession.c</td>
 <td>
 
-[80](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#f01aee1f641d9920ff152453add2ec84687a181d_80_80)
+[80](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/0e1cf4b247291d21b54a0d940282ab82606e4318#f01aee1f641d9920ff152453add2ec84687a181d_80_80 "edited LALSimIMRPhenomX files to include SIQM terms")
 </td>
 <td>Including SIQM terms in the PhenomX waveform code.</td>
 <td>
@@ -108,7 +108,7 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 <td>lalsimulation/lib/LALSimInspiral.c</td>
 <td>
 
-[7085](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/3087e1a255752c09cc569e164f7ff232067d5e53#a00bb572cea48aa5fe089b2c4fb4d41d058b57b1_7089_7085)-[7088](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/3087e1a255752c09cc569e164f7ff232067d5e53#a00bb572cea48aa5fe089b2c4fb4d41d058b57b1_7089_7088)
+[7085](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/3087e1a255752c09cc569e164f7ff232067d5e53#a00bb572cea48aa5fe089b2c4fb4d41d058b57b1_7089_7085 "fix to LALSimInspiral.c")-[7088](https://git.ligo.org/divyajyoti.nln/lalsuite/-/commit/3087e1a255752c09cc569e164f7ff232067d5e53#a00bb572cea48aa5fe089b2c4fb4d41d058b57b1_7089_7088 "fix to LALSimInspiral.c")
 </td>
 <td>Updating the file to include the above changes.</td>
 <td>
