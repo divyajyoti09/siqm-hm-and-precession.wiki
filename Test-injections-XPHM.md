@@ -222,7 +222,12 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_ali
 </td>
 </tr>
 <tr>
-<td>5.</td>
+<td>
+
+5\. 
+
+:warning:  
+</td>
 <td>
 
 run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
@@ -245,14 +250,14 @@ run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/`
 </td>
-<td>
-
-</td>
+<td>Only chirp mass recovered among masses, chi_eff has bimodality. </td>
 </tr>
 <tr>
 <td>
 
-6\.
+6\. 
+
+:white_check_mark: 
 </td>
 <td>
 
@@ -269,6 +274,8 @@ run19 - bh_aligned_spin<br>`kappa_bilby_2Mar23_xp`
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_aligned_spin/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/comparison_bbh_aligned_spin_pv2_xp/home.html)
 </td>
 <td>
 
@@ -281,7 +288,9 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_al
 <tr>
 <td>
 
-7\.
+7\. 
+
+:white_check_mark: 
 </td>
 <td>
 
@@ -300,6 +309,8 @@ run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_aligned_spin/home.html)
 
 [Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/comparison_xp_bbh_ks/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/comparison_ks_aligned_spin_pv2_xp/home.html)
 </td>
 <td>
 
