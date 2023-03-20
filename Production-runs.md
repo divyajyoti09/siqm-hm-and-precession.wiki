@@ -68,7 +68,7 @@ Yes, injection lines for $`\chi_{eff}`$ and $`\chi_p`$ are not correct.
 
 q=1
 
-:100: :interrobang: 
+:100: :interrobang:
 </td>
 <td>
 
@@ -82,7 +82,10 @@ $`\kappa_s`$
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
 </td>
-<td>Yes, $\`\\kappa_s=0\`$ not recovered. Rest all parameters recovered.</td>
+<td>
+
+Yes, $`\kappa_s=0 `$not recovered. Rest all parameters recovered.
+</td>
 <td>
 
 </td>
