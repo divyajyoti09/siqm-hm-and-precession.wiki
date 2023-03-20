@@ -10,7 +10,7 @@ Symbols used:
 
 :interrobang: : Needs investigation
 
-:railway_car:: Prior railing 
+\:railway_car:: Prior railing
 
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
@@ -64,22 +64,25 @@ Yes, injection lines for $`\chi_{eff}`$ and $`\chi_p`$ are not correct.
 <td>Total mass has prior railing.</td>
 </tr>
 <tr>
-<td>q=1</td>
+<td>
+
+q=1
+
+:100: :interrobang: 
+</td>
 <td>
 
 $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1
+[Result-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)<br>10-13 days
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
 </td>
-<td>
-
-</td>
+<td>Yes, $\`\\kappa_s=0\`$ not recovered. Rest all parameters recovered.</td>
 <td>
 
 </td>
@@ -180,7 +183,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :railway_car: 
+:100: :railway_car:
 </td>
 <td>BBH</td>
 <td>
