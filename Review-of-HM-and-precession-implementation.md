@@ -12,6 +12,8 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 
 # Review
 
+* [Review page](https://git.ligo.org/waveforms/reviews/imrphenomx/-/wikis/home) of PhenomX models
+
 ## Reviewee
 
 - @divyajyoti.nln
