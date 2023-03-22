@@ -19,7 +19,7 @@ Symbols used:
 
 ## Total mass = 30, Fixed SNR=40
 
-### Table 3: XPHM injection and recovery
+### Table 5: XPHM injection and recovery
 
 | Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
 |---------------|----------|---------|----------------------|----------------------------------|--------------------|
@@ -30,7 +30,164 @@ Symbols used:
 | q=5 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm` |  |  |
 | q=5 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm` |  |  |
 
-### Table 2: XPHM injection, XP recovery
+### Table 4: XPHM injection, XP recovery (UniformInComponents prior on mchirp and q)
+
+Prior ranges were also broadened compared to run01.
+
+<table>
+<tr>
+<th>
+
+<div>
+
+<div>Configuration</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Run type</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Results</div>
+</div></th>
+<th>
+
+<div>
+
+<div>LDG cluster location</div>
+</div></th>
+<th>
+
+<div>
+
+<div>More investigation needed or not</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Any other comments</div>
+</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+q=1
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>BBH</div>
+</div></td>
+<td>
+
+<div>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xp/overview.html)
+
+Running on CIT pcdev1
+
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xp`
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+
+</div>
+</div></td>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>q=1</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+`\\kappa_s`
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xp/overview.html)\
+RUNNING on CIT pcdev1
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xp`
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+
+</div>
+</div></td>
+</tr>
+</table>
+
+### Table 3: XPHM injection, XP recovery (Uniform prior on mchirp and q)
 
 <table>
 <tr>
@@ -46,7 +203,7 @@ Symbols used:
 
 q=1
 
-:100: :interrobang:
+:100: :interrobang::railway_car: 
 </td>
 <td>BBH</td>
 <td>
@@ -170,7 +327,110 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </tr>
 </table>
 
-### Table 1: XP injection and recovery
+### Table 2: XP injection and recovery (UniformInComponents prior on mchirp and q)
+
+Prior ranges were also broadened compared to run01.
+
+<table>
+<tr>
+<th>
+
+<div>Configuration</div></th>
+<th>
+
+<div>Run type</div></th>
+<th>
+
+<div>Results</div></th>
+<th>
+
+<div>LDG cluster location</div></th>
+<th>
+
+<div>More investigation needed or not</div></th>
+<th>
+
+<div>Any other comments</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+q=1
+
+</div></td>
+<td>
+
+<div>BBH</div></td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_bh_xp/overview.html)
+
+Running on CIT pcdev1
+</td>
+<td>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_bh_xp`
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+</tr>
+<tr>
+<td>
+
+<div>q=1</div></td>
+<td>
+
+<div>
+
+`\\kappa_s`
+
+</div></td>
+<td>
+
+<div>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp/overview.html)\
+RUNNING on CIT pcdev1
+
+</div></td>
+<td>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp`
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+</tr>
+</table>
+
+### Table 1: XP injection and recovery (Uniform prior on mchirp and q)
 
 <table>
 <tr>
