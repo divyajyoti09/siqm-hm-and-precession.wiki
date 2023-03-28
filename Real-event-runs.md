@@ -22,9 +22,9 @@ envs used:
 
 ## S191204r
 
-|  |  |  |  |  |  |
-|--|--|--|--|--|--|
-|  |  |  |  |  |  |
+| S.No. | Run type | Status | Results | rundir | Comments |
+|-------|----------|--------|---------|--------|----------|
+| 1. | bh_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html) |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
