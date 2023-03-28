@@ -131,14 +131,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </div></td>
 <td>
 
-<div>
-
-<div>
-
-`\\\\kappa_s`
-
-</div>
-</div></td>
+$`\kappa_s`$
+</td>
 <td>
 
 <div>
@@ -383,7 +377,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-`\\\\kappa_s`
+$`\kappa_s`$
 
 </div></td>
 <td>
