@@ -12,6 +12,14 @@ Symbols used:
 
 :railway_car: : Prior railing
 
+envs used: 
+
+* CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_2Mar23_xp
+  * nickname used in tables: `env:kappa_bilby_2Mar23_xp`
+  * this env is a clone of the git branches:
+  * https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp for lal (this was updated in July 2022)
+  * https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase for bilby
+
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
 * Spin parameter set used:
