@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
+This page contains SIQM runs performed with bilby for O3b events.
 
 Symbols used:
 
