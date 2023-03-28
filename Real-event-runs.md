@@ -22,69 +22,10 @@ envs used:
 
 ## S191204r
 
-<table>
-<tr>
-<th>S.No.</th>
-<th>Run type</th>
-<th>Status</th>
-<th>Results</th>
-<th>rundir</th>
-<th>Comments</th>
-</tr>
-<tr>
-<td>1.</td>
-<td>bh_pv2</td>
-<td>COMPLETE</td>
-<td>
-
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html)
-
-[Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/bh_pv2/home.html)
-</td>
-<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-</table>
+| S.No. | Run type | Status | Results | rundir | Comments |
+|-------|----------|--------|---------|--------|----------|
+| 1. | bh_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html), [Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/bh_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2 |  |
+| 2. | ks_pv2 | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2 |  |
+| 3. | bh_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp |  |
+| 4. | ks_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp |  |
 
