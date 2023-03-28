@@ -10,7 +10,7 @@ Symbols used:
 
 :interrobang: : Needs investigation
 
-\:railway_car:: Prior railing
+:railway_car: : Prior railing
 
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
@@ -78,11 +78,7 @@ Prior ranges were also broadened compared to run01.
 
 <div>
 
-<div>
-
-q=1
-
-</div>
+<div>q=1</div>
 </div></td>
 <td>
 
@@ -115,7 +111,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-
 </div>
 </div></td>
 <td>
@@ -123,7 +118,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <div>
 
 <div>
-
 
 </div>
 </div></td>
@@ -141,7 +135,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-`\\kappa_s`
+`\\\\kappa_s`
 
 </div>
 </div></td>
@@ -172,7 +166,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-
 </div>
 </div></td>
 <td>
@@ -180,7 +173,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <div>
 
 <div>
-
 
 </div>
 </div></td>
@@ -203,7 +195,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :interrobang::railway_car: 
+:100: :interrobang::railway_car:
 </td>
 <td>BBH</td>
 <td>
@@ -355,11 +347,7 @@ Prior ranges were also broadened compared to run01.
 <tr>
 <td>
 
-<div>
-
-q=1
-
-</div></td>
+<div>q=1</div></td>
 <td>
 
 <div>BBH</div></td>
@@ -380,12 +368,10 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
@@ -397,7 +383,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-`\\kappa_s`
+`\\\\kappa_s`
 
 </div></td>
 <td>
@@ -419,12 +405,10 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
