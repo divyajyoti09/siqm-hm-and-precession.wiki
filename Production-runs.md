@@ -197,7 +197,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :interrobang:   :railway_car: 
+:100: :interrobang: :railway_car:
 </td>
 <td>BBH</td>
 <td>
@@ -228,6 +228,8 @@ $`\kappa_s`$
 <td>
 
 [Result-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)<br>10-13 days
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_inj_xphm_rec_xp_bbh_ks/home.html)
 </td>
 <td>
 
@@ -239,6 +241,7 @@ Yes, $`\kappa_s=0 `$not recovered. Rest all parameters recovered.
 </td>
 <td>
 
+Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted. 
 </td>
 </tr>
 <tr>
@@ -453,7 +456,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: 
+:100:
 </td>
 <td>
 
