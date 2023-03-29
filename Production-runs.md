@@ -10,6 +10,8 @@ Symbols used:
 
 :interrobang: : Needs investigation
 
+:warning: : Has some feature
+
 :railway_car: : Prior railing
 
 envs used:
@@ -451,14 +453,14 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>
 
 </td>
-<td>Prior railing for total Mass. Comparison  with inj_xphm_rec_xp is perfectly matching.</td>
+<td>Prior railing for total Mass. Comparison with inj_xphm_rec_xp is perfectly matching.</td>
 </tr>
 <tr>
 <td>
 
 q=1
 
-:100:
+:100: :warning: 
 </td>
 <td>
 
@@ -477,6 +479,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 <td>
 
+Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
 </td>
 </tr>
 <tr>
