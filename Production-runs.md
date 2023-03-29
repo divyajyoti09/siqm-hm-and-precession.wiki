@@ -241,7 +241,7 @@ Yes, $`\kappa_s=0 `$not recovered. Rest all parameters recovered.
 </td>
 <td>
 
-Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted. 
+Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted.
 </td>
 </tr>
 <tr>
@@ -441,6 +441,8 @@ q=1
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)
+
+[Comparison with inj_xphm_rec_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_bbh_inj_xp_xphm_rec_xp/home.html)
 </td>
 <td>
 
@@ -449,7 +451,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>
 
 </td>
-<td>Prior railing for total Mass.</td>
+<td>Prior railing for total Mass. Comparison  with inj_xphm_rec_xp is perfectly matching.</td>
 </tr>
 <tr>
 <td>
