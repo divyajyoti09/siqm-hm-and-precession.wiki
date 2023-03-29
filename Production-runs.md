@@ -12,7 +12,7 @@ Symbols used:
 
 :railway_car: : Prior railing
 
-envs used: 
+envs used:
 
 * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_2Mar23_xp
   * nickname used in tables: `env:kappa_bilby_2Mar23_xp`
@@ -197,7 +197,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :interrobang::railway_car:
+:100: :interrobang:   :railway_car: 
 </td>
 <td>BBH</td>
 <td>
@@ -449,14 +449,19 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>Prior railing for total Mass.</td>
 </tr>
 <tr>
-<td>q=1</td>
+<td>
+
+q=1
+
+:100: 
+</td>
 <td>
 
 $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)<br>11-15 days
 </td>
 <td>
 
