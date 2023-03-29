@@ -26,7 +26,7 @@ envs used:
 |-------|----------|--------|---------|--------|----------|
 | 1. :white_check_mark: | bh_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html), [Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/bh_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2 | Posteriors are in very good agreement with the O3b LI run. |
 | 2. | ks_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2 |  |
-| 3. | bh_xp | COMPLETE |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp |  |
+| 3. | bh_xp | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp |  |
 | 4. | ks_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp |  |
 
 ## S200225q
