@@ -134,7 +134,7 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 | Standard waveform tests | Basic tests to check the WF generation in various regions of parameter space, including samples from $`\delta\kappa_s\neq0`$ |  |  |  |
 | Changes do not modify other approximants | Mismatch between WFs from master branch and review branch |  |  |  |
 | Consistency with BBH limit of SIQM parameter | Putting $`\delta\kappa_s=0`$ reproduces BBH waveform |  |  |  |
-| Consistency of various higher order PhenomX waveforms with the corresponding lower order approximants in respective limits | Eg. Taking `mode_array=\[\[2,2\], \[2,-2\]\]` for XHM reproduces XAS. |  |  |  |
+| Consistency of various higher order PhenomX waveforms with the corresponding lower order approximants in respective limits | Eg. Taking aligned spin case for XP and XPHM reproduces XAS and XHM respectively, and so on |  |  |  |
 | Consistency with other approximants | Consistency between XAS/PhenomD, XP/Pv2/Pv3, XHM/PhenomHM, XPHM/Pv3HM |  |  |  |
 
 ## Analysis review: Parameter Estimation
