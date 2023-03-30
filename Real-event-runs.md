@@ -22,19 +22,135 @@ envs used:
 
 ## S191204r
 
-| S.No. | Run type | Status | Results | rundir | Comments |
-|-------|----------|--------|---------|--------|----------|
-| 1. :white_check_mark: | bh_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html), [Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/bh_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2 | Posteriors are in very good agreement with the O3b LI run. |
-| 2. | ks_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2 |  |
-| 3. | bh_xp | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp |  |
-| 4. | ks_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp |  |
+<table>
+<tr>
+<th>S.No.</th>
+<th>Run type</th>
+<th>Status</th>
+<th>Results</th>
+<th>rundir</th>
+<th>Comments</th>
+</tr>
+<tr>
+<td>
+
+1\. :white_check_mark:
+</td>
+<td>bh_pv2</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2/home.html), [Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/bh_pv2/home.html)
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_pv2</td>
+<td>Posteriors are in very good agreement with the O3b LI run</td>
+</tr>
+<tr>
+<td>
+
+2\. :white_check_mark: 
+</td>
+<td>ks_pv2</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2/home.html),
+
+[Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_with_LI_O3b_run/ks_pv2/home.html), [Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_pv2_bbh_ks/home.html)
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_pv2</td>
+<td>Posteriors are in very good agreement with the O3b LI run</td>
+</tr>
+<tr>
+<td>
+
+3\. :white_check_mark: 
+</td>
+<td>bh_xp</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp/home.html), [Comparison with BBH Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_bbh_pv2_xp/home.html)
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/bh_xp</td>
+<td>Posteriors are in good agreement with BBH Pv2 run.</td>
+</tr>
+<tr>
+<td>4.</td>
+<td>ks_xp</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ## S200225q
 
-| S.No. | Run type | Status | Results | rundir | Comments |
-|-------|----------|--------|---------|--------|----------|
-| 1. | bh_pv2 | COMPLETE | [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_pv2/home.html) | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_pv2 |  |
-| 2. | ks_pv2 | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2 |  |
-| 3. | bh_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_xp |  |
-| 4. | ks_xp | RUNNING |  | /home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_xp |  |
+<table>
+<tr>
+<th>S.No.</th>
+<th>Run type</th>
+<th>Status</th>
+<th>Results</th>
+<th>rundir</th>
+<th>Comments</th>
+</tr>
+<tr>
+<td>
+
+1\. :warning:  
+</td>
+<td>bh_pv2</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_pv2/home.html)
+
+[Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_with_LI_O3b_run/bh_pv2/home.html)
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_pv2</td>
+<td>Bilby run has very low SNR hence posteriors are very spread out.</td>
+</tr>
+<tr>
+<td>2.</td>
+<td>ks_pv2</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>3.</td>
+<td>bh_xp</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_xp</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>4.</td>
+<td>ks_xp</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_xp</td>
+<td>
+
+</td>
+</tr>
+</table>
 
