@@ -29,6 +29,8 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 - Review branch: https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review
   * This branch was forked from lalsuite/master at tag of [lalsuite-v7.13](https://git.ligo.org/lscsoft/lalsuite/-/tree/lalsuite-v7.13)
   * Then the changes from Krishnendu's git branch [siqm_xp](https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp) were committed.
+- Methods paper: https://arxiv.org/abs/1701.06318
+- Mathematica notebook: @nv.krishnendu Can you please add the Mathematica notebook with expressions here?
 
 ## Code change details
 
@@ -127,15 +129,13 @@ To perform injections and real event runs with XP/XPHM waveforms and constrain t
 
 ## Waveform Tests
 
-| Test | Description | Reviewer | Applies to | Issues | :white_check_mark: or :x: |
-|------|-------------|----------|------------|--------|---------------------------|
-| Standard waveform tests | Basic tests to check the WF generation is various regions of parameter space |  | XAS/XHM/XP/XPHM |  |  |
-| Changes do not modify other approximants | Mismatch between WFs from master branch and review branch |  | XAS/XHM/XP/XPHM |  |  |
-| Consistency with BBH limit of SIQM parameter | Putting $`\kappa_s=0`$ reproduces BBH waveform |  | XAS/XHM/XP/XPHM |  |  |
-| XHM consistency with XAS | Taking `mode_array=[[2,2], [2,-2]]` for XHM reproduces XAS. |  | XAS/XHM |  |  |
-| XP consistency with XAS | Aligned spin limit of XP reproduces XAS |  | XAS/XP |  |  |
-| XPHM consistency with XAS/XP/XHM | Dominant mode and aligned spin limits for XPHM reproduce respective waveforms |  | XAS/XHM/XP/XPHM |  |  |
-| Consistency with other approximants | Consistency between XAS/PhenomD, XP/Pv2/Pv3, XHM/PhenomHM, XPHM/Pv3HM |  | XAS/XHM/XP/XPHM |  |  |
+| Test | Description | Reviewer | Issues | :white_check_mark: or :x: |
+|------|-------------|----------|--------|---------------------------|
+| Standard waveform tests | Basic tests to check the WF generation in various regions of parameter space, including samples from $`\delta\kappa_s\neq0`$ |  |  |  |
+| Changes do not modify other approximants | Mismatch between WFs from master branch and review branch |  |  |  |
+| Consistency with BBH limit of SIQM parameter | Putting $`\delta\kappa_s=0`$ reproduces BBH waveform |  |  |  |
+| Consistency of various higher order PhenomX waveforms with the corresponding lower order approximants in respective limits | Eg. Taking `mode_array=\[\[2,2\], \[2,-2\]\]` for XHM reproduces XAS. |  |  |  |
+| Consistency with other approximants | Consistency between XAS/PhenomD, XP/Pv2/Pv3, XHM/PhenomHM, XPHM/Pv3HM |  |  |  |
 
 ## Analysis review: Parameter Estimation
 
