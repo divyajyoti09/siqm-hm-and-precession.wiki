@@ -460,7 +460,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :warning: 
+:100: :warning:
 </td>
 <td>
 
@@ -469,6 +469,8 @@ $`\kappa_s`$
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)<br>11-15 days
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_inj_xp_rec_xp_bbh_ks/home.html)
 </td>
 <td>
 
@@ -522,11 +524,16 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 </tr>
 <tr>
-<td>q=5</td>
+<td>
+
+q=5
+
+:100:  
+</td>
 <td>BBH</td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev6
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)<br>19-22 days
 </td>
 <td>
 
