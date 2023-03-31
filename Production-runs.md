@@ -199,7 +199,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :interrobang: :railway_car:
+:100:  :railway_car:
 </td>
 <td>BBH</td>
 <td>
