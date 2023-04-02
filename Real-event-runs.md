@@ -48,7 +48,7 @@ envs used:
 <tr>
 <td>
 
-2\. :white_check_mark: 
+2\. :white_check_mark:
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
@@ -64,7 +64,7 @@ envs used:
 <tr>
 <td>
 
-3\. :white_check_mark: 
+3\. :white_check_mark:
 </td>
 <td>bh_xp</td>
 <td>COMPLETE</td>
@@ -76,11 +76,12 @@ envs used:
 <td>Posteriors are in good agreement with BBH Pv2 run.</td>
 </tr>
 <tr>
-<td>4.</td>
+<td>4.  </td>
 <td>ks_xp</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp</td>
 <td>
@@ -103,7 +104,7 @@ envs used:
 <tr>
 <td>
 
-1\. :warning:  
+1\. :warning: :railway_car: 
 </td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
@@ -114,7 +115,7 @@ envs used:
 [Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_with_LI_O3b_run/bh_pv2/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/bh_pv2</td>
-<td>Bilby run has very low SNR hence posteriors are very spread out.</td>
+<td>Bilby run has very low SNR hence posteriors are very spread out. Prior railing in mass parameters.</td>
 </tr>
 <tr>
 <td>2.</td>
@@ -131,7 +132,7 @@ envs used:
 <tr>
 <td>3.</td>
 <td>bh_xp</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
 </td>
