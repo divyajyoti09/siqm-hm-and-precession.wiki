@@ -76,17 +76,22 @@ envs used:
 <td>Posteriors are in good agreement with BBH Pv2 run.</td>
 </tr>
 <tr>
-<td>4.  </td>
+<td>
+
+4\. :white_check_mark:  
+</td>
 <td>ks_xp</td>
 <td>COMPLETE</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_ks_pv2_xp/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/comparison_xp_bbh_ks/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp</td>
-<td>
-
-</td>
+<td>Posteriors are in good agreement with ks Pv2 run.</td>
 </tr>
 </table>
 
@@ -104,7 +109,7 @@ envs used:
 <tr>
 <td>
 
-1\. :warning: :railway_car: 
+1\. :warning: :railway_car:
 </td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
