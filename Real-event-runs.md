@@ -109,7 +109,7 @@ envs used:
 <tr>
 <td>
 
-1.  :warning: :railway_car:
+1. :warning: :railway_car:
 </td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
@@ -125,22 +125,21 @@ envs used:
 <tr>
 <td>
 
-2. 
+2. :interrobang:  :railway_car: 
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2</td>
-<td>
-
-</td>
+<td>Prior railing in masses, kappa not recovered. </td>
 </tr>
 <tr>
 <td>
 
-3.  :interrobang: :railway_car:
+3. :interrobang: :railway_car:
 </td>
 <td>bh_xp</td>
 <td>COMPLETE</td>
@@ -158,7 +157,7 @@ envs used:
 <tr>
 <td>
 
-4. :interrobang: 
+4. :interrobang:
 </td>
 <td>ks_xp</td>
 <td>COMPLETE</td>
