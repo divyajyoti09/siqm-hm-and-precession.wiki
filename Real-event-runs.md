@@ -125,16 +125,20 @@ envs used:
 <tr>
 <td>
 
-2. :interrobang:  :railway_car: 
+2. :interrobang: :railway_car:
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_pv2_bbh_ks/home.html)
+
+[Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_with_LI_O3b_run/ks_pv2/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_pv2</td>
-<td>Prior railing in masses, kappa not recovered. </td>
+<td>Prior railing in masses, kappa not recovered.</td>
 </tr>
 <tr>
 <td>
@@ -164,6 +168,10 @@ envs used:
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_xp/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_ks_pv2_xp/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/comparison_xp_bbh_ks/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S200225q/run01/ks_xp</td>
 <td>kappa not recovered.</td>
