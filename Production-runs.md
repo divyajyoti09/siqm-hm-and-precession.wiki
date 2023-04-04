@@ -45,7 +45,7 @@ envs used:
 
 q=1
 
-:100: :railway_car: 
+:100: :railway_car:
 </td>
 <td>BBH</td>
 <td>
@@ -61,7 +61,7 @@ q=1
 <td>
 
 </td>
-<td>Prior railing in m1, m2, M. All other parameters recovered.</td>
+<td>Prior railing in m1, m2, M. All other parameters recovered. Comparison: matching mostly.</td>
 </tr>
 <tr>
 <td>q=1</td>
