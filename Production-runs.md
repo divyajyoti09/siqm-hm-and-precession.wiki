@@ -31,14 +31,138 @@ envs used:
 
 ### Table 5: XPHM injection and recovery
 
-| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-| q=1 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm` |  |  |
-| q=1 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm` |  |  |
-| q=3 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm` |  |  |
-| q=3 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm` |  |  |
-| q=5 | BBH | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm` |  |  |
-| q=5 | $`\kappa_s`$ | [overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev6 | CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm` |  |  |
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1
+
+:100: :railway_car: 
+</td>
+<td>BBH</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>16-18 days
+
+[Comparison with inj_xphm_rec_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_bbh_inj_xphm_rec_xp_xphm/home.html)
+</td>
+<td>
+
+\-CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
+</td>
+<td>
+
+</td>
+<td>Prior railing in m1, m2, M. All other parameters recovered.</td>
+</tr>
+<tr>
+<td>q=1</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=3</td>
+<td>BBH</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=3</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=5</td>
+<td>BBH</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev6
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>q=5</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev6
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ### Table 4: XPHM injection, XP recovery (UniformInComponents prior on mchirp and q)
 
@@ -199,7 +323,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100:  :railway_car:
+:100: :railway_car:
 </td>
 <td>BBH</td>
 <td>
