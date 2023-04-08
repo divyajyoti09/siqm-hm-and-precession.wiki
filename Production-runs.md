@@ -371,22 +371,23 @@ Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted.
 </td>
 </tr>
 <tr>
-<td>q=3</td>
+<td>
+
+q=3
+
+:100:  :white_check_mark: 
+</td>
 <td>BBH</td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)<br>13-15 days
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered. Very slight prior railing in total mass.</td>
 </tr>
 <tr>
 <td>q=3</td>
@@ -410,7 +411,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 </tr>
 <tr>
-<td>q=5</td>
+<td>
+
+q=5
+
+:100:  :white_check_mark: 
+</td>
 <td>BBH</td>
 <td>
 
@@ -420,12 +426,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered well.</td>
 </tr>
 <tr>
 <td>q=5</td>
