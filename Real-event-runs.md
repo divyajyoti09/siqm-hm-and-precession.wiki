@@ -208,18 +208,18 @@ envs used:
 <tr>
 <td>
 
-2. 
+2. :white_check_mark: 
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/ks_pv2/home.html)
+
+[Comparison with O3b LI run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/comparison_with_LI_O3b_run/ks_pv2/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/ks_pv2</td>
-<td>
-
-</td>
+<td>Posteriors are in very good agreement with the O3b LI run.</td>
 </tr>
 <tr>
 <td>
