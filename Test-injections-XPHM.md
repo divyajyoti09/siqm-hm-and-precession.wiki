@@ -410,10 +410,9 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/`
 </td>
 <td>Pv2</td>
 <td>Precessing spin injection and recovery</td>
-<td>COMPLETE</td>
+<td>RUNNING</td>
 <td>
 
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2/home.html)
 </td>
 <td>
 
@@ -446,10 +445,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 </td>
 </tr>
 <tr>
-<td>
-
-5\. :warning:  
-</td>
+<td>5. </td>
 <td>run20 - bbh</td>
 <td>XP</td>
 <td>
@@ -458,16 +454,17 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 </td>
 <td>XP</td>
 <td>Precessing spin injection and recovery</td>
-<td>COMPLETE</td>
+<td>RUNNING</td>
 <td>
 
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </td>
-<td>Chirp mass and chi_eff not recovered. Bimodality in intrinsic parameters.</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>6.</td>
