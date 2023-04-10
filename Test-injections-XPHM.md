@@ -224,9 +224,9 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run18/ks_xp_ali
 <tr>
 <td>
 
-5\. 
+5\.
 
-:warning:  
+:warning:
 </td>
 <td>
 
@@ -250,14 +250,14 @@ run19 - ks_aligned_spin<br>`kappa_bilby_2Mar23_xp`
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_pv2_aligned_spin/`
 </td>
-<td>Only chirp mass recovered among masses, chi_eff has bimodality. </td>
+<td>Only chirp mass recovered among masses, chi_eff has bimodality.</td>
 </tr>
 <tr>
 <td>
 
-6\. 
+6\.
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>
 
@@ -288,9 +288,9 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/bh_xp_al
 <tr>
 <td>
 
-7\. 
+7\.
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>
 
@@ -322,17 +322,220 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_al
 </tr>
 </table>
 
-## Table 6: Negative precessing spin injection (env: kappa_bilby_20July22)
+## Table 6: Negative precessing spin injection
 
-* `env:kappa_bilby_20July22`
+* envs:
+  * LHO: `kappa_bilby_20July22`
+  * CIT: `kappa_bilby_2Mar23_xp`
 * Spin parameter sets used:
   * set 4: `spin1x=-0.1`, `spin1y=-0.1`, `spin1z=-0.6`, `spin2x=-0.337`, `spin2y=-0.337`, `spin2z=-0.35`.
 * Component in mass prior with sampling in `Mc`, `q` (unless stated otherwise)
 
-| S. No. | Run | injection waveform | injection settings | recovery waveform | config | Status | results | rundir | Comments |
-|--------|-----|--------------------|--------------------|-------------------|--------|--------|---------|--------|----------|
-| 1. | run17 - ks | XP | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XP | Precessing spin injection and recovery | COMPLETE with 2 chains | [Results](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/home.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/` |  |
-| 2. | run17 - ks | XPHM | `iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4) | XPHM | HM Precessing spin injection and recovery | Ran out of memory | [overview.html](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/overview.html) | LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/` |  |
+<table>
+<tr>
+<th>S. No.</th>
+<th>Run</th>
+<th>injection waveform</th>
+<th>injection settings</th>
+<th>recovery waveform</th>
+<th>config</th>
+<th>Status</th>
+<th>results</th>
+<th>rundir</th>
+<th>Comments</th>
+</tr>
+<tr>
+<td>1.</td>
+<td>
+
+run17 - ks
+
+`kappa_bilby_20July22`
+</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XP</td>
+<td>Precessing spin injection and recovery</td>
+<td>COMPLETE with 2 chains</td>
+<td>
+
+[Results](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/home.html)
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xp/`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>2.</td>
+<td>
+
+run17 - ks
+
+`kappa_bilby_20July22`
+</td>
+<td>XPHM</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XPHM</td>
+<td>HM Precessing spin injection and recovery</td>
+<td>Ran out of memory</td>
+<td>
+
+[overview.html](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/overview.html)
+</td>
+<td>
+
+LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>3.</td>
+<td>run20 - bbh</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>Pv2</td>
+<td>Precessing spin injection and recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>4.</td>
+<td>run20 - ks</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>Pv2</td>
+<td>Precessing spin injection and recovery</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+5\. :warning:  
+</td>
+<td>run20 - bbh</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XP</td>
+<td>Precessing spin injection and recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
+</td>
+<td>Chirp mass and chi_eff not recovered. Bimodality in intrinsic parameters.</td>
+</tr>
+<tr>
+<td>6.</td>
+<td>run20 - ks</td>
+<td>XP</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XP</td>
+<td>Precessing spin injection and recovery</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>7.</td>
+<td>run20 - bbh</td>
+<td>XPHM</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XPHM</td>
+<td>HM Precessing spin injection and recovery</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>8.</td>
+<td>run20 - ks</td>
+<td>XPHM</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>XPHM</td>
+<td>HM Precessing spin injection and recovery</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ## Table 5: Precessing spin injection, precessing spin recovery (env: kappa_bilby_9Nov22)
 
