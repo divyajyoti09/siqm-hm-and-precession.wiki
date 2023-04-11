@@ -617,7 +617,7 @@ Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
 
 q=3
 
-:100:  
+:100: :white_check_mark: 
 </td>
 <td>BBH</td>
 <td>
@@ -630,12 +630,8 @@ q=3
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered, posteriors look good. Comparison shows overlapping posteriors perfectly.</td>
 </tr>
 <tr>
 <td>q=3</td>
