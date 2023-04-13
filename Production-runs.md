@@ -29,7 +29,204 @@ envs used:
 
 ## Total mass = 30, Fixed SNR=40
 
-### Table 5: XPHM injection and recovery
+### Table 6: XPHM injection and recovery (UniformInComponents prior on mchirp and q)
+
+Prior ranges were also broadened compared to run01.
+
+<table>
+<tr>
+<th>
+
+<div>
+
+<div>
+
+<div>Configuration</div>
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<div>Run type</div>
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<div>Results</div>
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<div>LDG cluster location</div>
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<div>More investigation needed or not</div>
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<div>Any other comments</div>
+</div>
+</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+<div>q=1</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>BBH</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xphm/overview.html)
+
+Running on CIT pcdev1
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xphm`
+
+</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+</div>
+</div>
+</div></td>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+<div>q=1</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+`\\kappa_s`
+
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xphm/overview.html)\
+RUNNING on CIT pcdev1
+
+</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xphm`
+
+</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+</div>
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<div>
+
+</div>
+</div>
+</div></td>
+</tr>
+</table>
+
+### Table 5: XPHM injection and recovery (Uniform prior on mchirp and q)
 
 <table>
 <tr>
@@ -68,7 +265,7 @@ q=1
 
 q=1
 
-:100:  :interrobang: 
+:100: :interrobang:
 </td>
 <td>
 
@@ -85,7 +282,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>Yes. It might be because of mass parameters.</td>
 <td>
 
-$`\delta\kappa_s=0`$not recovered. 
+$`\delta\kappa_s=0`$not recovered.
 </td>
 </tr>
 <tr>
