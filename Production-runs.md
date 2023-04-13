@@ -169,11 +169,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </div></td>
 <td>
 
-<div>
-
-`\\kappa_s`
-
-</div></td>
+$`\kappa_s`$
+</td>
 <td>
 
 <div>
