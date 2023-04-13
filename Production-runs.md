@@ -64,24 +64,28 @@ q=1
 <td>Prior railing in m1, m2, M. All other parameters recovered. Comparison: matching mostly.</td>
 </tr>
 <tr>
-<td>q=1</td>
+<td>
+
+q=1
+
+:100:  :interrobang: 
+</td>
 <td>
 
 $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/home.html)<br>23-26 days
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
 </td>
+<td>Yes. It might be because of mass parameters.</td>
 <td>
 
-</td>
-<td>
-
+$`\delta\kappa_s=0`$not recovered. 
 </td>
 </tr>
 <tr>
@@ -617,7 +621,7 @@ Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
 
 q=3
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>BBH</td>
 <td>
