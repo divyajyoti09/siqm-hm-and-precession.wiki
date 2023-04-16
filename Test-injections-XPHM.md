@@ -402,7 +402,12 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/`
 </tr>
 <tr>
 <td>3.</td>
-<td>run20 - bbh</td>
+<td>
+
+run20 - bbh
+
+:interrobang: 
+</td>
 <td>Pv2</td>
 <td>
 
@@ -410,17 +415,16 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/`
 </td>
 <td>Pv2</td>
 <td>Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </td>
-<td>
-
-</td>
+<td>Multiple mass and spin parameters not recovered.</td>
 </tr>
 <tr>
 <td>4.</td>
@@ -445,8 +449,13 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 </td>
 </tr>
 <tr>
-<td>5. </td>
-<td>run20 - bbh</td>
+<td>5.</td>
+<td>
+
+run20 - bbh
+
+:interrobang: 
+</td>
 <td>XP</td>
 <td>
 
@@ -454,17 +463,16 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 </td>
 <td>XP</td>
 <td>Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </td>
-<td>
-
-</td>
+<td>Masses have bimodality. Some mass and spin parameters not recovered,  but better than Pv2.</td>
 </tr>
 <tr>
 <td>6.</td>
