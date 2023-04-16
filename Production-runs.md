@@ -678,15 +678,21 @@ Prior ranges were also broadened compared to run01.
 <tr>
 <td>
 
-<div>q=1</div></td>
+<div>
+
+q=1
+
+:100: 
+
+</div></td>
 <td>
 
 <div>BBH</div></td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_bh_xp/overview.html)
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_bh_xp/home.html)
 
-Running on CIT pcdev1
+12-16 days
 </td>
 <td>
 
