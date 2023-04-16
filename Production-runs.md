@@ -682,7 +682,7 @@ Prior ranges were also broadened compared to run01.
 
 q=1
 
-:100: 
+:100: :railway_car: :white_check_mark:  
 
 </div></td>
 <td>
@@ -707,6 +707,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 </div></td>
 <td>
+
+Prior railing in mass parameters, but considered acceptable because of equal mass case.
 
 <div>
 
