@@ -324,7 +324,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_al
 
 ## Table 6: Negative precessing spin injection
 
-**Note: The pages created using igwn-py39 environment and pages created using kappa_bilby_2Mar23_xp env are giving different posteriors. This needs to be investigated ASAP!** 
+**Note: The pages created using igwn-py39 environment and pages created using kappa_bilby_2Mar23_xp env are giving different posteriors. This needs to be investigated ASAP!**
 
 * envs:
   * LHO: `kappa_bilby_20July22`
@@ -434,7 +434,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 
 run20 - ks
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>Pv2</td>
 <td>
@@ -447,6 +447,8 @@ run20 - ks
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_pv2_bbh_ks/home.html)
 </td>
 <td>
 
@@ -473,6 +475,8 @@ run20 - bbh
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_bbh_pv2_xp/home.html)
 </td>
 <td>
 
