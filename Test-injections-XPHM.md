@@ -324,6 +324,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_al
 
 ## Table 6: Negative precessing spin injection
 
+**Note: The pages created using igwn-py39 environment and pages created using kappa_bilby_2Mar23_xp env are giving different posteriors. This needs to be investigated ASAP!** 
+
 * envs:
   * LHO: `kappa_bilby_20July22`
   * CIT: `kappa_bilby_2Mar23_xp`
@@ -406,7 +408,7 @@ LHO: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run17/ks_xphm/`
 
 run20 - bbh
 
-:interrobang: 
+:interrobang:
 </td>
 <td>Pv2</td>
 <td>
@@ -428,7 +430,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </tr>
 <tr>
 <td>4.</td>
-<td>run20 - ks</td>
+<td>
+
+run20 - ks
+
+:white_check_mark: 
+</td>
 <td>Pv2</td>
 <td>
 
@@ -436,17 +443,16 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </td>
 <td>Pv2</td>
 <td>Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 </td>
-<td>
-
-</td>
+<td>All parameters recovered well.</td>
 </tr>
 <tr>
 <td>5.</td>
@@ -454,7 +460,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 
 run20 - bbh
 
-:interrobang: 
+:interrobang:
 </td>
 <td>XP</td>
 <td>
@@ -472,7 +478,7 @@ run20 - bbh
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </td>
-<td>Masses have bimodality. Some mass and spin parameters not recovered,  but better than Pv2.</td>
+<td>Masses have bimodality. Some mass and spin parameters not recovered, but better than Pv2.</td>
 </tr>
 <tr>
 <td>6.</td>
