@@ -208,7 +208,7 @@ envs used:
 <tr>
 <td>
 
-2. :white_check_mark: 
+2. :white_check_mark:
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
@@ -242,17 +242,18 @@ envs used:
 <tr>
 <td>
 
-4. 
+4. :warning:  
 </td>
 <td>ks_xp</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/ks_xp/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/comparison_ks_pv2_xp/home.html)
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191129u/run01/ks_xp</td>
-<td>
-
-</td>
+<td>Comparion shows that there is some difference in chi_eff and kappa parameters. Some of the mass parameters are also slightly different. </td>
 </tr>
 </table>
 
