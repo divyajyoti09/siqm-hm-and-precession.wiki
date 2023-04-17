@@ -12,7 +12,7 @@ Symbols used:
 
 :warning: : Has some feature
 
-:railway_car: : Prior railing
+:railway_car: : Prior railing, or railing against a value.
 
 envs used:
 
@@ -682,7 +682,7 @@ Prior ranges were also broadened compared to run01.
 
 q=1
 
-:100: :railway_car: :white_check_mark:
+:100: :white_check_mark: :railway_car: 
 
 </div></td>
 <td>
@@ -701,15 +701,10 @@ q=1
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_bh_xp`
 
 </div></td>
+<td>Yes</td>
 <td>
 
-<div>
-No
-
-</div></td>
-<td>
-
-Prior railing in mass parameters, but considered acceptable because of equal mass case.
+Railing in mass parameters, might be related to signal duration or SNR but not sure.
 
 <div>
 
@@ -770,7 +765,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :railway_car:
+:100: :railway_car: 
 </td>
 <td>BBH</td>
 <td>
@@ -783,17 +778,15 @@ q=1
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>Prior railing for total Mass. Comparison with inj_xphm_rec_xp is perfectly matching.</td>
+<td>Yes</td>
+<td>Railing in mass parameters, might be related to signal duration or SNR but not sure. Comparison with inj_xphm_rec_xp is perfectly matching.</td>
 </tr>
 <tr>
 <td>
 
 q=1
 
-:100: :warning:
+:100: :warning: :railway_car: 
 </td>
 <td>
 
