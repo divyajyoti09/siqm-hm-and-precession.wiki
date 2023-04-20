@@ -283,11 +283,16 @@ $`\delta\kappa_s=0`$not recovered.
 </td>
 </tr>
 <tr>
-<td>q=3</td>
+<td>
+
+q=3
+
+:100: 
+</td>
 <td>BBH</td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>23-26 days
 </td>
 <td>
 
@@ -588,25 +593,28 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>All parameters recovered. Very slight prior railing in total mass.</td>
 </tr>
 <tr>
-<td>q=3</td>
+<td>
+
+q=3
+
+:100: :white_check_mark:  :railway_car: 
+</td>
 <td>
 
 $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)<br>16-21 days
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/comparison_inj_xphm_rec_xp_bbh_ks/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
 </tr>
 <tr>
 <td>
@@ -682,7 +690,7 @@ Prior ranges were also broadened compared to run01.
 
 q=1
 
-:100: :white_check_mark: :railway_car: 
+:100: :white_check_mark: :railway_car:
 
 </div></td>
 <td>
@@ -765,7 +773,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :railway_car: 
+:100: :railway_car:
 </td>
 <td>BBH</td>
 <td>
@@ -786,7 +794,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=1
 
-:100: :warning: :railway_car: 
+:100: :warning: :railway_car:
 </td>
 <td>
 
