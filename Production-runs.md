@@ -287,7 +287,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=3
 
-:100: 
+:100:
 </td>
 <td>BBH</td>
 <td>
@@ -597,7 +597,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark:  :railway_car: 
+:100: :white_check_mark: :railway_car:
 </td>
 <td>
 
@@ -865,22 +865,23 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 </tr>
 <tr>
-<td>q=5</td>
+<td>
+
+q=5
+
+:100:  :white_check_mark: 
+</td>
 <td>BBH</td>
 <td>
 
-[overview](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/overview.html)<br>RUNNING on CIT pcdev6
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)<br>19-22 days
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>q=5</td>
