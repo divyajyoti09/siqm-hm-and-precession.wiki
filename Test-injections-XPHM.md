@@ -426,7 +426,7 @@ run20 - bbh
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </td>
-<td>Multiple mass and spin parameters not recovered.</td>
+<td>Bimodalities in masses and spins. chirp mass not recovered.</td>
 </tr>
 <tr>
 <td>4.</td>
@@ -530,7 +530,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm`
 </tr>
 <tr>
 <td>8.</td>
-<td>run20 - ks</td>
+<td>
+
+run20 - ks
+
+:warning: 
+</td>
 <td>XPHM</td>
 <td>
 
@@ -538,17 +543,16 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm`
 </td>
 <td>XPHM</td>
 <td>HM Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
 </td>
-<td>
-
-</td>
+<td>chirp mass not recovered. Needs further investigation.</td>
 </tr>
 </table>
 
