@@ -426,7 +426,10 @@ run20 - bbh
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </td>
-<td>Bimodalities in masses and spins. chirp mass not recovered.</td>
+<td>
+
+Bimodalities in masses and spins. chirp mass not recovered. Maybe because of low `nact=10` .
+</td>
 </tr>
 <tr>
 <td>4.</td>
@@ -462,7 +465,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 
 run20 - bbh
 
-:interrobang:
+:white_check_mark: 
 </td>
 <td>XP</td>
 <td>
@@ -482,7 +485,7 @@ run20 - bbh
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </td>
-<td>Masses have bimodality. Some mass and spin parameters not recovered, but better than Pv2.</td>
+<td>Most all parameters recovered.</td>
 </tr>
 <tr>
 <td>6.</td>
@@ -534,7 +537,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm`
 
 run20 - ks
 
-:warning: 
+:warning:
 </td>
 <td>XPHM</td>
 <td>
