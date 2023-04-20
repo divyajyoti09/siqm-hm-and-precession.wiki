@@ -287,7 +287,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=3
 
-:100:
+:100: :white_check_mark: 
 </td>
 <td>BBH</td>
 <td>
@@ -298,12 +298,8 @@ q=3
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>q=3</td>
@@ -869,7 +865,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=5
 
-:100:  :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>BBH</td>
 <td>
