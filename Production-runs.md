@@ -402,7 +402,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>All parameters recovered, posteriors look good. Comparison shows overlapping posteriors perfectly.</td>
 </tr>
 <tr>
-<td>q=3</td>
+<td>
+
+q=3
+
+:100:  :white_check_mark: :railway_car:  
+</td>
 <td>
 
 $`\kappa_s`$
@@ -410,17 +415,17 @@ $`\kappa_s`$
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~diyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)<br>17-20 days
+
+Comparison with BBH
+
+[Comparison with inj_xphm_rec_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/comparison_ks_inj_xp_xphm_rec_xp/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
 </tr>
 <tr>
 <td>
