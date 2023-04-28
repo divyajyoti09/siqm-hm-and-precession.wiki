@@ -551,7 +551,13 @@ Railing in mass parameters, might be related to signal duration or SNR but not s
 
 <div>
 
-<div>q=1</div>
+<div>
+
+q=1
+
+:100: 
+
+</div>
 </div></td>
 <td>
 
@@ -569,7 +575,7 @@ $`\kappa_s`$
 
 <div>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp/overview.html)\
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)\
 RUNNING on CIT pcdev1
 
 </div>
