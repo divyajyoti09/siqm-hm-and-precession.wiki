@@ -511,7 +511,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
 </tr>
 <tr>
 <td>7.</td>
-<td>run20 - bbh</td>
+<td>
+
+run20 - bbh
+
+:white_check_mark: 
+</td>
 <td>XPHM</td>
 <td>
 
@@ -528,9 +533,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm`
 </td>
-<td>
-
-</td>
+<td>All parameters recovered well.</td>
 </tr>
 <tr>
 <td>8.</td>
