@@ -465,7 +465,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2`
 
 run20 - bbh
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>XP</td>
 <td>
@@ -519,9 +519,10 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
 </td>
 <td>XPHM</td>
 <td>HM Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xphm/home.html)
 </td>
 <td>
 
@@ -556,6 +557,29 @@ run20 - ks
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
 </td>
 <td>chirp mass not recovered. Needs further investigation.</td>
+</tr>
+<tr>
+<td>9.</td>
+<td>run20 - bh (nact=30)</td>
+<td>Pv2</td>
+<td>
+
+`iota=30 deg`, `chi_p=0.3`, `chi_eff=-0.5` (spins set 4)
+</td>
+<td>Pv2</td>
+<td>Precessing spin injection and recovery</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2_nact_30/home.html)
+</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2_nact_30`
+</td>
+<td>
+
+</td>
 </tr>
 </table>
 
