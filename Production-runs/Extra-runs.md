@@ -336,16 +336,10 @@ Prior ranges were also broadened compared to run01.
 </div></td>
 <td>
 
-<div>
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xp/home.html)
 
-<div>
-
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_bh_xp/overview.html)
-
-Running on CIT pcdev1
-
-</div>
-</div></td>
+13-15 days
+</td>
 <td>
 
 <div>
@@ -401,18 +395,8 @@ $`\kappa_s`$
 </div></td>
 <td>
 
-<div>
-
-<div>
-
-<div>
-
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xp/overview.html)\
-RUNNING on CIT pcdev1
-
-</div>
-</div>
-</div></td>
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xphm_rec_ks_xp/home.html)<br>16-21 days
+</td>
 <td>
 
 <div>
@@ -555,7 +539,7 @@ Railing in mass parameters, might be related to signal duration or SNR but not s
 
 q=1
 
-:100: 
+:100:
 
 </div>
 </div></td>
@@ -571,15 +555,8 @@ $`\kappa_s`$
 </div></td>
 <td>
 
-<div>
-
-<div>
-
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)\
-RUNNING on CIT pcdev1
-
-</div>
-</div></td>
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)<br>17-20 days
+</td>
 <td>
 
 <div>
