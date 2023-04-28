@@ -1,3 +1,4 @@
+__[TOC]__
 # Extra runs 1
 
 ## Total mass=30, fixed SNR 40
@@ -185,7 +186,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-`\\kappa_s`
+`\\\\kappa_s`
 
 </div></td>
 <td>
@@ -394,7 +395,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-`\\kappa_s`
+`\\\\kappa_s`
 
 </div></td>
 <td>
@@ -557,7 +558,7 @@ Railing in mass parameters, might be related to signal duration or SNR but not s
 
 <div>
 
-`\\kappa_s`
+`\\\\kappa_s`
 
 </div>
 </div></td>
