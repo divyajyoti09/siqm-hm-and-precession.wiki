@@ -324,8 +324,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run19/ks_xp_al
 
 ## Table 6: Negative precessing spin injection
 
-**Note: The pages created using igwn-py39 environment and pages created using kappa_bilby_2Mar23_xp env are giving different posteriors. This needs to be investigated ASAP!**
-
 * envs:
   * LHO: `kappa_bilby_20July22`
   * CIT: `kappa_bilby_2Mar23_xp`
@@ -428,7 +426,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2`
 </td>
 <td>
 
-Bimodalities in masses and spins. chirp mass not recovered. Maybe because of low `nact=10` .
+Bimodalities in masses and spins. chirp mass not recovered. Maybe because of low `nact=10` , because `nact=30` run shows better results.
 </td>
 </tr>
 <tr>
@@ -515,7 +513,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
 
 run20 - bbh
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>XPHM</td>
 <td>
@@ -554,16 +552,23 @@ run20 - ks
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_xphm_bbh_ks/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
 </td>
-<td>chirp mass not recovered. Needs further investigation.</td>
+<td>chirp mass, total mass not recovered. Needs further investigation.</td>
 </tr>
 <tr>
 <td>9.</td>
-<td>run20 - bh (nact=30)</td>
+<td>
+
+run20 - bh (nact=30)
+
+:white_check_mark: 
+</td>
 <td>Pv2</td>
 <td>
 
@@ -580,9 +585,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_pv2_nact_30`
 </td>
-<td>
-
-</td>
+<td>Bi/trimodalities in some posteriors but injection values are recovered.</td>
 </tr>
 </table>
 
