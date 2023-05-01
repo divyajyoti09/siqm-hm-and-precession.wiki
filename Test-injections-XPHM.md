@@ -450,6 +450,8 @@ run20 - ks
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_pv2/home.html)
 
 [Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_pv2_bbh_ks/home.html)
+
+[Comparison with bh_pv2_nact_30](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_pv2_bbh_nact_30_ks/home.html)
 </td>
 <td>
 
@@ -567,7 +569,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xphm`
 
 run20 - bh (nact=30)
 
-:white_check_mark: 
+:white_check_mark:
 </td>
 <td>Pv2</td>
 <td>
