@@ -115,7 +115,7 @@ $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev1
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/home.html)<br>34-42 days
 </td>
 <td>
 
@@ -129,11 +129,18 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 </tr>
 <tr>
-<td>q=5</td>
+<td>
+
+q=5
+
+:100: :white_check_mark: 
+</td>
 <td>BBH</td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/overview.html)<br>RUNNING on CIT pcdev6
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>31-34 days
+
+[Comparison with inj_xphm_rec_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/comparison_bbh_inj_xphm_rec_xp_xphm/home.html)
 </td>
 <td>
 
@@ -142,9 +149,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>
 
 </td>
-<td>
-
-</td>
+<td>All parameters recovered. Comparison: Recovery with XPHM has higher bounds on spin posteriors.</td>
 </tr>
 <tr>
 <td>q=5</td>
@@ -256,7 +261,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car: :warning: 
+:100: :white_check_mark: :railway_car: :warning:
 </td>
 <td>
 
@@ -406,7 +411,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car: :warning: 
+:100: :white_check_mark: :railway_car: :warning:
 </td>
 <td>
 
