@@ -29,7 +29,7 @@ envs used:
 
 ## Total mass = 30, Fixed SNR=40
 
-### Table 3: XPHM injection and recovery (Uniform prior on mchirp and q)
+### Table 3: XPHM injection and recovery
 
 <table>
 <tr>
@@ -112,7 +112,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -173,7 +173,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </tr>
 </table>
 
-### Table 2: XPHM injection, XP recovery (Uniform prior on mchirp and q)
+### Table 2: XPHM injection, XP recovery
 
 <table>
 <tr>
@@ -321,7 +321,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </tr>
 </table>
 
-### Table 1: XP injection and recovery (Uniform prior on mchirp and q)
+### Table 1: XP injection and recovery
 
 <table>
 <tr>
