@@ -256,7 +256,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car:
+:100: :white_check_mark: :railway_car: :warning: 
 </td>
 <td>
 
@@ -406,7 +406,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car:
+:100: :white_check_mark: :railway_car: :warning: 
 </td>
 <td>
 
