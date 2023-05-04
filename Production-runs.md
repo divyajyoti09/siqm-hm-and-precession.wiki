@@ -276,7 +276,7 @@ $`\kappa_s`$
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
 </td>
-<td>No</td>
+<td>Yes</td>
 <td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
 </tr>
 <tr>
@@ -428,7 +428,7 @@ $`\kappa_s`$
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_xp`
 </td>
-<td>No</td>
+<td>Yes</td>
 <td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
 </tr>
 <tr>
