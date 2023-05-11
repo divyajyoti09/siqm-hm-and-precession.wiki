@@ -1,4 +1,3 @@
-
 [[_TOC_]]
 
 This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
@@ -276,6 +275,8 @@ $`\kappa_s`$
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)<br>16-21 days
 
 [Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/comparison_inj_xphm_rec_xp_bbh_ks/home.html)
+
+[Comparison with q=1](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/Comparison_M_30_q_1_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)
 </td>
 <td>
 
