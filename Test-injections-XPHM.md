@@ -30,7 +30,7 @@
 
 | S. No. | Type | details | link to the results page | Final remarks |
 |--------|------|---------|--------------------------|---------------|
-| 1 | Waveform plots: precessing  |  | [link](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/waveforms/) | results look fine |
+| 1 | Waveform plots: precessing |  | [link](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/waveforms/) | results look fine |
 | 2 | Aligned-spin inj and rec | Masses (30+20); |  |  |
 | 3 | Precessing-spin inj and rec | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/comparison_ks_pv2_xp/home.html) |  |
 | 4 | Precessing-spin inj and rec (only positive kappa) | Masses (30+20); | [Comparison-page](https://ldas-jobs.ligo-wa.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_20July22/run12/comparison_ks_positive_prior_pv2_xp/home.html) |  |
