@@ -6,4 +6,3 @@ Example of a page which got corrupted during the upgrade which happened just bef
 |----------|----------|
 | 1. | Content 1 |
 | 2. | Content 2 |
-
