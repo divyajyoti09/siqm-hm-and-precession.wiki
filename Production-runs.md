@@ -1,19 +1,3 @@
-[[_TOC_]]
-
-This is a dedicated page to perform various analyses to see the measurability of spin-induced quadrupole moment parameters for BBH signals with higher modes and spin-induced orbital precession present.
-
-Symbols used:
-
-:100: : Run complete
-
-:white_check_mark: : Posteriors are acceptable
-
-:interrobang: : Needs investigation
-
-:warning: : Has some feature
-
-:railway_car: : Prior railing, or railing against a value.
-
 envs used:
 
 * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_2Mar23_xp
@@ -35,3 +19,4 @@ envs used:
 |----------|----------|
 | 1. | Content 1 |
 | 2. | Content 2 |
+
