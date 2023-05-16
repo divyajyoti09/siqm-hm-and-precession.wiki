@@ -489,7 +489,12 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </tr>
 <tr>
 <td>6.</td>
-<td>run20 - ks</td>
+<td>
+
+run20 - ks
+
+:warning: 
+</td>
 <td>XP</td>
 <td>
 
@@ -497,17 +502,16 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 </td>
 <td>XP</td>
 <td>Precessing spin injection and recovery</td>
-<td>RUNNING</td>
+<td>COMPLETE</td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp/home.html)
 </td>
 <td>
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp`
 </td>
-<td>
-
-</td>
+<td>chirp mass, total mass, chi_eff not recovered. kappa posterior entirely in positive side, sharply peaked at 0.</td>
 </tr>
 <tr>
 <td>7.</td>
