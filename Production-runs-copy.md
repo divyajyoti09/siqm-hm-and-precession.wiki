@@ -155,14 +155,19 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>All parameters recovered. Comparison: Recovery with XPHM has higher bounds on spin posteriors.</td>
 </tr>
 <tr>
-<td>q=5</td>
+<td>
+
+q=5
+
+:100: 
+</td>
 <td>
 
 $`\kappa_s`$
 </td>
 <td>
 
-[overview.html](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/overview.html)<br>RUNNING on CIT pcdev6
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/home.html)<br>48-56 days
 </td>
 <td>
 
