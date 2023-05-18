@@ -493,7 +493,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/bh_xp`
 
 run20 - ks
 
-:warning: 
+:warning:
 </td>
 <td>XP</td>
 <td>
@@ -506,6 +506,10 @@ run20 - ks
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/ks_xp/home.html)
+
+[Comparison with Pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_ks_pv2_xp/home.html)
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/test_run_kappa_bilby_2Mar23_xp/run20/comparison_xp_bbh_ks/home.html)
 </td>
 <td>
 
