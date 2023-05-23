@@ -480,6 +480,8 @@ $`\kappa_s`$
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)<br>28-30 days
+
+[Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/comparison_inj_xp_rec_xp_bbh_ks/home.html)
 </td>
 <td>
 
