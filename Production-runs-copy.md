@@ -25,7 +25,22 @@ envs used:
 # Set 1: Inclination$`=30^o, \chi_{eff}=0.5, \chi_p=0.3`$
 
 * Spin parameter set used:
-  * set 2: `spin1x=0.1`, `spin1y=0.1`, `spin1z=0.6`, `spin2x=0.337`, `spin2y=0.337`, `spin2z=0.35`
+  * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
+
+Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:
+
+* `q = 1`
+  * `'iota': 0.5283, 'S1x': 0.0992, 'S1y': 0.1008, 'S1z': 0.6, 'S2x': 0.3343, 'S2y': 0.3397, 'S2z': 0.35`
+  * `chi_eff = 0.475`
+  * `chi_p = 0.4766`
+* `q = 3`
+  * `'iota': 0.5149, 'S1x': 0.1015, 'S1y': 0.0984, 'S1z': 0.6, 'S2x': 0.3422, 'S2y': 0.3318, 'S2z': 0.35`
+  * `chi_eff = 0.5375`
+  * `chi_p = 0.1414`
+* `q = 5`
+  * `'iota': 0.5255, 'S1x': 0.0997, 'S1y': 0.1003, 'S1z': 0.6, 'S2x': 0.3359, 'S2y': 0.3381, 'S2z': 0.35`
+  * `chi_eff = 0.5583`
+  * `chi_p = 0.1414`
 
 ## Total mass = 30, Fixed SNR=40
 
