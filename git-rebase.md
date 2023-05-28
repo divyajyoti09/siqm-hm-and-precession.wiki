@@ -4,5 +4,14 @@
 3. `git fetch lscsoft`
 4. `git checkout dev1` # The branch which you wish to rebase from your fork.
 5. `git branch dev2` # Optional: Creates a duplicate branch of dev1 which can be the new rebased branch. If you wish to rebase dev1 itself, there's no need to create dev2.
-6. `git fetch --all --tags` # fetches all the tags for all the remote repositories
-7. 
+6. `git checkout dev2`
+7. `git fetch --all --tags` # fetches all the tags for all the remote repositories
+8. `git rebase master dev2` # rebases dev2 to master
+9. # resolve the conflicts:
+```
+<<<<<<< HEAD
+changes from dev2
+=======
+changes from master
+>>>>>>> commit_ID
+```
