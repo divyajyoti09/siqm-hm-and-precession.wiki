@@ -15,3 +15,5 @@ changes from dev2
 changes from master
 >>>>>>> commit_ID
 ```
+10. `git push -u origin dev2` # push the newly created branch
+11. To perform the CI/CD pipeline checks for successful merge, run `pre-commit run --all-files` from termimal. This package can be installed using pip.
