@@ -1,0 +1,8 @@
+# Rebase fork to another remote branch
+1. `git remote add lscsoft https://git.ligo.org/lscsoft/bilby`
+2. `git remote -v`
+3. `git fetch lscsoft`
+4. `git checkout dev1` # The branch which you wish to rebase from your fork.
+5. `git branch dev2` # Optional: Creates a duplicate branch of dev1 which can be the new rebased branch. If you wish to rebase dev1 itself, there's no need to create dev2.
+6. `git fetch --all --tags` # fetches all the tags for all the remote repositories
+7. 
