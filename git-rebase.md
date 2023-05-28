@@ -7,7 +7,7 @@
 6. `git checkout dev2`
 7. `git fetch --all --tags` # fetches all the tags for all the remote repositories
 8. `git rebase master dev2` # rebases dev2 to master
-9. # resolve the conflicts:
+9.  Resolve the conflicts:
 ```
 <<<<<<< HEAD
 changes from dev2
