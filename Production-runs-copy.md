@@ -21,11 +21,18 @@ envs used:
   * this env is a clone of the git branches:
   * https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp for lal (this was updated in July 2022)
   * https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase for bilby
+* CIT: /home/divyajyoti.nln/anaconda3/envs/ks_bilby_2.1.1_26May23
+  * nickname used in tables: `env: ks_bilby_2.1.1_26May23`
+  * this env is a clone of the git branches:
+  * https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review for lal
+  * https://git.ligo.org/divyajyoti.nln/bilby/-/tree/kappa_bilby_2.1.1 for bilby
 
 # Set 1: Inclination$`=30^o`$
 
 * Spin parameter set used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
+
+## Total mass = 30, Fixed SNR=40
 
 Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:
 
@@ -33,6 +40,10 @@ Depending on the component masses, the spin angles mentioned above give differen
   * `'iota': 0.5283, 'S1x': 0.0992, 'S1y': 0.1008, 'S1z': 0.6, 'S2x': 0.3343, 'S2y': 0.3397, 'S2z': 0.35`
   * `chi_eff = 0.475`
   * `chi_p = 0.4766`
+* `q = 1.5`
+  * `'iota': 0.5162, 'S1x': 0.1013, 'S1y': 0.0987, 'S1z': 0.6, 'S2x': 0.3414, 'S2y': 0.3326, 'S2z': 0.35`
+  * `chi_eff = 0.5`
+  * `chi_p = 0.3`
 * `q = 3`
   * `'iota': 0.5149, 'S1x': 0.1015, 'S1y': 0.0984, 'S1z': 0.6, 'S2x': 0.3422, 'S2y': 0.3318, 'S2z': 0.35`
   * `chi_eff = 0.5375`
@@ -42,7 +53,190 @@ Depending on the component masses, the spin angles mentioned above give differen
   * `chi_eff = 0.5583`
   * `chi_p = 0.1414`
 
-## Total mass = 30, Fixed SNR=40
+### Table 4: XP injection, Pv2 recovery
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev1</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev1</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_bh_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+RUNNING
+
+on pcdev6
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_ks_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+RUNNING
+
+on pcdev6
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ### Table 3: XPHM injection and recovery
 
@@ -62,7 +256,12 @@ q=1
 
 :100: :railway_car:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>16-18 days
@@ -71,7 +270,7 @@ q=1
 </td>
 <td>
 
-\-CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
 </td>
 <td>
 
@@ -88,6 +287,8 @@ q=1
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -108,11 +309,70 @@ $`\delta\kappa_s=0`$not recovered.
 <tr>
 <td>
 
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev1</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev1</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
 q=3
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>23-26 days
@@ -134,6 +394,8 @@ q=3
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -155,7 +417,12 @@ q=5
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)<br>31-34 days
@@ -179,6 +446,8 @@ q=5
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -213,7 +482,12 @@ q=1
 
 :100: :railway_car:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)
@@ -240,6 +514,8 @@ q=1
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -267,7 +543,12 @@ q=3
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)<br>13-15 days
@@ -289,6 +570,8 @@ q=3
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -312,7 +595,12 @@ q=5
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)<br>20-23 days
@@ -334,6 +622,8 @@ q=5
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -368,7 +658,12 @@ q=1
 
 :100: :railway_car:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)
@@ -394,6 +689,8 @@ q=1
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -422,7 +719,12 @@ q=3
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)
@@ -448,6 +750,8 @@ q=3
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
@@ -471,7 +775,12 @@ q=5
 
 :100: :white_check_mark:
 </td>
-<td>BBH</td>
+<td>
+
+BBH
+
+`env:kappa_bilby_2Mar23_xp`
+</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/home.html)<br>19-22 days
@@ -493,6 +802,8 @@ q=5
 <td>
 
 $`\kappa_s`$
+
+`env:kappa_bilby_2Mar23_xp`
 </td>
 <td>
 
