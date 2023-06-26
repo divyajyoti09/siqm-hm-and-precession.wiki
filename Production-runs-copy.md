@@ -69,7 +69,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 q=1.5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -96,7 +96,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -123,7 +123,7 @@ CIT:
 
 q=3
 
-:hourglass_flowing_sand: 
+:100: 
 </td>
 <td>
 
@@ -131,7 +131,12 @@ BBH
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev6</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_bh_pv2/home.html)
+
+5-8 days
+</td>
 <td>
 
 CIT:
@@ -150,7 +155,7 @@ CIT:
 
 q=3
 
-:hourglass_flowing_sand: 
+:100: 
 </td>
 <td>
 
@@ -160,9 +165,9 @@ $`\kappa_s`$
 </td>
 <td>
 
-RUNNING
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_ks_pv2/home.html)
 
-on pcdev6
+9-13 days
 </td>
 <td>
 
@@ -182,7 +187,7 @@ CIT:
 
 q=5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -214,7 +219,7 @@ CIT:
 
 q=5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -311,7 +316,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=1.5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -338,7 +343,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -745,7 +750,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car: :warning:
+:100:  :railway_car: :warning:
 </td>
 <td>
 
@@ -767,6 +772,34 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 <td>Yes</td>
 <td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
+</tr>
+<tr>
+<td>
+
+q=3 
+
+:100: :white_check_mark: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)
+
+16-19 days
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_ks_xp`
+</td>
+<td>No</td>
+<td>All parameters recovered</td>
 </tr>
 <tr>
 <td>
