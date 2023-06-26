@@ -123,7 +123,7 @@ CIT:
 
 q=3
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -151,7 +151,7 @@ CIT:
 
 q=3
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -164,6 +164,8 @@ $`\kappa_s`$
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_ks_pv2/home.html)
 
 9-13 days
+
+[Comparison with inj_xp_rec_ks_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/Comparison_inj_xp_rec_pv2_xp/home.html)
 </td>
 <td>
 
