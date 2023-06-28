@@ -698,6 +698,8 @@ $`\kappa_s`$
 [Comparison with BBH](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_inj_xp_rec_xp_bbh_ks/home.html)
 
 [Comparison with inj_xphm_rec_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/comparison_ks_inj_xp_xphm_rec_xp/home.html)
+
+[Comparison q_1_3_5](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/Comparison_M_30_q_1_3_5/k1_0_k2_0/run01_02/inj_xp_rec_ks_xp/home.html)
 </td>
 <td>
 
