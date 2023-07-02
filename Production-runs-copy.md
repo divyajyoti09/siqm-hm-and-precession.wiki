@@ -69,7 +69,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 q=1.5
 
-:hourglass_flowing_sand:
+:100: 
 </td>
 <td>
 
@@ -77,7 +77,12 @@ BBH
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev1</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2/home.html)
+
+4-6 days
+</td>
 <td>
 
 CIT:
@@ -96,7 +101,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand:
+:100: 
 </td>
 <td>
 
@@ -104,7 +109,12 @@ $`\kappa_s`$
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev1</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2/)
+
+8-11 days
+</td>
 <td>
 
 CIT:
