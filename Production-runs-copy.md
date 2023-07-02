@@ -69,7 +69,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -89,19 +89,15 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -121,12 +117,8 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -721,6 +713,67 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>
 
 Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
+</td>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:100: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_xp/)
+
+5-6 days
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
+</td>
+<td>
+
+</td>
+<td>
+
 </td>
 </tr>
 <tr>
