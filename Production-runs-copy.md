@@ -69,7 +69,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 q=1.5
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -97,7 +97,7 @@ CIT:
 
 q=1.5
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -167,7 +167,7 @@ $`\kappa_s`$
 
 9-13 days
 
-[Comparison with inj_xp_rec_ks_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/Comparison_inj_xp_rec_pv2_xp/home.html)
+[Comparison with inj_xp_rec_ks_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/Comparison_inj_xp_rec_ks_pv2_xp/home.html)
 </td>
 <td>
 
@@ -183,7 +183,7 @@ CIT:
 
 q=5
 
-:hourglass_flowing_sand:
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -193,9 +193,9 @@ BBH
 </td>
 <td>
 
-RUNNING
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2/home.html)
 
-on pcdev6
+8-12 days
 </td>
 <td>
 
@@ -203,19 +203,15 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
 
 q=5
 
-:hourglass_flowing_sand:
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -223,19 +219,20 @@ $`\kappa_s`$
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev6</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2/home.html)
+
+14-18 days
+</td>
 <td>
 
 CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 </table>
 
@@ -499,11 +496,8 @@ BBH
 
 CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
 </td>
-<td>
-
-Yes, injection lines for $`\chi_{eff}`$ and $`\chi_p`$ are not correct.
-</td>
-<td>Total mass has prior railing.</td>
+<td>No</td>
+<td>Total mass has prior railing but that is normal.</td>
 </tr>
 <tr>
 <td>
@@ -540,6 +534,63 @@ Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted.
 <tr>
 <td>
 
+q=1.5
+
+:100: :white_check_mark: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp/home.html)
+
+6-7 days
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xp`
+</td>
+<td>No</td>
+<td>All parameters recovered.</td>
+</tr>
+<tr>
+<td>
+
+q=1.5
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
 q=3
 
 :100: :white_check_mark:
@@ -566,7 +617,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:100: :white_check_mark: :railway_car: :warning:
+:100: :railway_car: :warning:
 </td>
 <td>
 
@@ -588,6 +639,35 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 <td>Yes</td>
 <td>All parameters recovered, kappa posterior has very broad tails, with prior railing.</td>
+</tr>
+<tr>
+<td>
+
+q=3
+
+:hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xphm_rec_ks_xp`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>
@@ -720,7 +800,7 @@ Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -740,19 +820,15 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
 
 q=1.5
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>
 
@@ -909,6 +985,34 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 <td>No</td>
 <td>All parameters recovered well.</td>
+</tr>
+<tr>
+<td>
+
+q=5
+
+:100: :white_check_mark: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)
+
+23-26 days
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_xp`
+</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 </table>
 
