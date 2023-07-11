@@ -8,5 +8,5 @@
        - Posterior combinining: likelihood multiplication and hierarchical analysis
        - BFs: simple add the logBFs
  - Section on simulated events:
-   - "Effect of higher harmonics and spin-precession on simulated binary signals"
+   - Effect of higher harmonics and spin-precession on simulated binary signals
      -   
