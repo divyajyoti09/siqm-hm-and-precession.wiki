@@ -311,7 +311,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=1.5
 
-:hourglass_flowing_sand:
+:100: 
 </td>
 <td>
 
@@ -319,7 +319,12 @@ BBH
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev1</td>
+<td>
+
+Results-page
+
+10-14 days
+</td>
 <td>
 
 CIT:
@@ -566,7 +571,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand:
+:100: 
 </td>
 <td>
 
@@ -576,6 +581,9 @@ $`\kappa_s`$
 </td>
 <td>
 
+Results-page
+
+15-18 days
 </td>
 <td>
 
@@ -830,7 +838,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand:
+:100: 
 </td>
 <td>
 
@@ -840,6 +848,9 @@ $`\kappa_s`$
 </td>
 <td>
 
+Results-page
+
+12-17 days
 </td>
 <td>
 
