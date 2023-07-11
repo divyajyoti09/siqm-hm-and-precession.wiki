@@ -311,7 +311,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -321,7 +321,7 @@ BBH
 </td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm/home.html)
 
 10-14 days
 </td>
@@ -331,12 +331,8 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xphm`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -571,7 +567,7 @@ CIT:
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -581,7 +577,7 @@ $`\kappa_s`$
 </td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)
 
 15-18 days
 </td>
@@ -591,12 +587,8 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -838,7 +830,7 @@ CIT:
 
 q=1.5
 
-:100: 
+:100: :white_check_mark: 
 </td>
 <td>
 
@@ -848,7 +840,7 @@ $`\kappa_s`$
 </td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)
 
 12-17 days
 </td>
@@ -858,12 +850,8 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
