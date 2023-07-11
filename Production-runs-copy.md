@@ -110,6 +110,8 @@ $`\kappa_s`$
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2/)
 
 8-11 days
+
+[Comparison with inj_xp_rec_ks_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/Comparison_inj_xp_rec_ks_pv2_xp/home.html)
 </td>
 <td>
 
@@ -311,7 +313,7 @@ $`\delta\kappa_s=0`$not recovered.
 
 q=1.5
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -567,7 +569,7 @@ CIT:
 
 q=1.5
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -830,7 +832,7 @@ CIT:
 
 q=1.5
 
-:100: :white_check_mark: 
+:100: :white_check_mark:
 </td>
 <td>
 
