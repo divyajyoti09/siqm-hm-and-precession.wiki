@@ -341,7 +341,7 @@ CIT:
 
 q=1.5
 
-:hourglass_flowing_sand:
+:hourglass_flowing_sand::white_check_mark: 
 </td>
 <td>
 
@@ -349,19 +349,20 @@ $`\kappa_s`$
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev1</td>
+<td>
+
+RUNNING on pcdev1
+
+[Result-from-4-chains](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm/home.html)
+</td>
 <td>
 
 CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xphm`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -649,7 +650,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=3
 
-:hourglass_flowing_sand:
+:100:  :white_check_mark: 
 </td>
 <td>
 
@@ -659,6 +660,9 @@ $`\kappa_s`$
 </td>
 <td>
 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run01/inj_xphm_rec_ks_xp/home.html)
+
+13-18 days
 </td>
 <td>
 
@@ -666,12 +670,8 @@ CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xphm_rec_ks_xp`
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
