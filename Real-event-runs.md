@@ -284,7 +284,7 @@ envs used:
 <tr>
 <td>
 
-1\. :white_check_mark: 
+1\. :white_check_mark:
 </td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
@@ -305,7 +305,10 @@ CIT:
 <td>Posteriors agree well with LI O3a run.</td>
 </tr>
 <tr>
-<td>2.</td>
+<td>
+
+2\. :white_check_mark: 
+</td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
 <td>
