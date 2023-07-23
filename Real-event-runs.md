@@ -162,7 +162,7 @@ envs used:
 <tr>
 <td>
 
-1\. :white_check_mark: 
+1\. :white_check_mark:
 </td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
@@ -282,7 +282,10 @@ envs used:
 <th>Comments</th>
 </tr>
 <tr>
-<td>1.</td>
+<td>
+
+1\. :white_check_mark: 
+</td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
 <td>
@@ -290,6 +293,8 @@ envs used:
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/bh_pv2/home.html)
 
 1-2 days
+
+[Comparison with LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/run01/comparison_with_LI_O3a_run/bh_pv2/home.html)
 </td>
 <td>
 
@@ -297,9 +302,7 @@ CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/bh_pv2
 </td>
-<td>
-
-</td>
+<td>Posteriors agree well with LI O3a run.</td>
 </tr>
 <tr>
 <td>2.</td>
@@ -310,6 +313,8 @@ CIT:
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/ks_pv2/home.html)
 
 2-4 days
+
+[Comparison with LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/run01/comparison_with_LI_O3a_run/ks_pv2/home.html)
 </td>
 <td>
 
@@ -317,9 +322,7 @@ CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/ks_pv2
 </td>
-<td>
-
-</td>
+<td>Posteriors agree well with LI O3a run.</td>
 </tr>
 <tr>
 <td>3.</td>
