@@ -32,29 +32,32 @@ envs used:
 <th>Comments</th>
 </tr>
 <tr>
-<td>1. </td>
+<td>
+
+1\. :white_check_mark:
+</td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh_pv2/home.html)
 
 2 days
+
+[Comparison-with-LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/run01/comparison_with_LI_O3a_run/bh_pv2/home.html)
 </td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh_pv2</span>
 </td>
-<td>
-
-</td>
+<td>Posterior match well with O3a run.</td>
 </tr>
 <tr>
 <td>
 
-2\. 
+2\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>ks_pv2</td>
 <td>RUNNING</td>
@@ -68,12 +71,15 @@ Results-page
 </td>
 </tr>
 <tr>
-<td>3. </td>
+<td>
+
+3\. :white_check_mark:
+</td>
 <td>bh_xp</td>
 <td>COMPLETE</td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh_xp/home.html)
 
 2-3 days
 </td>
@@ -81,16 +87,14 @@ Results-page
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh\_</span>xp
 </td>
-<td>
-
-</td>
+<td>Posteriors agree well with Pv2.</td>
 </tr>
 <tr>
 <td>
 
-4\. 
+4\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>ks_xp</td>
 <td>RUNNING</td>
@@ -104,29 +108,32 @@ Results-page
 </td>
 </tr>
 <tr>
-<td>5.</td>
+<td>
+
+5\. :white_check_mark:
+</td>
 <td>bh_xphm</td>
 <td>COMPLETE</td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh_xphm/home.html)
 
 3-4 days
+
+[Comparison BBH Pv2-XP-XPHM](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/Comparison_bh_pv2_xp_xphm/home.html)
 </td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh\_</span>xphm
 </td>
-<td>
-
-</td>
+<td>XPHM posteriors for masses and spins are slightly shifted compared to Pv2 and XP.</td>
 </tr>
 <tr>
 <td>
 
-6\. 
+6\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>ks_xphm</td>
 <td>RUNNING</td>
@@ -153,7 +160,10 @@ Results-page
 <th>Comments</th>
 </tr>
 <tr>
-<td>1. </td>
+<td>
+
+1\. :white_check_mark: 
+</td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
 <td>
@@ -161,19 +171,19 @@ Results-page
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/bilby_runs/run01/bh_pv2/home.html)
 
 2-3 days
+
+[Comparison with LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/run01/comparison_with_LI_O3a_run/bh_pv2/home.html)
 </td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/bilby_runs/run01/bh\_</span>pv2
 </td>
-<td>
-
-</td>
+<td>Posteriors agree well with LI O3a run.</td>
 </tr>
 <tr>
 <td>
 
-2\. :hourglass_flowing_sand: 
+2\. :hourglass_flowing_sand:
 </td>
 <td>ks_pv2</td>
 <td>RUNNING</td>
@@ -187,12 +197,12 @@ Results-page
 </td>
 </tr>
 <tr>
-<td>3. </td>
+<td>3.</td>
 <td>bh_xp</td>
 <td>COMPLETE</td>
 <td>
 
-Results-page
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/bilby_runs/run01/bh_xp/home.html)
 
 2-3 days
 </td>
@@ -207,9 +217,9 @@ Results-page
 <tr>
 <td>
 
-4\. 
+4\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>ks_xp</td>
 <td>RUNNING</td>
@@ -225,9 +235,9 @@ Results-page
 <tr>
 <td>
 
-5\. 
+5\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>bh_xphm</td>
 <td>RUNNING</td>
@@ -243,9 +253,9 @@ Results-page
 <tr>
 <td>
 
-6\. 
+6\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>ks_xphm</td>
 <td>RUNNING</td>
@@ -272,7 +282,7 @@ Results-page
 <th>Comments</th>
 </tr>
 <tr>
-<td>1. </td>
+<td>1.</td>
 <td>bh_pv2</td>
 <td>COMPLETE</td>
 <td>
@@ -283,7 +293,7 @@ Results-page
 </td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/bh_pv2
 </td>
@@ -292,7 +302,7 @@ CIT:
 </td>
 </tr>
 <tr>
-<td>2. </td>
+<td>2.</td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
 <td>
@@ -303,7 +313,7 @@ CIT:
 </td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/ks_pv2
 </td>
@@ -312,7 +322,7 @@ CIT:
 </td>
 </tr>
 <tr>
-<td>3. </td>
+<td>3.</td>
 <td>bh_xp</td>
 <td>COMPLETE</td>
 <td>
@@ -323,7 +333,7 @@ CIT:
 </td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/bh_xp
 </td>
@@ -332,15 +342,15 @@ CIT:
 </td>
 </tr>
 <tr>
+<td>4.</td>
+<td>ks_xp</td>
+<td>COMPLETE</td>
 <td>
 
-4\. 
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/ks_xp/home.html)
 
-:hourglass_flowing_sand: 
+3-6 days
 </td>
-<td>ks_xp</td>
-<td>RUNNING</td>
-<td>pcdev1</td>
 <td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/ks_xp</td>
 <td>
 
@@ -349,9 +359,9 @@ CIT:
 <tr>
 <td>
 
-5\. 
+5\.
 
-:hourglass_flowing_sand: 
+:hourglass_flowing_sand:
 </td>
 <td>bh_xphm</td>
 <td>RUNNING</td>
@@ -367,7 +377,7 @@ CIT:
 <tr>
 <td>
 
-6\. :hourglass_flowing_sand: 
+6\. :hourglass_flowing_sand:
 </td>
 <td>ks_xphm</td>
 <td>RUNNING</td>
