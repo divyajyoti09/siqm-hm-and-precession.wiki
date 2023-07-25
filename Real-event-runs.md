@@ -6,6 +6,8 @@ Symbols used:
 
 :100: : Run complete
 
+:warning: : Difference in some posteriors compared to LI O3 runs.
+
 :white_check_mark: : Posteriors are acceptable
 
 :interrobang: : Needs investigation
@@ -55,20 +57,23 @@ envs used:
 <tr>
 <td>
 
-2\.
-
-:hourglass_flowing_sand:
+2\. :warning: 
 </td>
 <td>ks_pv2</td>
-<td>RUNNING</td>
-<td>pcdev6</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/ks_pv2/home.html)
+
+2-4 days
+
+[Comparison with LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/run01/comparison_with_LI_O3a_run/ks_pv2/home.html)
+</td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/ks_pv2</span>
 </td>
-<td>
-
-</td>
+<td>Mass (except chirp mass) and spin posteriors are showing differences compared to LI O3a run. Kappa posterior is in good agreement.</td>
 </tr>
 <tr>
 <td>
@@ -183,18 +188,23 @@ envs used:
 <tr>
 <td>
 
-2\. :hourglass_flowing_sand:
+2\. :white_check_mark: 
 </td>
 <td>ks_pv2</td>
-<td>RUNNING</td>
-<td>pcdev1</td>
+<td>COMPLETE</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/bilby_runs/run01/ks_pv2/home.html)
+
+2-3 days
+
+[Comparison with LI-O3a-run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/run01/comparison_with_LI_O3a_run/ks_pv2/home.html)
+</td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW170608/bilby_runs/run01/ks_pv2</span>
 </td>
-<td>
-
-</td>
+<td>Posteriors agree well with LI O3a run.</td>
 </tr>
 <tr>
 <td>3.</td>
@@ -307,7 +317,7 @@ CIT:
 <tr>
 <td>
 
-2\. :white_check_mark: 
+2\. :white_check_mark:
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
