@@ -27,7 +27,7 @@ envs used:
   * https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review for lal
   * https://git.ligo.org/divyajyoti.nln/bilby/-/tree/kappa_bilby_2.1.1 for bilby
 
-# Set 1: Moderate `$\chi_{eff}$`
+# Set 1: Moderate $`\chi_{eff}`$
 
 * Spin parameter set used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
