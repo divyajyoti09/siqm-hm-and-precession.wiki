@@ -55,7 +55,7 @@ $`\chi_p`$ for q=1.5
 
 `XPHM-XPHM`, `XPHM-XHM`, `XPHM-XP`, `XP-XP`, `XP-Pv2`
 
-= 5\*4\*2 = 40
+= 4\*5\*2 = 40
 </td>
 </tr>
 <tr>
