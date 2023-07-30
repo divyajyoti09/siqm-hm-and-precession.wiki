@@ -41,7 +41,7 @@ $`\chi_{eff}`$ for q=1.5
 
 $`\chi_p`$ for q=1.5
 </th>
-<th>Total runs</th>
+<th>Total runs (q\*WF\*ks/bh)</th>
 </tr>
 <tr>
 <td>
