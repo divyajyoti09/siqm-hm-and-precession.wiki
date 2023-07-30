@@ -175,6 +175,56 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
+q=1 :hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING</td>
+<td>
+
+CIT: 
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_ks_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
 q=1.5
 
 :100: :white_check_mark:
@@ -1142,6 +1192,203 @@ CIT:
   * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.6, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.35`</span>
   * <span dir="">`chi_eff = -0.5`</span>
   * <span dir="">`chi_p = 0.3`</span>
+
+### <span dir="">Table 2: XP injection and recovery</span>
+
+<table>
+<tr>
+<th>
+
+<div>
+
+<span dir="">Configuration</span>
+
+</div></th>
+<th>
+
+<div>
+
+<span dir="">Run type</span>
+
+</div></th>
+<th>
+
+<div>
+
+<span dir="">Results</span>
+
+</div></th>
+<th>
+
+<div>
+
+<span dir="">LDG cluster location</span>
+
+</div></th>
+<th>
+
+<div>
+
+<span dir="">More investigation needed or not</span>
+
+</div></th>
+<th>
+
+<div>
+
+<span dir="">Any other comments</span>
+
+</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<span dir="">q=1.5 </span>:hourglass_flowing_sand:
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">BBH</span>
+
+<span dir="">`env:ks_bilby_2.1.1_26May23`</span>
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">RUNNING on pcdev1</span>
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh\_</span>xp
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<span dir="">q=1.5 </span>:hourglass_flowing_sand:
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">`\kappa_s`</span>
+
+<span dir="">`env:ks_bilby_2.1.1_26May23`</span>
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">RUNNING on pcdev1</span>
+
+</div></td>
+<td>
+
+<div>
+
+<span dir="">CIT:</span>
+
+<span dir="">/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks\_</span>xp
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+<td>
+
+<div>
+
+
+</div></td>
+</tr>
+</table>
+
+### Table 1: XP injection, Pv2 recovery
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1.5 :hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+<span dir="">`env:ks_bilby_2.1.1_26May23`</span>
+</td>
+<td>RUNNING on pcdev1</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1.5 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev1</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 # Set 3: Positive Low $`\chi_{eff}`$
 
