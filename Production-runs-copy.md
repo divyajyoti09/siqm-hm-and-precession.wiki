@@ -175,7 +175,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
-q=1 :hourglass_flowing_sand: 
+q=1 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -186,7 +186,7 @@ BBH
 <td>RUNNING</td>
 <td>
 
-CIT: 
+CIT:
 
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_pv2`
 </td>
@@ -200,7 +200,7 @@ CIT:
 <tr>
 <td>
 
-q=1 :hourglass_flowing_sand: 
+q=1 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -1275,12 +1275,10 @@ CIT:
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
@@ -1321,12 +1319,10 @@ CIT:
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
@@ -1346,7 +1342,7 @@ CIT:
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -1366,7 +1362,7 @@ BBH
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -1393,7 +1389,7 @@ CIT:
 # Set 3: Positive Low $`\chi_{eff}`$
 
 * <span dir="">Spin parameter set used:</span>
-  * <span dir="">set 5: `a_1=`</span>`0.4242640687119286`<span dir="">`, a_2=`</span>`0.4996378688610381`<span dir="">`, theta_jn=`</span>`0.4567557554766564`<span dir="">`, phi_jl=`</span>`3.7823589268797466`<span dir="">`, tilt_1=`</span>`0.33983690945412265`<span dir="">`, tilt_2=`</span>`1.2658757295736172`<span dir="">`, phi_12=`</span>`6.283185307179586`
+  * <span dir="">set 6: `a_1=`</span>`0.4242640687119286`<span dir="">`, a_2=`</span>`0.4996378688610381`<span dir="">`, theta_jn=`</span>`0.4567557554766564`<span dir="">`, phi_jl=`</span>`3.7823589268797466`<span dir="">`, tilt_1=`</span>`0.33983690945412265`<span dir="">`, tilt_2=`</span>`1.2658757295736172`<span dir="">`, phi_12=`</span>`6.283185307179586`
 
 ## <span dir="">Total mass = 30, Fixed SNR=40</span>
 
@@ -1407,7 +1403,7 @@ CIT:
 # Set 4: Negative Low `\chi_{eff}`
 
 * <span dir="">Spin parameter set used:</span>
-  * <span dir="">set 8: `a_1=0.4242640687119286, a_2=0.4996378688610381, theta_jn=`</span>`0.6058191719931822`<span dir="">`, phi_jl=`</span>`0.9009266530953057`<span dir="">`, tilt_1=`</span>`2.8017557441356704`<span dir="">`, tilt_2=`</span>`1.8757169240161762`<span dir="">`, phi_12=`</span>`0.0`
+  * <span dir="">set 7: `a_1=0.4242640687119286, a_2=0.4996378688610381, theta_jn=`</span>`0.6058191719931822`<span dir="">`, phi_jl=`</span>`0.9009266530953057`<span dir="">`, tilt_1=`</span>`2.8017557441356704`<span dir="">`, tilt_2=`</span>`1.8757169240161762`<span dir="">`, phi_12=`</span>`0.0`
 
 ## <span dir="">Total mass = 30, Fixed SNR=40</span>
 
@@ -1421,7 +1417,7 @@ CIT:
 # Set 5: Postive High $`\chi_{eff}`$
 
 * <span dir="">Spin parameter set used:</span>
-  * <span dir="">set 6: `a_1=`</span>`0.8124038404635961`<span dir="">`, a_2=`</span>`0.727762323839315`<span dir="">`, theta_jn=`</span>`0.46393620146855075`<span dir="">`, phi_jl=`</span>`3.801394990891059`<span dir="">`, tilt_1=`</span>`0.17496904566568927`<span dir="">`, tilt_2=`</span>`0.7140110593685581`<span dir="">`, phi_12=`</span>`6.283185307179586`
+  * <span dir="">set 8: `a_1=`</span>`0.8124038404635961`<span dir="">`, a_2=`</span>`0.727762323839315`<span dir="">`, theta_jn=`</span>`0.46393620146855075`<span dir="">`, phi_jl=`</span>`3.801394990891059`<span dir="">`, tilt_1=`</span>`0.17496904566568927`<span dir="">`, tilt_2=`</span>`0.7140110593685581`<span dir="">`, phi_12=`</span>`6.283185307179586`
 
 ## <span dir="">Total mass = 30, Fixed SNR=40</span>
 
