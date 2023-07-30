@@ -27,6 +27,114 @@ envs used:
   * https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review for lal
   * https://git.ligo.org/divyajyoti.nln/bilby/-/tree/kappa_bilby_2.1.1 for bilby
 
+# Summary of spins for all sets
+
+<table>
+<tr>
+<th>Set</th>
+<th>Mass ratios</th>
+<th>
+
+$`\chi_{eff}`$ for q=1.5
+</th>
+<th>
+
+$`\chi_p`$ for q=1.5
+</th>
+<th>Total runs</th>
+</tr>
+<tr>
+<td>
+
+1. Positive moderate
+</td>
+<td>1, 1.5, 3, 5</td>
+<td>0.5</td>
+<td>0.3</td>
+<td>
+
+XPHM-XPHM, XPHM-XHM, XPHM-XP, XP-XP, XP-Pv2 
+
+= 5\*4\*2 = 40
+</td>
+</tr>
+<tr>
+<td>
+
+2. Negative moderate
+</td>
+<td>1.5</td>
+<td>-0.5</td>
+<td>0.3</td>
+<td>
+
+XP-XP, XP-Pv2
+
+= 1\*2\*2 = 4
+</td>
+</tr>
+<tr>
+<td>
+
+3. Positive low
+</td>
+<td>1.5</td>
+<td>0.3</td>
+<td>0.3</td>
+<td>
+
+<span dir="">XP-XP, XP-Pv2</span>
+
+<span dir="">= 1\*2\*2 = 4</span>
+</td>
+</tr>
+<tr>
+<td>
+
+4. Negative low
+</td>
+<td>1.5</td>
+<td>-0.3</td>
+<td>0.3</td>
+<td>
+
+<span dir="">XP-XP, XP-Pv2</span>
+
+<span dir="">= 1\*2\*2 = 4</span>
+</td>
+</tr>
+<tr>
+<td>
+
+5. Positive high
+</td>
+<td>1.5</td>
+<td>0.7</td>
+<td>0.3</td>
+<td>
+
+<span dir="">XP-XP, XP-Pv2</span>
+
+<span dir="">= 1\*2\*2 = 4</span>
+</td>
+</tr>
+<tr>
+<td>
+
+6. Negative high
+</td>
+<td>1.5</td>
+<td>-0.7</td>
+<td>0.3</td>
+<td>
+
+<span dir="">XP-XP, XP-Pv2</span>
+
+<span dir="">= 1\*2\*2 = 4</span>
+</td>
+</tr>
+</table>
+
 # Set 1: Positive Moderate $`\chi_{eff}`$
 
 * Spin parameter set used:
