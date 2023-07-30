@@ -53,7 +53,7 @@ $`\chi_p`$ for q=1.5
 <td>0.3</td>
 <td>
 
-XPHM-XPHM, XPHM-XHM, XPHM-XP, XP-XP, XP-Pv2 
+`XPHM-XPHM`, `XPHM-XHM`, `XPHM-XP`, `XP-XP`, `XP-Pv2`
 
 = 5\*4\*2 = 40
 </td>
@@ -68,7 +68,7 @@ XPHM-XPHM, XPHM-XHM, XPHM-XP, XP-XP, XP-Pv2
 <td>0.3</td>
 <td>
 
-XP-XP, XP-Pv2
+`XP-XP`, `XP-Pv2`
 
 = 1\*2\*2 = 4
 </td>
@@ -83,7 +83,7 @@ XP-XP, XP-Pv2
 <td>0.3</td>
 <td>
 
-<span dir="">XP-XP, XP-Pv2</span>
+<span dir="">`XP-XP`, `XP-Pv2`</span>
 
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
@@ -98,7 +98,7 @@ XP-XP, XP-Pv2
 <td>0.3</td>
 <td>
 
-<span dir="">XP-XP, XP-Pv2</span>
+<span dir="">`XP-XP`, `XP-Pv2`</span>
 
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
@@ -113,7 +113,7 @@ XP-XP, XP-Pv2
 <td>0.3</td>
 <td>
 
-<span dir="">XP-XP, XP-Pv2</span>
+<span dir="">`XP-XP`, `XP-Pv2`</span>
 
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
@@ -128,7 +128,7 @@ XP-XP, XP-Pv2
 <td>0.3</td>
 <td>
 
-<span dir="">XP-XP, XP-Pv2</span>
+<span dir="">`XP-XP`, `XP-Pv2`</span>
 
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
