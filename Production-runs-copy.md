@@ -2014,16 +2014,16 @@ CIT:
 </summary>
 
 * Spin parameter set used:
-  * set 10: <span dir="">`a_1=0.8124038404635961, a_2=0.727762323839315, theta_jn=0.6289974758864098, phi_jl=0.9261202964766699, tilt_1=2.966623607924104, tilt_2=2.4275815942212353, phi_12=0.0`</span>
+  * set 10: <span dir="">`a_1=`</span>`0.6403124237432849`<span dir="">`, a_2=`</span>`0.32015621187164245`<span dir="">`, theta_jn=`</span>`0.6924856236096606`<span dir="">`, phi_jl=`</span>`1.0686589564437925`<span dir="">`, tilt_1=`</span>`2.2455372690184494`<span dir="">`, tilt_2=`</span>`2.0584125695100024`<span dir="">`, phi_12=`</span>`6.141288252575422`
 
 ### <span dir="">Total mass = 30, Fixed SNR=40</span>
 
 <span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
 
 * <span dir="">`q = 1.5`</span>
-  * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
-  * <span dir="">`chi_eff =` `-0.7`</span>
-  * <span dir="">`chi_p = 0.3`</span>
+  * <span dir="">`'iota': 0.5162, 'S1x': -0.3, 'S1y': -0.4, 'S1z': -0.4, 'S2x': -0.2, 'S2y': -0.2, 'S2z': -0.15`</span>
+  * <span dir="">`chi_eff =`</span>`-0.3`
+  * <span dir="">`chi_p = 0.5`</span>
 
 </details>
 
@@ -2035,14 +2035,14 @@ CIT:
 </summary>
 
 * <span dir="">Spin parameter set used:</span>
-  * <span dir="">set 10: `a_1=0.8124038404635961, a_2=0.727762323839315, theta_jn=0.6289974758864098, phi_jl=0.9261202964766699, tilt_1=2.966623607924104, tilt_2=2.4275815942212353, phi_12=0.0`</span>
+  * <span dir="">set 10: `a_1=`</span>`0.806245843400138`<span dir="">`, a_2=`</span>`0.5220153254455275`<span dir="">`, theta_jn=`</span>`0.7230391251384054`<span dir="">`, phi_jl=`</span>`0.8895529593906967`<span dir="">`, tilt_1=`</span>`2.0899282174544846`<span dir="">`, tilt_2=`</span>`1.8622531212727638`<span dir="">`, phi_12=`</span>`0.10234663878880346`
 
 ### <span dir="">Total mass = 30, Fixed SNR=40</span>
 
 <span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
 
 * <span dir="">`q = 1.5`</span>
-  * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
+  * <span dir="">`'iota': 0.5162, 'S1x': -0.6, 'S1y': -0.3606, 'S1z': -0.4, 'S2x': -0.4, 'S2y': -0.3, 'S2z': -0.15`</span>
   * <span dir="">`chi_eff =` `-0.7`</span>
   * <span dir="">`chi_p = 0.3`</span>
 
