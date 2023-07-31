@@ -1223,7 +1223,12 @@ CIT:
 
 </details>
 
+<details>
+<summary>
+
 # Set 2: Negative Moderate `\chi_{eff}`
+
+</summary>
 
 * <span dir="">Spin parameter set used:</span>
   * <span dir="">set 5: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=`</span>`0.616103288041528`<span dir="">`, phi_jl=`</span>`0.9124204555133141`<span dir="">`, tilt_1=`</span>`2.9101152896196147`<span dir="">`, tilt_2=`</span>`2.2042279898579813`<span dir="">`, phi_12=0.0`</span>
@@ -1430,7 +1435,14 @@ CIT:
 </tr>
 </table>
 
+</details>
+
+<details>
+<summary>
+
 # Set 3: Positive Low $`\chi_{eff}`$
+
+</summary>
 
 * <span dir="">Spin parameter set used:</span>
   * <span dir="">set 6: `a_1=`</span>`0.4242640687119286`<span dir="">`, a_2=`</span>`0.4996378688610381`<span dir="">`, theta_jn=`</span>`0.4567557554766564`<span dir="">`, phi_jl=`</span>`3.7823589268797466`<span dir="">`, tilt_1=`</span>`0.33983690945412265`<span dir="">`, tilt_2=`</span>`1.2658757295736172`<span dir="">`, phi_12=`</span>`6.283185307179586`
@@ -1768,7 +1780,14 @@ CIT:
 </tr>
 </table>
 
+</details>
+
+<details>
+<summary>
+
 # Set 4: Negative Low `\chi_{eff}`
+
+</summary>
 
 * <span dir="">Spin parameter set used:</span>
   * <span dir="">set 7: `a_1=0.4242640687119286, a_2=0.4996378688610381, theta_jn=`</span>`0.6058191719931822`<span dir="">`, phi_jl=`</span>`0.9009266530953057`<span dir="">`, tilt_1=`</span>`2.8017557441356704`<span dir="">`, tilt_2=`</span>`1.8757169240161762`<span dir="">`, phi_12=`</span>`0.0`
@@ -1782,7 +1801,14 @@ CIT:
   * <span dir="">`chi_eff =`</span> `-0.3`
   * <span dir="">`chi_p = 0.3`</span>
 
+</details>
+
+<details>
+<summary>
+
 # Set 5: Postive High $`\chi_{eff}`$
+
+</summary>
 
 * <span dir="">Spin parameter set used:</span>
   * <span dir="">set 8: `a_1=`</span>`0.8124038404635961`<span dir="">`, a_2=`</span>`0.727762323839315`<span dir="">`, theta_jn=`</span>`0.46393620146855075`<span dir="">`, phi_jl=`</span>`3.801394990891059`<span dir="">`, tilt_1=`</span>`0.17496904566568927`<span dir="">`, tilt_2=`</span>`0.7140110593685581`<span dir="">`, phi_12=`</span>`6.283185307179586`
@@ -1796,7 +1822,14 @@ CIT:
   * <span dir="">`chi_eff =`</span> `0.7`
   * <span dir="">`chi_p = 0.3`</span>
 
+</details>
+
+<details>
+<summary>
+
 # Set 6: Negative High $`\chi_{eff}`$
+
+</summary>
 
 * <span dir="">Spin parameter set used:</span>
   * <span dir="">set 9: `a_1=0.8124038404635961, a_2=0.727762323839315, theta_jn=`</span>`0.6289974758864098`<span dir="">`, phi_jl=`</span>`0.9261202964766699`<span dir="">`, tilt_1=`</span>`2.966623607924104`<span dir="">`, tilt_2=`</span>`2.4275815942212353`<span dir="">`, phi_12=`</span>`0.0`
@@ -1809,3 +1842,5 @@ CIT:
   * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
   * <span dir="">`chi_eff =`</span> `-0.7`
   * <span dir="">`chi_p = 0.3`</span>
+
+</details>
