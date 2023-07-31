@@ -27,7 +27,12 @@ envs used:
   * https://git.ligo.org/divyajyoti.nln/lalsuite/-/tree/siqm_xp_review for lal
   * https://git.ligo.org/divyajyoti.nln/bilby/-/tree/kappa_bilby_2.1.1 for bilby
 
+<details>
+<summary>
+
 # Summary of spins for all sets
+
+</summary>
 
 <table>
 <tr>
@@ -46,7 +51,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-1. Positive moderate
+1. Positive moderate $`\chi_{eff}`$, low $`\chi_p`$
 </td>
 <td>1, 1.5, 3, 5</td>
 <td>0.5</td>
@@ -61,7 +66,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-2. Negative moderate
+2. Negative moderate <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
 <td>1.5</td>
 <td>-0.5</td>
@@ -76,7 +81,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-3. Positive low
+3. Positive low $`\chi_{eff}`$, low $`\chi_p`$
 </td>
 <td>1.5</td>
 <td>0.3</td>
@@ -91,7 +96,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-4. Negative low
+4. Negative low <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
 <td>1.5</td>
 <td>-0.3</td>
@@ -106,7 +111,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-5. Positive high
+5. Positive high <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
 <td>1.5</td>
 <td>0.7</td>
@@ -121,7 +126,7 @@ $`\chi_p`$ for q=1.5
 <tr>
 <td>
 
-6. Negative high
+6. Negative high <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
 <td>1.5</td>
 <td>-0.7</td>
@@ -133,7 +138,41 @@ $`\chi_p`$ for q=1.5
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
 </tr>
+<tr>
+<td>
+
+7. Negative low <span dir="">$`\chi_{eff}`$</span>, moderate $`\chi_p`$
+</td>
+<td>1.5</td>
+<td>-0.3</td>
+<td>0.5</td>
+<td>
+
+`XP-XP`, `XP-Pv2`
+
+= 1\*2\*2 = 4
+</td>
+</tr>
+<tr>
+<td>
+
+8. Negative low $`\chi_{eff}`$, high $`\chi_p`$
+</td>
+<td>1.5</td>
+<td>-0.3</td>
+<td>0.7</td>
+<td>
+
+`XP-XP`, `XP-Pv2`
+
+= 1\*2\*2 = 4
+</td>
+</tr>
 </table>
+
+
+
+</details>
 
 # Set 1: Positive Moderate $`\chi_{eff}`$
 
@@ -1671,12 +1710,10 @@ CIT:
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
@@ -1717,12 +1754,10 @@ CIT:
 
 <div>
 
-
 </div></td>
 <td>
 
 <div>
-
 
 </div></td>
 </tr>
