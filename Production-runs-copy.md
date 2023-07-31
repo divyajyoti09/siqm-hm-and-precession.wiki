@@ -1790,7 +1790,7 @@ CIT:
 <details>
 <summary>
 
-# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
+# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, low </span>$`\chi_p`$
 
 </summary>
 
@@ -1811,7 +1811,7 @@ CIT:
 <details>
 <summary>
 
-# Set 5: Postive High $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
+# Set 5: Postive High $`\chi_{eff}`$<span dir="">, low</span> $`\chi_p`$
 
 </summary>
 
@@ -1832,7 +1832,7 @@ CIT:
 <details>
 <summary>
 
-# Set 6: Negative High $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
+# Set 6: Negative High $`\chi_{eff}`$<span dir="">, low</span> $`\chi_p`$
 
 </summary>
 
