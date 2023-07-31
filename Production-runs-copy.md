@@ -175,7 +175,7 @@ $`\chi_p`$ for q=1.5
 <details>
 <summary>
 
-# Set 1: Positive Moderate $`\chi_{eff}`$, low $`\chi_p`$
+# Set 1: Positive Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -1229,7 +1229,7 @@ CIT:
 <details>
 <summary>
 
-# Set 2: Negative Moderate $`\chi_{eff}`$, low $`\chi_p`$
+# Set 2: Negative Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -1444,7 +1444,7 @@ CIT:
 <details>
 <summary>
 
-# Set 3: Positive Low $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
+# Set 3: Positive Low `chi_eff`<span dir="">, low</span> `chi_p`
 
 </summary>
 
@@ -1790,7 +1790,7 @@ CIT:
 <details>
 <summary>
 
-# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, </span>low $`\chi_p`$
+# Set 4: Negative Low `chi_eff`<span dir="">, </span>low `chi_p`
 
 </summary>
 
@@ -1967,7 +1967,7 @@ CIT:
 <details>
 <summary>
 
-# Set 5: Postive High $`\chi_{eff}`$<span dir="">, low</span> $`\chi_p`$
+# Set 5: Postive High `chi_eff`<span dir="">, low</span> `chi_p`
 
 </summary>
 
@@ -1988,7 +1988,7 @@ CIT:
 <details>
 <summary>
 
-# Set 6: Negative High $`\chi_{eff}`$<span dir="">, low</span> $`\chi_p`$
+# Set 6: Negative High `chi_eff`<span dir="">, low</span> `chi_p`
 
 </summary>
 
@@ -2009,7 +2009,7 @@ CIT:
 <details>
 <summary>
 
-# Set 7: Negative Low $`\chi_{eff}`$, moderate $`\chi_p`$
+# Set 7: Negative Low `chi_eff`, moderate `chi_p`
 
 </summary>
 
@@ -2030,7 +2030,7 @@ CIT:
 <details>
 <summary>
 
-# Set 8: Negative Low $`\chi_{eff}`$, high $`\chi_p`$
+# Set 8: Negative Low `chi_eff`, high `chi_p`
 
 </summary>
 
