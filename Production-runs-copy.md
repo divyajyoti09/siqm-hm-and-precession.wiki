@@ -1806,6 +1806,162 @@ CIT:
   * <span dir="">`chi_eff =`</span> `-0.3`
   * <span dir="">`chi_p = 0.3`</span>
 
+### Table 1: XP injection, Pv2 recovery
+
+<table>
+<tr>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">Configuration</span>
+
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">Run type</span>
+
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">Results</span>
+
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">LDG cluster location</span>
+
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">More investigation needed or not</span>
+
+</div>
+</div></th>
+<th>
+
+<div>
+
+<div>
+
+<span dir="">Any other comments</span>
+
+</div>
+</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+<span dir="">q=1.5</span>
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<span dir="">BBH</span>
+
+<span dir="">`env:ks_bilby_2.1.1_26May23`</span>
+
+</div>
+</div></td>
+<td>
+
+</td>
+<td>
+
+<div>
+
+<div>
+
+<span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_4/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2</span>
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+</div>
+</div></td>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+<span dir="">q=1.5</span>
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>
+
+<span dir="">`\kappa_s`</span>
+
+<span dir="">`env:ks_bilby_2.1.1_26May23`</span>
+
+</div>
+</div></td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
 </details>
 
 <details>
@@ -1847,6 +2003,50 @@ CIT:
   * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
   * <span dir="">`chi_eff =`</span> `-0.7`
   * <span dir="">`chi_p = 0.3`</span>
+
+</details>
+
+<details>
+<summary>
+
+# Set 7: Negative Low $`\chi_{eff}`$, moderate $`\chi_p`$
+
+</summary>
+
+* Spin parameter set used:
+  * set 10: <span dir="">`a_1=0.8124038404635961, a_2=0.727762323839315, theta_jn=0.6289974758864098, phi_jl=0.9261202964766699, tilt_1=2.966623607924104, tilt_2=2.4275815942212353, phi_12=0.0`</span>
+
+### <span dir="">Total mass = 30, Fixed SNR=40</span>
+
+<span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
+
+* <span dir="">`q = 1.5`</span>
+  * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
+  * <span dir="">`chi_eff =` `-0.7`</span>
+  * <span dir="">`chi_p = 0.3`</span>
+
+</details>
+
+<details>
+<summary>
+
+# Set 8: Negative Low $`\chi_{eff}`$, high $`\chi_p`$
+
+</summary>
+
+* <span dir="">Spin parameter set used:</span>
+  * <span dir="">set 10: `a_1=0.8124038404635961, a_2=0.727762323839315, theta_jn=0.6289974758864098, phi_jl=0.9261202964766699, tilt_1=2.966623607924104, tilt_2=2.4275815942212353, phi_12=0.0`</span>
+
+### <span dir="">Total mass = 30, Fixed SNR=40</span>
+
+<span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
+
+* <span dir="">`q = 1.5`</span>
+  * <span dir="">`'iota': 0.5162, 'S1x': -0.1013, 'S1y': -0.0987, 'S1z': -0.8, 'S2x': -0.3414, 'S2y': -0.3326, 'S2z': -0.55`</span>
+  * <span dir="">`chi_eff =` `-0.7`</span>
+  * <span dir="">`chi_p = 0.3`</span>
+
+---
 
 </details>
 
