@@ -2043,8 +2043,8 @@ CIT:
 
 * <span dir="">`q = 1.5`</span>
   * <span dir="">`'iota': 0.5162, 'S1x': -0.6, 'S1y': -0.3606, 'S1z': -0.4, 'S2x': -0.4, 'S2y': -0.3, 'S2z': -0.15`</span>
-  * <span dir="">`chi_eff =` `-0.7`</span>
-  * <span dir="">`chi_p = 0.3`</span>
+  * <span dir="">`chi_eff =`</span>`-0.3`
+  * <span dir="">`chi_p = 0.7`</span>
 
 ---
 
