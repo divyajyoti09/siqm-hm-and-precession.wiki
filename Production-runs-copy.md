@@ -175,7 +175,7 @@ $`\chi_p`$ for q=1.5
 <details>
 <summary>
 
-# Set 1: Positive Moderate $`\chi_{eff}`$
+# Set 1: Positive Moderate $`\chi_{eff}`$, low $`\chi_p`$
 
 </summary>
 
@@ -440,6 +440,7 @@ CIT:
 </tr>
 </table>
 
+
 ### Table 3: XPHM injection and recovery
 
 <table>
@@ -667,6 +668,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>All parameters recovered well.</td>
 </tr>
 </table>
+
 
 ### Table 2: XPHM injection, XP recovery
 
@@ -924,6 +926,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 <td>All parameters recovered well.</td>
 </tr>
 </table>
+
 
 ### Table 1: XP injection and recovery
 
@@ -1226,7 +1229,7 @@ CIT:
 <details>
 <summary>
 
-# Set 2: Negative Moderate `\chi_{eff}`
+# Set 2: Negative Moderate $`\chi_{eff}`$, low $`\chi_p`$
 
 </summary>
 
@@ -1377,6 +1380,7 @@ CIT:
 </tr>
 </table>
 
+
 ### Table 1: XP injection, Pv2 recovery
 
 <table>
@@ -1440,7 +1444,7 @@ CIT:
 <details>
 <summary>
 
-# Set 3: Positive Low $`\chi_{eff}`$
+# Set 3: Positive Low $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
 
 </summary>
 
@@ -1645,6 +1649,7 @@ CIT:
 </tr>
 </table>
 
+
 ### <span dir="">Table 1: XP injection, Pv2 recovery</span>
 
 <table>
@@ -1785,7 +1790,7 @@ CIT:
 <details>
 <summary>
 
-# Set 4: Negative Low `\chi_{eff}`
+# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
 
 </summary>
 
@@ -1806,7 +1811,7 @@ CIT:
 <details>
 <summary>
 
-# Set 5: Postive High $`\chi_{eff}`$
+# Set 5: Postive High $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
 
 </summary>
 
@@ -1827,7 +1832,7 @@ CIT:
 <details>
 <summary>
 
-# Set 6: Negative High $`\chi_{eff}`$
+# Set 6: Negative High $`\chi_{eff}`$<span dir="">, low $`\chi_p`$</span>
 
 </summary>
 
@@ -1844,3 +1849,4 @@ CIT:
   * <span dir="">`chi_p = 0.3`</span>
 
 </details>
+
