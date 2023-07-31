@@ -170,11 +170,14 @@ $`\chi_p`$ for q=1.5
 </tr>
 </table>
 
-
-
 </details>
 
+<details>
+<summary>
+
 # Set 1: Positive Moderate $`\chi_{eff}`$
+
+</summary>
 
 * Spin parameter set used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
@@ -1217,6 +1220,8 @@ CIT:
 <td>All parameters recovered.</td>
 </tr>
 </table>
+
+</details>
 
 # Set 2: Negative Moderate `\chi_{eff}`
 
