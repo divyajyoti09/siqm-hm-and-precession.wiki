@@ -1790,7 +1790,7 @@ CIT:
 <details>
 <summary>
 
-# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, low </span>$`\chi_p`$
+# Set 4: Negative Low $`\chi_{eff}`$<span dir="">, low</span> $`\chi_p`$
 
 </summary>
 
