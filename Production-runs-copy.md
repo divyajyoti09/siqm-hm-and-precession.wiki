@@ -54,8 +54,14 @@ $`\chi_p`$ for q=1.5
 1. Positive moderate $`\chi_{eff}`$, low $`\chi_p`$
 </td>
 <td>1, 1.5, 3, 5</td>
-<td>0.5</td>
-<td>0.3</td>
+<td>
+
+0\.5
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 `XPHM-XPHM`, `XPHM-XHM`, `XPHM-XP`, `XP-XP`, `XP-Pv2`
@@ -68,9 +74,18 @@ $`\chi_p`$ for q=1.5
 
 2. Negative moderate <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>-0.5</td>
-<td>0.3</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+\-0.5
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 `XP-XP`, `XP-Pv2`
@@ -83,9 +98,18 @@ $`\chi_p`$ for q=1.5
 
 3. Positive low $`\chi_{eff}`$, low $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>0.3</td>
-<td>0.3</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+0\.3
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 <span dir="">`XP-XP`, `XP-Pv2`</span>
@@ -98,9 +122,18 @@ $`\chi_p`$ for q=1.5
 
 4. Negative low <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>-0.3</td>
-<td>0.3</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+\-0.3
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 <span dir="">`XP-XP`, `XP-Pv2`</span>
@@ -113,9 +146,18 @@ $`\chi_p`$ for q=1.5
 
 5. Positive high <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>0.7</td>
-<td>0.3</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+0\.7
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 <span dir="">`XP-XP`, `XP-Pv2`</span>
@@ -128,9 +170,18 @@ $`\chi_p`$ for q=1.5
 
 6. Negative high <span dir="">$`\chi_{eff}`$</span>, low $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>-0.7</td>
-<td>0.3</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+\-0.7
+</td>
+<td>
+
+0\.3
+</td>
 <td>
 
 <span dir="">`XP-XP`, `XP-Pv2`</span>
@@ -143,9 +194,18 @@ $`\chi_p`$ for q=1.5
 
 7. Negative low <span dir="">$`\chi_{eff}`$</span>, moderate $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>-0.3</td>
-<td>0.5</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+\-0.3
+</td>
+<td>
+
+0\.5
+</td>
 <td>
 
 `XP-XP`, `XP-Pv2`
@@ -158,9 +218,18 @@ $`\chi_p`$ for q=1.5
 
 8. Negative low $`\chi_{eff}`$, high $`\chi_p`$
 </td>
-<td>1.5</td>
-<td>-0.3</td>
-<td>0.7</td>
+<td>
+
+1\.5
+</td>
+<td>
+
+\-0.3
+</td>
+<td>
+
+0\.7
+</td>
 <td>
 
 `XP-XP`, `XP-Pv2`
@@ -202,6 +271,192 @@ Depending on the component masses, the spin angles mentioned above give differen
   * `'iota': 0.5255, 'S1x': 0.0997, 'S1y': 0.1003, 'S1z': 0.6, 'S2x': 0.3359, 'S2y': 0.3381, 'S2z': 0.35`
   * `chi_eff = 0.5583`
   * `chi_p = 0.1414`
+
+### Table 5: XPHM injection, XHM recovery
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1 :hourglass_flowing_sand: 
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev11</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run03/inj_xphm_rec_bh_xhm
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=1 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev11</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run03/inj_xphm_rec_ks_xhm
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
+
+### 
 
 ### Table 4: XP injection, Pv2 recovery
 
@@ -1820,7 +2075,7 @@ CIT:
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -1843,7 +2098,7 @@ BBH
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -1938,7 +2193,7 @@ $`\kappa_s`$
 
 <div>
 
-<span dir="">q=1.5</span> :hourglass_flowing_sand: 
+<span dir="">q=1.5</span> :hourglass_flowing_sand:
 
 </div>
 </div></td>
@@ -1989,7 +2244,7 @@ $`\kappa_s`$
 
 <div>
 
-<span dir="">q=1.5</span> :hourglass_flowing_sand: 
+<span dir="">q=1.5</span> :hourglass_flowing_sand:
 
 </div>
 </div></td>
@@ -2045,7 +2300,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2068,7 +2323,7 @@ BBH
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2107,7 +2362,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2130,7 +2385,7 @@ BBH
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2187,7 +2442,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2212,7 +2467,7 @@ BBH
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2253,7 +2508,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -2264,7 +2519,7 @@ BBH
 <td>RUNNING on pcdev5</td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_6/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2
 </td>
@@ -2278,7 +2533,7 @@ CIT:
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
