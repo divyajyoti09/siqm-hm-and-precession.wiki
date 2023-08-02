@@ -30,6 +30,22 @@ envs used:
 <details>
 <summary>
 
+# Summary of trends we wish to study
+
+</summary>
+
+| S. No. | Fixed qty | Varying qty | Reason for studying this case | Runs Completed ( :white_check_mark: ) / Running ( :hourglass_flowing_sand: ) / Not yet launched ( :clock1: ) |
+|--------|-----------|-------------|-------------------------------|--------------------------------------------------------------------------------------------------------------|
+| 1\. | Spin magnitudes ( `a1,2` ) and angles ( `tilt1,2`, `phi12`, `phijl` ) | `q` -\> \[ 1, 1.5, 3, 5 \] | Gives us a physical picture of mass ratio dependence | :white_check_mark:  |
+| 2\. | `q=1.5`, `chi_p=0.3` | `chi_eff` -\> \[ +-0.3, +-0.5, +-0.7\] | Verifies that the `chi_eff` dependence seen in NVK's paper still holds for precessing systems | :hourglass_flowing_sand:  |
+| 3\. | `chi_eff=0.5`, `chi_p=0.5` | `q` -\> \[1, 1.5, 3, 5\] | Allows us to show the effect of mass ratio while having a control on the in-plane and out-of-plane contribution of spins. This control is not there in case 1 | :clock1:  |
+| 4\. | `q=5`, `chi_eff=0.5` | `chi_p` -\> \[0.3, 0.5, 0.7\] | Shows the effect of precession | :clock1:  |
+
+</details>
+
+<details>
+<summary>
+
 # Summary of spins for all sets
 
 </summary>
@@ -274,7 +290,6 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 ### Table 5: XPHM injection, XHM recovery
 
-
 `env: ks_bilby_2.1.1_26May23`
 
 <table>
@@ -352,7 +367,7 @@ CIT:
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand: 
+q=1.5 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -375,7 +390,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>BBH</td>
 <td>RUNNING on pcdev11</td>
@@ -395,7 +410,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -413,7 +428,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=5 :hourglass_flowing_sand: 
+q=5 :hourglass_flowing_sand:
 </td>
 <td>BBH</td>
 <td>RUNNING on pcdev11</td>
@@ -428,7 +443,7 @@ q=5 :hourglass_flowing_sand:
 <tr>
 <td>
 
-q=5 :hourglass_flowing_sand: 
+q=5 :hourglass_flowing_sand:
 </td>
 <td>
 
