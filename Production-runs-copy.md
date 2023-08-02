@@ -286,7 +286,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
-q=1 :hourglass_flowing_sand: 
+q=1 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -311,7 +311,7 @@ CIT:
 <tr>
 <td>
 
-q=1 :hourglass_flowing_sand: 
+q=1 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -336,15 +336,20 @@ CIT:
 <tr>
 <td>
 
+q=1.5 :hourglass_flowing_sand: 
 </td>
 <td>
 
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
 </td>
+<td>RUNNING on pcdev11</td>
 <td>
 
-</td>
-<td>
+CIT:
 
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_bh_xhm
 </td>
 <td>
 
