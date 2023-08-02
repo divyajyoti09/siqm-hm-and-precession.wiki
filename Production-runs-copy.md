@@ -274,6 +274,9 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 ### Table 5: XPHM injection, XHM recovery
 
+
+`env: ks_bilby_2.1.1_26May23`
+
 <table>
 <tr>
 <th>Configuration</th>
@@ -288,12 +291,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 q=1 :hourglass_flowing_sand:
 </td>
-<td>
-
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
+<td>BBH</td>
 <td>RUNNING on pcdev11</td>
 <td>
 
@@ -316,8 +314,6 @@ q=1 :hourglass_flowing_sand:
 <td>
 
 $`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
 </td>
 <td>RUNNING on pcdev11</td>
 <td>
@@ -336,20 +332,38 @@ CIT:
 <tr>
 <td>
 
+q=1.5 :hourglass_flowing_sand:
+</td>
+<td>BBH</td>
+<td>RUNNING on pcdev11</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_bh_xhm
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
 q=1.5 :hourglass_flowing_sand: 
 </td>
 <td>
 
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
+$`\kappa_s`$
 </td>
 <td>RUNNING on pcdev11</td>
 <td>
 
 CIT:
 
-/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_bh_xhm
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xphm_rec_ks_xhm
 </td>
 <td>
 
@@ -361,35 +375,15 @@ CIT:
 <tr>
 <td>
 
+q=3 :hourglass_flowing_sand: 
 </td>
+<td>BBH</td>
+<td>RUNNING on pcdev11</td>
 <td>
 
-</td>
-<td>
+CIT:
 
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xphm_rec_bh_xhm
 </td>
 <td>
 
@@ -401,36 +395,14 @@ CIT:
 <tr>
 <td>
 
+q=3 :hourglass_flowing_sand: 
 </td>
 <td>
 
+$`\kappa_s`$
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>RUNNING on pcdev11</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xphm_rec_bh_xhm</td>
 <td>
 
 </td>
@@ -441,16 +413,29 @@ CIT:
 <tr>
 <td>
 
+q=5 :hourglass_flowing_sand: 
 </td>
+<td>BBH</td>
+<td>RUNNING on pcdev11</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xphm_rec_bh_xhm</td>
 <td>
 
 </td>
 <td>
 
 </td>
+</tr>
+<tr>
 <td>
 
+q=5 :hourglass_flowing_sand: 
 </td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>RUNNING on pcdev11</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xphm_rec_ks_xhm</td>
 <td>
 
 </td>
