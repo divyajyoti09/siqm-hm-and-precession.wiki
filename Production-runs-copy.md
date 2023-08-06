@@ -793,7 +793,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 
 spin set 10
 </td>
@@ -801,7 +801,7 @@ spin set 10
 <td>RUNNING on pcdev12</td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_pv2
 </td>
@@ -815,7 +815,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 
 spin set 10
 </td>
@@ -826,7 +826,7 @@ $`kappa_s`$
 <td>RUNNING on pcdev12</td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_ks_pv2
 </td>
@@ -1625,7 +1625,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 
 spin set 10
 </td>
@@ -1652,7 +1652,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 
 spin set 10
 </td>
@@ -1665,7 +1665,7 @@ $`\kappa_s`$
 <td>RUNNING on pcdev12</td>
 <td>
 
-CIT: 
+CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_xp
 </td>
@@ -2861,20 +2861,120 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 ### Table 2: XP injection and recovery
 
-| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+`env:ks_bilby_2.1.1_26May23`
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>RUNNING on pcdev13</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_7/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>RUNNING on pcdev13</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_7/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 
 ### 
 
 ### Table 1: XP injection, Pv2 recovery
 
-| Configuration | Run type | Results | LDG Cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG Cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>RUNNING on pcdev13</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_7/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_pv2
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>RUNNING on pcdev13</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_7/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_pv2
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 </details>
 
