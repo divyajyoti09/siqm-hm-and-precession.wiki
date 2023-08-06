@@ -218,7 +218,7 @@ $`\chi_p`$ for q=1.5
 
 * Spin parameters sets used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
-  * set 10:  `a_1: 0.6353366351785485, a_2: 0.34985711369071804, theta_jn: 0.47770579765665044, phi_jl: 3.2929801918955284, tilt_1: 0.4919308813447747, tilt_2: 0.41613250096978566, phi_12: 0.4100897592720134`
+  * set 10: `a_1: 0.6353366351785485, a_2: 0.34985711369071804, theta_jn: 0.47770579765665044, phi_jl: 3.2929801918955284, tilt_1: 0.4919308813447747, tilt_2: 0.41613250096978566, phi_12: 0.4100897592720134`
 
 ## Total mass = 30, Fixed SNR=40
 
@@ -441,6 +441,8 @@ Depending on the component masses, the spin angles mentioned above give differen
 </table>
 
 
+### 
+
 ### Table 5: XPHM injection, XHM recovery
 
 `env: ks_bilby_2.1.1_26May23`
@@ -620,6 +622,8 @@ $`\kappa_s`$
 
 ### Table 4: XP injection, Pv2 recovery
 
+`env: ks_bilby_2.1.1_26May23`
+
 <table>
 <tr>
 <th>Configuration</th>
@@ -636,12 +640,7 @@ q=1 :hourglass_flowing_sand:
 
 spin set 2
 </td>
-<td>
-
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
+<td>BBH</td>
 <td>RUNNING</td>
 <td>
 
@@ -666,8 +665,6 @@ spin set 2
 <td>
 
 $`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
 </td>
 <td>RUNNING</td>
 <td>
@@ -692,12 +689,7 @@ q=1.5
 
 spin set 2
 </td>
-<td>
-
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
+<td>BBH</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2/home.html)
@@ -725,8 +717,6 @@ spin set 2
 <td>
 
 $`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
 </td>
 <td>
 
@@ -754,12 +744,7 @@ q=3
 
 spin set 2
 </td>
-<td>
-
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
+<td>BBH</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run02/inj_xp_rec_bh_pv2/home.html)
@@ -787,8 +772,6 @@ spin set 2
 <td>
 
 $`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
 </td>
 <td>
 
@@ -810,18 +793,58 @@ CIT:
 <tr>
 <td>
 
+q=3
+
+spin set 10
+</td>
+<td>BBH</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3
+
+spin set 10
+</td>
+<td>
+
+$`kappa_s`$
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
 q=5
 
 :100: :white_check_mark:
 
 spin set 2
 </td>
-<td>
-
-BBH
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
+<td>BBH</td>
 <td>
 
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2/home.html)
@@ -849,8 +872,6 @@ spin set 2
 <td>
 
 $`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
 </td>
 <td>
 
@@ -2761,10 +2782,81 @@ $`\kappa_s`$
 </tr>
 </table>
 
+</details>
 
-# 
+<details>
+<summary>
 
----
+# Set 7: Positive Moderate `chi_eff`, moderate `chi_p`
+
+</summary>
+
+* Spin parameter set used
+  * Set 11: `a_1: 0.7507329751649384, a_2: 0.4270831300812525, theta_jn: 0.4144268887396829, phi_jl: 3.3779314230722806, tilt_1: 0.7288547264526308, tilt_2: 0.723839254154331, phi_12: 0.1418970546041639`
+
+## Total mass = 30, Fixed SNR = 40
+
+Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:
+
+* `q = 3`
+  * `'iota': 0.5149, 'S1x': 0.4, 'S1y': 0.3, 'S1z': 0.56, 'S2x': 0.2, 'S2y': 0.2, 'S2z': 0.32`
+  * `chi_eff =` `-0.5`
+  * `chi_p = 0.5`
+
+### Table 2: XP injection and recovery
+
+| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
+|---------------|----------|---------|----------------------|----------------------------------|--------------------|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+
+### 
+
+### Table 1: XP injection, Pv2 recovery
+
+| Configuration | Run type | Results | LDG Cluster location | More investigation needed or not | Any other comments |
+|---------------|----------|---------|----------------------|----------------------------------|--------------------|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+</details>
+
+<details>
+<summary>
+
+# Set 8: Positive Moderate `chi_eff`, high `chi_p`
+
+</summary>
+
+* Spin parameter set used
+  * set 12: `a_1: 0.8964629161320617, a_2: 0.5314132102234569, theta_jn: 0.39711840342073884, phi_jl: 3.1945170866019432, tilt_1: 0.8960781608923547, tilt_2: 0.9245825256689585, phi_12: 0.12395407244736456`
+
+## Total mass = 30, Fixed SNR = 40
+
+Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:
+
+* `q = 3`
+  * `'iota': 0.5149, 'S1x': 0.5524, 'S1y': 0.43, 'S1z': 0.56, 'S2x': 0.3, 'S2y': 0.3, 'S2z': 0.32`
+  * `chi_eff = 0.5`
+  * `chi_p = 0.7`
+
+### Table 2: XP injection and recovery
+
+| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
+|---------------|----------|---------|----------------------|----------------------------------|--------------------|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+
+### 
+
+### Table 1: XP injection, Pv2 recovery
+
+| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
+|---------------|----------|---------|----------------------|----------------------------------|--------------------|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
 
 </details>
 
