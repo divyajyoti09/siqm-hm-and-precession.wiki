@@ -271,6 +271,253 @@ $`\chi_p`$ for q=1.5
 
 Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:
 
+<table>
+<tr>
+<th>Spin set</th>
+<th>Mass ratio</th>
+<th>chi_eff</th>
+<th>chi_p</th>
+<th>iota</th>
+<th>S1x</th>
+<th>S1y</th>
+<th>S1z</th>
+<th>S2x</th>
+<th>S2y</th>
+<th>S2z</th>
+</tr>
+<tr>
+<td rowspan="4">Set 2</td>
+<td>1</td>
+<td>
+
+0\.475
+</td>
+<td>
+
+0\.4766
+</td>
+<td>
+
+0\.5283
+</td>
+<td>
+
+0\.0992
+</td>
+<td>
+
+0\.1008
+</td>
+<td>
+
+0\.6
+</td>
+<td>
+
+0\.3343
+</td>
+<td>
+
+0\.3397
+</td>
+<td>
+
+0\.35
+</td>
+</tr>
+<tr>
+<td>
+
+1\.5
+</td>
+<td>
+
+0\.5
+</td>
+<td>
+
+0\.3
+</td>
+<td>
+
+0\.5162
+</td>
+<td>
+
+0\.1013
+</td>
+<td>
+
+0\.0987
+</td>
+<td>
+
+0\.6
+</td>
+<td>
+
+0\.3414
+</td>
+<td>
+
+0\.3326
+</td>
+<td>
+
+0\.35
+</td>
+</tr>
+<tr>
+<td>3</td>
+<td>
+
+0\.5375
+</td>
+<td>
+
+0\.1414
+</td>
+<td>
+
+0\.5149
+</td>
+<td>
+
+0\.1015
+</td>
+<td>
+
+0\.0984
+</td>
+<td>
+
+0\.6
+</td>
+<td>
+
+0\.3422
+</td>
+<td>
+
+0\.3318
+</td>
+<td>
+
+0\.35
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+
+0\.5583
+</td>
+<td>
+
+0\.1414
+</td>
+<td>
+
+0\.5255
+</td>
+<td>
+
+0\.0997
+</td>
+<td>
+
+0\.1003
+</td>
+<td>
+
+0\.6
+</td>
+<td>
+
+0\.3359
+</td>
+<td>
+
+0\.3381
+</td>
+<td>
+
+0\.35
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
+
 * `q = 1`
   * `'iota': 0.5283, 'S1x': 0.0992, 'S1y': 0.1008, 'S1z': 0.6, 'S2x': 0.3343, 'S2y': 0.3397, 'S2z': 0.35`
   * `chi_eff = 0.475`
@@ -2560,47 +2807,8 @@ $`\kappa_s`$
 </tr>
 </table>
 
-</details>
 
-<details>
-<summary>
-
-# Set 7: Negative Low `chi_eff`, moderate `chi_p`
-
-</summary>
-
-* Spin parameter set used:
-  * set 10: <span dir="">`a_1=`</span>`0.6403124237432849`<span dir="">`, a_2=`</span>`0.32015621187164245`<span dir="">`, theta_jn=`</span>`0.6924856236096606`<span dir="">`, phi_jl=`</span>`1.0686589564437925`<span dir="">`, tilt_1=`</span>`2.2455372690184494`<span dir="">`, tilt_2=`</span>`2.0584125695100024`<span dir="">`, phi_12=`</span>`6.141288252575422`
-
-### <span dir="">Total mass = 30, Fixed SNR=40</span>
-
-<span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
-
-* <span dir="">`q = 1.5`</span>
-  * <span dir="">`'iota': 0.5162, 'S1x': -0.3, 'S1y': -0.4, 'S1z': -0.4, 'S2x': -0.2, 'S2y': -0.2, 'S2z': -0.15`</span>
-  * <span dir="">`chi_eff =`</span>`-0.3`
-  * <span dir="">`chi_p = 0.5`</span>
-
-</details>
-
-<details>
-<summary>
-
-# Set 8: Negative Low `chi_eff`, high `chi_p`
-
-</summary>
-
-* <span dir="">Spin parameter set used:</span>
-  * <span dir="">set 10: `a_1=`</span>`0.806245843400138`<span dir="">`, a_2=`</span>`0.5220153254455275`<span dir="">`, theta_jn=`</span>`0.7230391251384054`<span dir="">`, phi_jl=`</span>`0.8895529593906967`<span dir="">`, tilt_1=`</span>`2.0899282174544846`<span dir="">`, tilt_2=`</span>`1.8622531212727638`<span dir="">`, phi_12=`</span>`0.10234663878880346`
-
-### <span dir="">Total mass = 30, Fixed SNR=40</span>
-
-<span dir="">Depending on the component masses, the spin angles mentioned above give different values of component spins, chi_eff, and chi_p. These are calculated to be as follows:</span>
-
-* <span dir="">`q = 1.5`</span>
-  * <span dir="">`'iota': 0.5162, 'S1x': -0.6, 'S1y': -0.3606, 'S1z': -0.4, 'S2x': -0.4, 'S2y': -0.3, 'S2z': -0.15`</span>
-  * <span dir="">`chi_eff =`</span>`-0.3`
-  * <span dir="">`chi_p = 0.7`</span>
+# 
 
 ---
 
