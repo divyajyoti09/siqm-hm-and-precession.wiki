@@ -793,16 +793,17 @@ CIT:
 <tr>
 <td>
 
-q=3
+q=3 :hourglass_flowing_sand: 
 
 spin set 10
 </td>
 <td>BBH</td>
+<td>RUNNING on pcdev12</td>
 <td>
 
-</td>
-<td>
+CIT: 
 
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_pv2
 </td>
 <td>
 
@@ -814,7 +815,7 @@ spin set 10
 <tr>
 <td>
 
-q=3
+q=3 :hourglass_flowing_sand: 
 
 spin set 10
 </td>
@@ -822,11 +823,12 @@ spin set 10
 
 $`kappa_s`$
 </td>
+<td>RUNNING on pcdev12</td>
 <td>
 
-</td>
-<td>
+CIT: 
 
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_ks_pv2
 </td>
 <td>
 
@@ -1619,6 +1621,60 @@ CIT:
 </td>
 <td>No</td>
 <td>All parameters recovered</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+
+spin set 10
+</td>
+<td>
+
+BBH
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev12</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+
+spin set 10
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>RUNNING on pcdev12</td>
+<td>
+
+CIT: 
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>
