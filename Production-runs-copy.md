@@ -205,54 +205,6 @@ $`\chi_p`$ for q=1.5
 <span dir="">= 1\*2\*2 = 4</span>
 </td>
 </tr>
-<tr>
-<td>
-
-7. Negative low <span dir="">$`\chi_{eff}`$</span>, moderate $`\chi_p`$
-</td>
-<td>
-
-1\.5
-</td>
-<td>
-
-\-0.3
-</td>
-<td>
-
-0\.5
-</td>
-<td>
-
-`XP-XP`, `XP-Pv2`
-
-= 1\*2\*2 = 4
-</td>
-</tr>
-<tr>
-<td>
-
-8. Negative low $`\chi_{eff}`$, high $`\chi_p`$
-</td>
-<td>
-
-1\.5
-</td>
-<td>
-
-\-0.3
-</td>
-<td>
-
-0\.7
-</td>
-<td>
-
-`XP-XP`, `XP-Pv2`
-
-= 1\*2\*2 = 4
-</td>
-</tr>
 </table>
 
 </details>
@@ -264,8 +216,9 @@ $`\chi_p`$ for q=1.5
 
 </summary>
 
-* Spin parameter set used:
+* Spin parameters sets used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
+  * set 10:  `a_1: 0.6353366351785485, a_2: 0.34985711369071804, theta_jn: 0.47770579765665044, phi_jl: 3.2929801918955284, tilt_1: 0.4919308813447747, tilt_2: 0.41613250096978566, phi_12: 0.4100897592720134`
 
 ## Total mass = 30, Fixed SNR=40
 
@@ -446,98 +399,53 @@ Depending on the component masses, the spin angles mentioned above give differen
 </td>
 </tr>
 <tr>
+<td>Set 10</td>
+<td>3</td>
 <td>
 
+0\.5
 </td>
 <td>
 
+0\.3
 </td>
 <td>
 
+0\.5149
 </td>
 <td>
 
+0\.2792
 </td>
 <td>
 
+0\.11
 </td>
 <td>
 
+0\.56
 </td>
 <td>
 
+0\.1
 </td>
 <td>
 
+0\.1
 </td>
 <td>
 
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
+0\.32
 </td>
 </tr>
 </table>
 
 
-* `q = 1`
-  * `'iota': 0.5283, 'S1x': 0.0992, 'S1y': 0.1008, 'S1z': 0.6, 'S2x': 0.3343, 'S2y': 0.3397, 'S2z': 0.35`
-  * `chi_eff = 0.475`
-  * `chi_p = 0.4766`
-* `q = 1.5`
-  * `'iota': 0.5162, 'S1x': 0.1013, 'S1y': 0.0987, 'S1z': 0.6, 'S2x': 0.3414, 'S2y': 0.3326, 'S2z': 0.35`
-  * `chi_eff = 0.5`
-  * `chi_p = 0.3`
-* `q = 3`
-  * `'iota': 0.5149, 'S1x': 0.1015, 'S1y': 0.0984, 'S1z': 0.6, 'S2x': 0.3422, 'S2y': 0.3318, 'S2z': 0.35`
-  * `chi_eff = 0.5375`
-  * `chi_p = 0.1414`
-* `q = 5`
-  * `'iota': 0.5255, 'S1x': 0.0997, 'S1y': 0.1003, 'S1z': 0.6, 'S2x': 0.3359, 'S2y': 0.3381, 'S2z': 0.35`
-  * `chi_eff = 0.5583`
-  * `chi_p = 0.1414`
-
 ### Table 5: XPHM injection, XHM recovery
 
 `env: ks_bilby_2.1.1_26May23`
+
+Spin set used: set 2
 
 <table>
 <tr>
@@ -725,6 +633,8 @@ $`\kappa_s`$
 <td>
 
 q=1 :hourglass_flowing_sand:
+
+spin set 2
 </td>
 <td>
 
@@ -750,6 +660,8 @@ CIT:
 <td>
 
 q=1 :hourglass_flowing_sand:
+
+spin set 2
 </td>
 <td>
 
@@ -777,6 +689,8 @@ CIT:
 q=1.5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -805,6 +719,8 @@ CIT:
 q=1.5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -835,6 +751,8 @@ CIT:
 q=3
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -863,6 +781,8 @@ CIT:
 q=3
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -893,6 +813,8 @@ CIT:
 q=5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -921,6 +843,8 @@ CIT:
 q=5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -948,7 +872,11 @@ CIT:
 </table>
 
 
+### 
+
 ### Table 3: XPHM injection and recovery
+
+Spin set used: set 2
 
 <table>
 <tr>
@@ -1177,7 +1105,11 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </table>
 
 
+### 
+
 ### Table 2: XPHM injection, XP recovery
+
+Spin set used: set 2
 
 <table>
 <tr>
@@ -1435,6 +1367,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </table>
 
 
+### 
+
 ### Table 1: XP injection and recovery
 
 <table>
@@ -1452,6 +1386,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=1
 
 :100: :railway_car:
+
+spin set 2
 </td>
 <td>
 
@@ -1480,6 +1416,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=1
 
 :100: :warning: :railway_car:
+
+spin set 2
 </td>
 <td>
 
@@ -1517,6 +1455,8 @@ Slight bimodality in $`\chi_{eff}`$ , chirp_mass. $`\kappa_s=0`$ recovered.
 q=1.5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1545,6 +1485,8 @@ CIT:
 q=1.5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1573,6 +1515,8 @@ CIT:
 q=3
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1601,6 +1545,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=3
 
 :100: :railway_car: :warning:
+
+spin set 2
 </td>
 <td>
 
@@ -1629,6 +1575,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=3
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1657,6 +1605,8 @@ CIT:
 q=5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1681,6 +1631,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
@@ -1707,6 +1659,8 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 q=5
 
 :100: :white_check_mark:
+
+spin set 2
 </td>
 <td>
 
