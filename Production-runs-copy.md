@@ -39,7 +39,7 @@ envs used:
 | 1\. | Spin magnitudes ( `a1,2` ) and angles ( `tilt1,2`, `phi12`, `phijl` ) | `q` -\> \[ 1, 1.5, 3, 5 \] | Gives us a physical picture of mass ratio dependence | :white_check_mark: |
 | 2\. | `q=1.5`, `chi_p=0.3` | `chi_eff` -\> \[ +-0.3, +-0.5, +-0.7\] | Verifies that the `chi_eff` dependence seen in NVK's paper still holds for precessing systems | :hourglass_flowing_sand: |
 | 3\. | `chi_eff=0.5`, `chi_p=0.5` | `q` -\> \[1, 1.5, 3, 5\] | Allows us to show the effect of mass ratio while having a control on the in-plane and out-of-plane contribution of spins. This control is not there in case 1 | :clock1: |
-| 4\. | `q=3`, `chi_eff=0.5` | `chi_p` -\> \[0.3, 0.5, 0.7\] | Shows the effect of precession | :hourglass_flowing_sand:  |
+| 4\. | `q=3`, `chi_eff=0.5` | `chi_p` -\> \[0.3, 0.5, 0.7\] | Shows the effect of precession | :hourglass_flowing_sand: |
 
 </details>
 
@@ -2999,20 +2999,120 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 ### Table 2: XP injection and recovery
 
-| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+`env: ks_bilby_2.1.1_26May23`
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_xp
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 
 ### 
 
 ### Table 1: XP injection, Pv2 recovery
 
-| Configuration | Run type | Results | LDG cluster location | More investigation needed or not | Any other comments |
-|---------------|----------|---------|----------------------|----------------------------------|--------------------|
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_bh_pv2
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=3 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>RUNNING on pcdev6</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_pv2
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 </details>
 
