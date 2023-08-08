@@ -3013,7 +3013,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>BBH</td>
 <td>RUNNING on pcdev6</td>
@@ -3033,7 +3033,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>
 
@@ -3060,6 +3060,8 @@ CIT:
 
 ### Table 1: XP injection, Pv2 recovery
 
+`env: ks_bilby_2.1.1_26May23`
+
 <table>
 <tr>
 <th>Configuration</th>
@@ -3072,7 +3074,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>BBH</td>
 <td>RUNNING on pcdev6</td>
@@ -3092,7 +3094,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand: 
+q=3 :hourglass_flowing_sand:
 </td>
 <td>
 
