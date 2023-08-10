@@ -146,7 +146,7 @@ envs used:
 <tr>
 <td>
 
-6\.
+6\. :white_check_mark: 
 </td>
 <td>ks_xphm</td>
 <td>COMPLETE</td>
@@ -155,14 +155,16 @@ envs used:
 [Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/ks_xphm/home.html)
 
 6-8 days
+
+[Comparison ks Pv2-XP-XPHM](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/Comparison_ks_pv2_xp_xphm/home.html)
+
+[Comparison with LI O3a ks_pv2](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/run01/comparison_with_LI_O3a_run/ks_pv2_xphm/home.html)
 </td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/</span>ks_xphm
 </td>
-<td>
-
-</td>
+<td>Posteriors are slightly shifted compared to LI O3 run.</td>
 </tr>
 </table>
 
@@ -460,6 +462,8 @@ CIT:
 10-12 days
 
 [Comparison with LI O3a ks_pv2 run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/run01/comparison_with_LI_O3a_run/ks_pv2_xphm/home.html)
+
+[Comparison ks Pv2-XP-XPHM](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW151226/bilby_runs/run01/Comparison_ks_pv2_xp_xphm/home.html)
 </td>
 <td>
 
