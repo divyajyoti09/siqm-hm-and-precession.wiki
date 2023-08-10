@@ -22,7 +22,12 @@ envs used:
   * https://git.ligo.org/nv.krishnendu/lalsuite/-/tree/siqm_xp for lal (this was updated in July 2022)
   * https://git.ligo.org/nv.krishnendu/bilby/-/tree/kappa_bilby_13June22_rebase for bilby
 
+<details>
+<summary>
+
 ## GW190412
+
+</summary>
 
 <table>
 <tr>
@@ -161,7 +166,15 @@ envs used:
 </tr>
 </table>
 
+dummy text
+</details>
+
+<details>
+<summary>
+
 ## GW170608
+
+</summary>
 
 <table>
 <tr>
@@ -282,7 +295,7 @@ envs used:
 <tr>
 <td>
 
-6. :white_check_mark: 
+6. :white_check_mark:
 </td>
 <td>ks_xphm</td>
 <td>COMPLETE</td>
@@ -304,7 +317,15 @@ envs used:
 </tr>
 </table>
 
+dummy text
+</details>
+
+<details>
+<summary>
+
 ## GW151226
+
+</summary>
 
 <table>
 <tr>
@@ -428,7 +449,7 @@ CIT:
 <tr>
 <td>
 
-6. :white_check_mark: 
+6. :white_check_mark:
 </td>
 <td>ks_xphm</td>
 <td>COMPLETE</td>
@@ -448,7 +469,15 @@ CIT:
 </tr>
 </table>
 
+dummy text
+</details>
+
+<details>
+<summary>
+
 ## S191204r
+
+</summary>
 
 <table>
 <tr>
@@ -523,7 +552,15 @@ CIT:
 </tr>
 </table>
 
+dummy text
+</details>
+
+<details>
+<summary>
+
 ## S200225q
+
+</summary>
 
 <table>
 <tr>
@@ -606,7 +643,15 @@ CIT:
 </tr>
 </table>
 
+dummy text
+</details>
+
+<details>
+<summary>
+
 ## S191129u
+
+</summary>
 
 <table>
 <tr>
@@ -684,4 +729,7 @@ CIT:
 <td>Comparion shows that there is some difference in chi_eff and kappa parameters. Some of the mass parameters are also slightly different.</td>
 </tr>
 </table>
+
+dummy text
+</details>
 
