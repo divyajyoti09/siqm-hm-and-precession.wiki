@@ -146,7 +146,7 @@ envs used:
 <tr>
 <td>
 
-6\. :white_check_mark: 
+6\. :white_check_mark:
 </td>
 <td>ks_xphm</td>
 <td>COMPLETE</td>
@@ -553,6 +553,32 @@ dummy text
 </td>
 <td>/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/real_event_runs/O3b_events/bilby_runs/S191204r/run01/ks_xp</td>
 <td>Posteriors are in good agreement with ks Pv2 run.</td>
+</tr>
+<tr>
+<td>
+
+5\. :hourglass_flowing_sand: 
+</td>
+<td>bh_xphm</td>
+<td>RUNNING</td>
+<td>pcdev11</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/S191204r/bilby_runs/run01/bh_xphm</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+6\. :hourglass_flowing_sand: 
+</td>
+<td>ks_xphm</td>
+<td>RUNNING</td>
+<td>pcdev11</td>
+<td>/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/S191204r/bilby_runs/run01/ks_xphm</td>
+<td>
+
+</td>
 </tr>
 </table>
 
