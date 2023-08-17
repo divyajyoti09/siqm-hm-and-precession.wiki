@@ -2583,7 +2583,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand:
+q=1.5 :100:  :warning: 
 </td>
 <td>
 
@@ -2591,22 +2591,21 @@ BBH
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev3</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_5/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh_pv2/home.html)
+</td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_5/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh\_</span>xp
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>chi_eff not recovered, mchirp recovery on the border.</td>
 </tr>
 <tr>
 <td>
 
-q=1.5 :hourglass_flowing_sand:
+q=1.5 :100: :warning: 
 </td>
 <td>
 
@@ -2614,17 +2613,16 @@ $`\kappa_s`$
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev3</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_5/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2/home.html)
+</td>
 <td>
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_5/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec\_</span>ks_xp
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>chi_eff not recovered. kappa posterior looks good.</td>
 </tr>
 </table>
 
