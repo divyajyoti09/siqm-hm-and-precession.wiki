@@ -49,7 +49,7 @@ envs used:
 <details>
 <summary>
 
-# Set 1: Positive Moderate `chi_eff`, low `chi_p`
+# Set 1: (Running) Positive Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -1619,7 +1619,7 @@ CIT:
 <details>
 <summary>
 
-# Set 2: Negative Moderate `chi_eff`, low `chi_p`
+# Set 2: (Running) Negative Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -1887,16 +1887,7 @@ CIT:
 </div>
 </div></th>
 <th>More investigation needed or not</th>
-<th>
-
-<div>
-
-<div>
-
-<span dir="">Any other comments</span>
-
-</div>
-</div></th>
+<th>Any other comments</th>
 </tr>
 <tr>
 <td>
@@ -1905,7 +1896,7 @@ CIT:
 
 <div>
 
-<span dir="">q=1.5 </span>:100: :white_check_mark: 
+<span dir="">q=1.5 </span>:100: :white_check_mark:
 
 </div>
 </div></td>
@@ -1944,16 +1935,7 @@ CIT:
 </div>
 </div></td>
 <td>No</td>
-<td>
-
-All parameters recovered.
-
-<div>
-
-<div>
-
-</div>
-</div></td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -1962,7 +1944,7 @@ All parameters recovered.
 
 <div>
 
-<span dir="">q=1.5 </span>:hourglass_flowing_sand:
+<span dir="">q=1.5 </span>:100: :white_check_mark: 
 
 </div>
 </div></td>
@@ -1980,14 +1962,10 @@ All parameters recovered.
 </div></td>
 <td>
 
-<div>
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_3/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)
 
-<div>
-
-<span dir="">RUNNING on pcdev</span>6
-
-</div>
-</div></td>
+13-17 days
+</td>
 <td>
 
 <div>
@@ -2000,17 +1978,8 @@ All parameters recovered.
 
 </div>
 </div></td>
-<td>
-
-</td>
-<td>
-
-<div>
-
-<div>
-
-</div>
-</div></td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 </table>
 
@@ -2048,20 +2017,14 @@ All parameters recovered.
 
 </div></th>
 <th>More investigation needed or not</th>
-<th>
-
-<div>
-
-<span dir="">Any other comments</span>
-
-</div></th>
+<th>Any other comments</th>
 </tr>
 <tr>
 <td>
 
 <div>
 
-<span dir="">q=1.5 </span>:100: :white_check_mark: 
+<span dir="">q=1.5 </span>:100: :white_check_mark:
 
 </div></td>
 <td>
@@ -2090,20 +2053,14 @@ All parameters recovered.
 
 </div></td>
 <td>No</td>
-<td>
-
-All parameters recovered.
-
-<div>
-
-</div></td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
 
 <div>
 
-<span dir="">q=1.5 </span>:hourglass_flowing_sand:
+<span dir="">q=1.5 </span>:100: :white_check_mark: 
 
 </div></td>
 <td>
@@ -2119,7 +2076,9 @@ All parameters recovered.
 
 <div>
 
-<span dir="">RUNNING on pcdev</span>6
+[<span dir="">R</span>esults-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_3/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2/home.html)
+
+9-13 days
 
 </div></td>
 <td>
@@ -2131,14 +2090,8 @@ All parameters recovered.
 <span dir="">/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_3/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2</span>
 
 </div></td>
-<td>
-
-</td>
-<td>
-
-<div>
-
-</div></td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 </table>
 
@@ -2147,7 +2100,7 @@ All parameters recovered.
 <details>
 <summary>
 
-# Set 4: Negative Low `chi_eff`<span dir="">, </span>low `chi_p`
+# Set 4: (Running) Negative Low `chi_eff`<span dir="">, </span>low `chi_p`
 
 </summary>
 
@@ -2177,7 +2130,7 @@ All parameters recovered.
 <tr>
 <td>
 
-q=1.5 :100: :white_check_mark: 
+q=1.5 :100: :white_check_mark:
 </td>
 <td>
 
@@ -2287,7 +2240,7 @@ $`\kappa_s`$
 
 <div>
 
-<span dir="">q=1.5</span> :100: :white_check_mark: 
+<span dir="">q=1.5</span> :100: :white_check_mark:
 
 </div>
 </div></td>
@@ -2512,7 +2465,7 @@ $`\kappa_s`$
 <details>
 <summary>
 
-# Set 6: Negative High `chi_eff`<span dir="">, low</span> `chi_p`
+# Set 6: (Running) Negative High `chi_eff`<span dir="">, low</span> `chi_p`
 
 </summary>
 
@@ -2542,7 +2495,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :100: :white_check_mark: 
+q=1.5 :100: :white_check_mark:
 </td>
 <td>
 
@@ -2609,7 +2562,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=1.5 :100: :white_check_mark: 
+q=1.5 :100: :white_check_mark:
 </td>
 <td>
 
@@ -2662,7 +2615,7 @@ $`\kappa_s`$
 <details>
 <summary>
 
-# Set 7: Positive Moderate `chi_eff`, moderate `chi_p`
+# Set 7: (Running) Positive Moderate `chi_eff`, moderate `chi_p`
 
 </summary>
 
@@ -2694,7 +2647,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
-q=3 :100: :white_check_mark: 
+q=3 :100: :white_check_mark:
 </td>
 <td>BBH</td>
 <td>
@@ -2754,7 +2707,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :100: :warning: 
+q=3 :100: :warning:
 </td>
 <td>BBH</td>
 <td>
@@ -2775,7 +2728,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :100: :warning: 
+q=3 :100: :warning:
 </td>
 <td>
 
@@ -2803,7 +2756,7 @@ CIT:
 <details>
 <summary>
 
-# Set 8: Positive Moderate `chi_eff`, high `chi_p`
+# Set 8: (Running) Positive Moderate `chi_eff`, high `chi_p`
 
 </summary>
 
@@ -2835,7 +2788,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 <tr>
 <td>
 
-q=3 :100: :white_check_mark: 
+q=3 :100: :white_check_mark:
 </td>
 <td>BBH</td>
 <td>
@@ -2897,7 +2850,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :100: :warning: 
+q=3 :100: :warning:
 </td>
 <td>BBH</td>
 <td>
