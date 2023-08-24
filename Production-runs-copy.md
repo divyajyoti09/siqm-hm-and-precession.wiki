@@ -496,7 +496,7 @@ spin set 2
 
 CIT:
 
-`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_bh_pv2`
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run03/inj_xp_rec_bh_pv2`
 </td>
 <td>No</td>
 <td>chi_eff not recovered.</td>
@@ -524,7 +524,7 @@ $`\kappa_s`$
 
 CIT:
 
-`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run01/inj_xp_rec_ks_pv2`
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run03/inj_xp_rec_ks_pv2`
 </td>
 <td>No</td>
 <td>chi_eff recovery on border.</td>
@@ -1944,7 +1944,7 @@ CIT:
 
 <div>
 
-<span dir="">q=1.5 </span>:100: :white_check_mark: 
+<span dir="">q=1.5 </span>:100: :white_check_mark:
 
 </div>
 </div></td>
@@ -2060,7 +2060,7 @@ CIT:
 
 <div>
 
-<span dir="">q=1.5 </span>:100: :white_check_mark: 
+<span dir="">q=1.5 </span>:100: :white_check_mark:
 
 </div></td>
 <td>
