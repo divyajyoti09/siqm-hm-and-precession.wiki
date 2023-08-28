@@ -49,7 +49,7 @@ envs used:
 <details>
 <summary>
 
-# Set 1: (Running) Positive Moderate `chi_eff`, low `chi_p`
+# Set 1: Positive Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -851,7 +851,7 @@ CIT:
 
 q=1.5
 
-:100:  :white_check_mark:
+:100: :white_check_mark:
 </td>
 <td>
 
@@ -1504,7 +1504,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand:
+q=3 :100: :white_check_mark: 
 
 spin set 10
 </td>
@@ -1514,19 +1514,20 @@ $`\kappa_s`$
 
 `env:ks_bilby_2.1.1_26May23`
 </td>
-<td>RUNNING on pcdev12</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_ks_xp/home.html)
+
+13-17 days
+</td>
 <td>
 
 CIT:
 
-/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_bh_xp
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_3/k1_0_k2_0/run03/inj_xp_rec_ks_xp
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>All parameters recovered.</td>
 </tr>
 <tr>
 <td>
@@ -2871,25 +2872,26 @@ CIT:
 <tr>
 <td>
 
-q=3 :hourglass_flowing_sand:
+q=3 :100: :warning: 
 </td>
 <td>
 
 $`\kappa_s`$
 </td>
-<td>RUNNING on pcdev6</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_pv2/home.html)
+
+14-17 days
+</td>
 <td>
 
 CIT:
 
 /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_8/M_30_q_3/k1_0_k2_0/run01/inj_xp_rec_ks_pv2
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>No</td>
+<td>Spins, kappa not recovered.</td>
 </tr>
 </table>
 
