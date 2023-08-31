@@ -39,10 +39,24 @@ envs used:
 | 1\. | Spin magnitudes ( `a1,2` ) and angles ( `tilt1,2`, `phi12`, `phijl` ) | `q` -\> \[ 1, 1.5, 3, 5 \] | Gives us a physical picture of mass ratio dependence | :white_check_mark: |
 | 2\. | `q=1.5`, `chi_p=0.3` | `chi_eff` -\> \[ +-0.3, +-0.5, +-0.7\] | Verifies that the `chi_eff` dependence seen in NVK's paper still holds for precessing systems | :hourglass_flowing_sand: |
 | 3\. | `chi_eff=0.5`, `chi_p=0.5` | `q` -\> \[1, 1.5, 3, 5\] | Allows us to show the effect of mass ratio while having a control on the in-plane and out-of-plane contribution of spins. This control is not there in case 1 | :clock1: |
-| 4\. | `q=3`, `chi_eff=0.5` | `chi_p` -\> \[0.3, 0.5, 0.7\] | Shows the effect of precession | :white_check_mark:  |
+| 4\. | `q=3`, `chi_eff=0.5` | `chi_p` -\> \[0.3, 0.5, 0.7\] | Shows the effect of precession | :white_check_mark: |
 
 
 # 
+
+</details>
+
+# 
+
+<details>
+<summary>
+
+# Comparison across different sets
+
+</summary>
+Here we list the comparison pages across different sets.
+
+* q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
 </details>
 
@@ -2669,7 +2683,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :100: :white_check_mark: 
+q=3 :100: :white_check_mark:
 </td>
 <td>
 
@@ -2811,7 +2825,7 @@ CIT:
 <tr>
 <td>
 
-q=3 :100: :white_check_mark: 
+q=3 :100: :white_check_mark:
 </td>
 <td>
 
