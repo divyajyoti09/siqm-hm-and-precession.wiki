@@ -52,7 +52,8 @@ envs used:
 # Comparison across different sets
 
 </summary>
-Here we list the comparison pages across different sets.
+
+ Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -1680,13 +1681,7 @@ CIT:
 <span dir="">LDG cluster location</span>
 
 </div></th>
-<th>
-
-<div>
-
-<span dir="">More investigation needed or not</span>
-
-</div></th>
+<th>More investigation needed or not</th>
 <th>Any other comments</th>
 </tr>
 <tr>
@@ -1722,12 +1717,7 @@ CIT:
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_bh\_</span>xp
 
 </div></td>
-<td>
-
-<div>
-
-</div>No
-</td>
+<td>No</td>
 <td>All parameters recovered.</td>
 </tr>
 <tr>
@@ -1735,7 +1725,7 @@ CIT:
 
 <div>
 
-<span dir="">q=1.5 </span>:hourglass_flowing_sand:
+<span dir="">q=1.5 </span>:100: :interrobang: 
 
 </div></td>
 <td>
@@ -1751,7 +1741,9 @@ CIT:
 
 <div>
 
-<span dir="">RUNNING on pcdev1</span>
+[<span dir="">R</span>esults-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_xp/home.html)
+
+25-31 days
 
 </div></td>
 <td>
@@ -1763,14 +1755,8 @@ CIT:
 <span dir="">/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks\_</span>xp
 
 </div></td>
-<td>
-
-<div>
-
-</div></td>
-<td>
-
-</td>
+<td>Yes</td>
+<td>kappa samples are too spread out in the prior region. Have re-launched.</td>
 </tr>
 </table>
 
@@ -2330,7 +2316,7 @@ $`\kappa_s`$
 <details>
 <summary>
 
-# Set 5: Postive High `chi_eff`<span dir="">, low</span> `chi_p`
+# Set 5: Positive High `chi_eff`<span dir="">, low</span> `chi_p`
 
 </summary>
 
@@ -2602,7 +2588,7 @@ CIT:
 <tr>
 <td>
 
-q=1.5 :100: :warning: 
+q=1.5 :100: :warning:
 </td>
 <td>
 
