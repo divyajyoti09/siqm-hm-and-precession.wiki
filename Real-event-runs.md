@@ -62,7 +62,7 @@ envs used:
 <tr>
 <td>
 
-2\. :warning:
+2\. :white_check_mark: 
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
@@ -78,7 +78,7 @@ envs used:
 
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/ks_pv2</span>
 </td>
-<td>Mass (except chirp mass) and spin posteriors are showing differences compared to LI O3a run. Kappa posterior is in good agreement.</td>
+<td>All posteriors are in good agreement.</td>
 </tr>
 <tr>
 <td>
@@ -573,7 +573,7 @@ dummy text
 <tr>
 <td>
 
-6\. :white_check_mark: 
+6\. :white_check_mark:
 </td>
 <td>ks_xphm</td>
 <td>COMPLETE</td>
