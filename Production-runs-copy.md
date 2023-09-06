@@ -52,7 +52,8 @@ envs used:
 # Comparison across different sets
 
 </summary>
-Here we list the comparison pages across different sets.
+
+ Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -2150,10 +2151,7 @@ BBH
 <td>All parameters recovered.</td>
 </tr>
 <tr>
-<td>
-
-q=1.5 :hourglass_flowing_sand::warning: 
-</td>
+<td>q=1.5 :hourglass_flowing_sand::warning:</td>
 <td>
 
 $`\kappa_s`$
@@ -2629,7 +2627,7 @@ Depending on the component masses, the spin angles mentioned above give differen
 
 * `q = 3`
   * `'iota': 0.5149, 'S1x': 0.4, 'S1y': 0.3, 'S1z': 0.56, 'S2x': 0.2, 'S2y': 0.2, 'S2z': 0.32`
-  * `chi_eff =` `-0.5`
+  * `chi_eff =` `0.5`
   * `chi_p = 0.5`
 
 ### Table 2: XP injection and recovery
