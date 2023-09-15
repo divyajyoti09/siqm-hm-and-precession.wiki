@@ -14,6 +14,8 @@ Symbols used:
 
 :railway_car: : Prior railing, or railing against a value.
 
+ :x: : Failed/incorrect run
+
 envs used:
 
 * CIT: /home/divyajyoti.nln/anaconda3/envs/kappa_bilby_2Mar23_xp
@@ -52,8 +54,7 @@ envs used:
 # Comparison across different sets
 
 </summary>
-
- Here we list the comparison pages across different sets.
+Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -62,7 +63,7 @@ envs used:
 <details>
 <summary>
 
-# Set 1: Positive Moderate `chi_eff`, low `chi_p`
+# Set 1: (Running) Positive Moderate `chi_eff`, low `chi_p`
 
 </summary>
 
@@ -441,7 +442,7 @@ $`\kappa_s`$
 <tr>
 <td>
 
-q=5 :100: :white_check_mark:
+q=5 :100: :x:
 </td>
 <td>BBH</td>
 <td>
@@ -452,12 +453,12 @@ q=5 :100: :white_check_mark:
 </td>
 <td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xphm_rec_bh_xhm</td>
 <td>No</td>
-<td>All parameters recovered.</td>
+<td>Accidently injected q=3</td>
 </tr>
 <tr>
 <td>
 
-q=5 :100: :white_check_mark:
+q=5 :100: :x:
 </td>
 <td>
 
@@ -471,7 +472,46 @@ $`\kappa_s`$
 </td>
 <td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xphm_rec_ks_xhm</td>
 <td>No</td>
-<td>All parameters recovered.</td>
+<td>Accidently injected q=3</td>
+</tr>
+<tr>
+<td>
+
+q=5 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>Running on pcdev6</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xphm_rec_bh_xhm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=5 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>Running on pcdev6</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xphm_rec_ks_xhm`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 </table>
 
@@ -706,7 +746,7 @@ CIT:
 
 q=5
 
-:100: :white_check_mark:
+:100: :x:
 
 spin set 2
 </td>
@@ -724,14 +764,14 @@ CIT:
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2`
 </td>
 <td>No</td>
-<td>All parameters recovered.</td>
+<td>Accidently injected q=3</td>
 </tr>
 <tr>
 <td>
 
 q=5
 
-:100: :white_check_mark:
+:100: :x:
 
 spin set 2
 </td>
@@ -754,7 +794,46 @@ CIT:
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2`
 </td>
 <td>No</td>
-<td>All parameters recovered.</td>
+<td>Accidently injected q=3</td>
+</tr>
+<tr>
+<td>
+
+q=5 :hourglass_flowing_sand: 
+</td>
+<td>BBH</td>
+<td>Running on pcdev12</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_bh_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+q=5 :hourglass_flowing_sand: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>Running on pcdev12</td>
+<td>
+
+CIT: `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_ks_pv2`
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 </table>
 
@@ -1601,7 +1680,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 q=5
 
-:100: :white_check_mark:
+:100: :x:
 
 spin set 2
 </td>
@@ -1624,7 +1703,7 @@ CIT:
 `/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_xp`
 </td>
 <td>No</td>
-<td>All parameters recovered.</td>
+<td>Accidently injected q=3</td>
 </tr>
 </table>
 
