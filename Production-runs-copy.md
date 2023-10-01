@@ -52,8 +52,7 @@ envs used:
 # Comparison across different sets
 
 </summary>
-
- Here we list the comparison pages across different sets.
+Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -713,15 +712,15 @@ spin set 2
 <td>BBH</td>
 <td>
 
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2/home.html)
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_bh_pv2/home.html)
 
-8-12 days
+10-13 days
 </td>
 <td>
 
 CIT:
 
-`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_bh_pv2`
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_bh_pv2`
 </td>
 <td>No</td>
 <td>All parameters recovered.</td>
@@ -741,11 +740,9 @@ $`\kappa_s`$
 </td>
 <td>
 
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2/home.html)
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_ks_pv2/home.html)
 
 14-18 days
-
-[Comparison with inj_xp_rec_ks_xp](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/Comparison_inj_xp_rec_ks_pv2_xp/home.html)
 </td>
 <td>
 
@@ -1595,36 +1592,6 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 </td>
 <td>No</td>
 <td>All parameters recovered well.</td>
-</tr>
-<tr>
-<td>
-
-q=5
-
-:100: :white_check_mark:
-
-spin set 2
-</td>
-<td>
-
-$`\kappa_s`$
-
-`env:ks_bilby_2.1.1_26May23`
-</td>
-<td>
-
-[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_xp/home.html)
-
-23-26 days
-</td>
-<td>
-
-CIT:
-
-`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_xp`
-</td>
-<td>No</td>
-<td>All parameters recovered.</td>
 </tr>
 </table>
 
