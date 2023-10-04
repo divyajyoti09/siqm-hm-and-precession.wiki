@@ -52,7 +52,8 @@ envs used:
 # Comparison across different sets
 
 </summary>
-Here we list the comparison pages across different sets.
+
+ Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -748,7 +749,7 @@ $`\kappa_s`$
 
 CIT:
 
-`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run02/inj_xp_rec_ks_pv2`
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_5/k1_0_k2_0/run03/inj_xp_rec_ks_pv2`
 </td>
 <td>No</td>
 <td>All parameters recovered.</td>
@@ -1692,7 +1693,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 <div>
 
-<span dir="">q=1.5 </span>:100: :interrobang: :hourglass_flowing_sand:
+<span dir="">q=1.5 </span>:100: :interrobang: 
 
 </div></td>
 <td>
@@ -1712,7 +1713,7 @@ CIT: `/home/divyajyoti.nln/SIQM_HM/runs_kappa_bilby_2Mar23_xp/Prod_runs_set_1/M_
 
 25-31 days
 
-Running on pcdev1
+[Result from repeat run](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_2/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_xp_copy/home.html)
 
 </div></td>
 <td>
@@ -1725,7 +1726,7 @@ Running on pcdev1
 
 </div></td>
 <td>Yes</td>
-<td>kappa samples are too spread out in the prior region. Have re-launched.</td>
+<td>kappa samples are too spread out in the prior region. Repeat run also has the same behaviour.</td>
 </tr>
 </table>
 
@@ -2265,7 +2266,7 @@ All parameters recovered.
 
 <div>
 
-<span dir="">q=1.5</span> :hourglass_flowing_sand:
+<span dir="">q=1.5</span> :100: :interrobang: 
 
 </div>
 </div></td>
@@ -2275,14 +2276,13 @@ $`\kappa_s`$
 
 <span dir="">`env:ks_bilby_2.1.1_26May23`</span>
 </td>
-<td>RUNNING on pcdev2</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_4/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_xp_copy1/home.html)
+</td>
 <td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_4/M_30_q_1.5/k1_0_k2_0/run01/inj_xp_rec_ks_pv2</td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>Yes</td>
+<td>The kappa samples are spread out in the prior region.</td>
 </tr>
 </table>
 
