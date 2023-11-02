@@ -52,8 +52,7 @@ envs used:
 # Comparison across different sets
 
 </summary>
-
- Here we list the comparison pages across different sets.
+Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -380,7 +379,7 @@ CIT:
 <tr>
 <td>
 
-q=1 :hourglass_flowing_sand:
+q=1 :100: 
 
 q prior fixed at 1
 </td>
@@ -880,6 +879,32 @@ $`\delta\kappa_s=0`$not recovered.
 <tr>
 <td>
 
+q=1 :100: :white_check_mark: 
+
+q prior fixed to 1
+</td>
+<td>
+
+$`\kappa_s`$
+
+`env:ks_bilby_2.1.1_26May23`
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run05/inj_xphm_rec_ks_xphm/home.html)
+</td>
+<td>
+
+CIT:
+
+`/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run05/inj_xphm_rec_ks_xphm`
+</td>
+<td>No</td>
+<td>All parameters recovered.</td>
+</tr>
+<tr>
+<td>
+
 q=1.5
 
 :100: :white_check_mark:
@@ -1114,7 +1139,7 @@ Comparsion with BBH: $`\chi_{eff}`$ , chirp_mass shifted.
 <tr>
 <td>
 
-q=1 :100: :hourglass_flowing_sand: :white_check_mark: 
+q=1 :100: :hourglass_flowing_sand: :white_check_mark:
 
 q prior fixed at 1
 </td>
