@@ -62,7 +62,7 @@ envs used:
 <tr>
 <td>
 
-2\. :white_check_mark: 
+2\. :white_check_mark:
 </td>
 <td>ks_pv2</td>
 <td>COMPLETE</td>
@@ -165,6 +165,36 @@ envs used:
 <span dir="">CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/</span>ks_xphm
 </td>
 <td>Posteriors are slightly shifted compared to LI O3 run.</td>
+</tr>
+<tr>
+<td>
+
+7\. :hourglass_flowing_sand: 
+</td>
+<td>bh_xhm</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/bh_xhm</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>
+
+8\. :hourglass_flowing_sand: 
+</td>
+<td>ks_xhm</td>
+<td>RUNNING</td>
+<td>
+
+</td>
+<td>CIT: /home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/real_event_runs/GW190412/bilby_runs/run01/ks_xhm</td>
+<td>
+
+</td>
 </tr>
 </table>
 
