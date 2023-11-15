@@ -52,7 +52,8 @@ envs used:
 # Comparison across different sets
 
 </summary>
-Here we list the comparison pages across different sets.
+
+ Here we list the comparison pages across different sets.
 
 * q=1.5, chi_p=0.3, inj_xp_rec_ks_xp : [Comparison chi_eff = 0.3, 0.5, 0.7](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Comparison_q_1pt5_set_3_1_5_inj_xp_rec_ks_xp/home.html)
 
@@ -68,6 +69,7 @@ Here we list the comparison pages across different sets.
 * Spin parameters sets used:
   * set 2: `a_1=0.6164414002968976, a_2=0.5913019533199598, theta_jn=0.46057215345171376, phi_jl=3.792612792923568, tilt_1=0.23147736397017868, tilt_2=0.937364663731812, phi_12=0.0`
   * set 10: `a_1: 0.6353366351785485, a_2: 0.34985711369071804, theta_jn: 0.47770579765665044, phi_jl: 3.2929801918955284, tilt_1: 0.4919308813447747, tilt_2: 0.41613250096978566, phi_12: 0.4100897592720134`
+  * set 11: `a_1=0.6, a_2=0.35, theta_jn=0.46057215345171376, phi_jl=0.0, tilt_1=0.0, tilt_2=0.0, phi_12=0.0`
 
 ## Total mass = 30, Fixed SNR=40
 
@@ -287,10 +289,95 @@ Depending on the component masses, the spin angles mentioned above give differen
 0\.32
 </td>
 </tr>
+<tr>
+<td>Set 11</td>
+<td>1</td>
+<td>
+
+0\.475
+</td>
+<td>0</td>
+<td>
+
+0\.4606
+</td>
+<td>0</td>
+<td>0</td>
+<td>
+
+0\.6
+</td>
+<td>0</td>
+<td>0</td>
+<td>
+
+0\.35
+</td>
+</tr>
 </table>
 
 
 ### 
+
+### Table 6: XHM injection and recovery
+
+`env: ks_bilby_2.1.1_26May23`
+
+Spin set used: set 11
+
+<table>
+<tr>
+<th>Configuration</th>
+<th>Run type</th>
+<th>Results</th>
+<th>LDG cluster location</th>
+<th>More investigation needed or not</th>
+<th>Any other comments</th>
+</tr>
+<tr>
+<td>
+
+q=1 :100: :white_check_mark: 
+</td>
+<td>BBH</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run06/inj_xhm_rec_bh_xhm/home.html)
+</td>
+<td>
+
+CIT: 
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run06/inj_xhm_rec_bh_xhm
+</td>
+<td>No</td>
+<td>All parameters recovered.</td>
+</tr>
+<tr>
+<td>
+
+q=1 :100: :white_check_mark: 
+</td>
+<td>
+
+$`\kappa_s`$
+</td>
+<td>
+
+[Results-page](https://ldas-jobs.ligo.caltech.edu/\~divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run06/inj_xhm_rec_ks_xhm/home.html)
+</td>
+<td>
+
+CIT:
+
+/home/divyajyoti.nln/SIQM_HM/runs_ks_bilby_2.1.1_26May23/Prod_runs_set_1/M_30_q_1/k1_0_k2_0/run06/inj_xhm_rec_ks_xhm
+</td>
+<td>No</td>
+<td>All parameters recovered.</td>
+</tr>
+</table>
+
+
 
 ### Table 5: XPHM injection, XHM recovery
 
@@ -379,7 +466,7 @@ CIT:
 <tr>
 <td>
 
-q=1 :100: 
+q=1 :100:
 
 q prior fixed at 1
 </td>
@@ -879,7 +966,7 @@ $`\delta\kappa_s=0`$not recovered.
 <tr>
 <td>
 
-q=1 :100: :white_check_mark: 
+q=1 :100: :white_check_mark:
 
 q prior fixed to 1
 </td>
